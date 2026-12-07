@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-06 12:48",
+  "updated": "2026-12-07 11:27",
   "source": "구글 뉴스 RSS",
   "method": "AI 분류",
-  "count": 11876,
+  "count": 11949,
   "items": [
     {
       "date": "2026-08-02",
@@ -166411,6 +166411,20 @@
       "source": "경기타임스 e"
     },
     {
+      "date": "2026-12-05",
+      "cat": "행정",
+      "senti": "중립",
+      "title": "화성시 의정회, ‘2026 총회 및 송년회’ 제11대 이창현 회장 추대",
+      "summary": "화성시 의정회, 제11대 이창현 회장 추대",
+      "kw": [
+        "의정회",
+        "회장추대",
+        "송년회"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE52LUFOY3dGT1hFbWU3Rkt4X1k5NXBvS3RoU0pQdEdCdWJ6TV9icTc1d3VMbXlsYWtDMjBVWVRuYWJoV3kwQlo4bHdmc1BQZ0VERlpnZzh6aHRpWEpLT3huZV9R?oc=5",
+      "source": "미담플러스"
+    },
+    {
       "date": "2026-12-06",
       "cat": "산업경제",
       "senti": "긍정",
@@ -166871,43 +166885,1063 @@
       ],
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15MXJTQng2S1puLU9VTEFPR2JuYXNoRHV2U1BiWDF6YzVkMlI4T3VYNkhzRHJjSWhXUUc2RWJ4X1JaY0VwR05iQUF4b2Npd2hXb3FzZjdoTU9aRGphWUJWVER2Z19KVmFDT3c?oc=5",
       "source": "경기도민일보 미디어"
+    },
+    {
+      "date": "2026-12-06",
+      "cat": "산업경제",
+      "senti": "중립",
+      "title": "병점 주복1블록 726세대 — 61·72·84㎡, 2030년 입주 84㎡ 분양가 vs 필요현금은?",
+      "summary": "병점 주복1블록 726세대 아파트가 2030년 입주 예정이다.",
+      "kw": [
+        "병점",
+        "주택",
+        "분양"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBOb2ZxMldiOUFjQ0pWbE5kRGZzLUE5OEdQSXVQVzVWOFpVdEtKeVBQb0pLcTZsLVRpRXJPV0M5QVVDVXdMUnpieG14ZXdPYU52cHV3TXozME44RTAxT3VZY1lXcGt0N1ZjYURyckRpQWh0VDRqSkFCYTlueVY?oc=5",
+      "source": "네이버 프리미엄콘텐츠"
+    },
+    {
+      "date": "2026-12-06",
+      "cat": "행정",
+      "senti": "긍정",
+      "title": "권칠승 “화성시법원 결실 이어 중부경찰서·GTX-C 병점 연장 완수할 것” [인터뷰 줌인]",
+      "summary": "권칠승 의장이 화성시법원 등 현안 완수를 약속했다.",
+      "kw": [
+        "권칠승",
+        "화성시법원",
+        "GTX-C"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zMWFpVVBCZzZPZl8tUTBRY3NNZzhPdEdTcFhRd1dNLUNjVHhwcV9uSGtCM2NWQVBWUU9hTERSTDJLMzd0UFgxcEt4NFQyd2RMZHVVd21HanlyMkE?oc=5",
+      "source": "경기일보"
+    },
+    {
+      "date": "2026-12-06",
+      "cat": "문화관광",
+      "senti": "중립",
+      "title": "화성특례시 만세구, 크리스마스 트리 점등식 개최",
+      "summary": "화성특례시 만세구에서 크리스마스 트리 점등식을 개최했다.",
+      "kw": [
+        "만세구",
+        "크리스마스",
+        "점등식"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NX3NVZDhOS1F2c0FpTDdiQk9pZ0tWRzM5OFVIQzZSVm5FM2hyLU8wUjN1NFlyODQ2T0ZrbWRwaDY5Q3FrQnRqLVRNRHVkaFh6SG5sYVlaOVAxczY2YnZyQk9ENEdEbi1M?oc=5",
+      "source": "뉴스피크"
+    },
+    {
+      "date": "2026-12-06",
+      "cat": "행정",
+      "senti": "중립",
+      "title": "【행감】 23탄 ▶ 화성시자원봉사센터.. 동탄분소 두 팀 배치, 향남 본소 몇 명인지 ?",
+      "summary": "화성시자원봉사센터의 동탄분소와 향남 본소 배치 현황을 점검했다.",
+      "kw": [
+        "봉사센터",
+        "동탄",
+        "향남"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1ZcWFQMGdDS0Q1NktZRy1McnV4VXJ1T0tIclBRdVlRd3JnQUhlNkppZ3hNcThjaWs2UmNaZTNrUGNtOENz?oc=5",
+      "source": "화성 투데이"
+    },
+    {
+      "date": "2026-12-06",
+      "cat": "복지",
+      "senti": "긍정",
+      "title": "“에이즈, 정확한 정보와 조기 검사가 첫걸음”... 화성특례시 4개 구 보건소 공동 캠페인 > 뉴스",
+      "summary": "화성특례시 4개 구 보건소가 에이즈 예방을 위한 공동 캠페인을 실시한다.",
+      "kw": [
+        "에이즈",
+        "보건소",
+        "캠페인"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE91R1NFeVdhdGtxbHVxWE1nY1ZYanlvc1phYTY3RndWQjVHU1NvS1dPWmVrSU5nUEdLdnoxS1RETllIZ1FpNE5oQmVJUQ?oc=5",
+      "source": "더코리아"
+    },
+    {
+      "date": "2026-12-06",
+      "cat": "행정",
+      "senti": "중립",
+      "title": "화성시의회, 화성동탄署 자율방범연합대장 이·취임식 참석",
+      "summary": "화성시의회가 화성동탄서 자율방범연합대장 이·취임식에 참석했다.",
+      "kw": [
+        "의회",
+        "자율방범연합대",
+        "이취임식"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nWl83bUtYLTVoVFRTaTVzWDk0MU5UQnYzWmxQLWxnWFBfZVVrMzUxdHNvUlhmWjFBWGZiNThvQmpaOG5xMWZoYWRWanR4YU5hTXJlc2oxdGh3Y1hSeWQ1ajNB?oc=5",
+      "source": "경인미래신문"
+    },
+    {
+      "date": "2026-12-06",
+      "cat": "안전",
+      "senti": "긍정",
+      "title": "화성 불법매립 ‘구속 송치’ 이어 연천도 적발… 업체 관계자 등 8명 추가 송치",
+      "summary": "화성의 불법매립 사건 용의자 8명이 구속 송치되어 적발 활동이 이어지고 있다.",
+      "kw": [
+        "불법매립",
+        "적발",
+        "환경범죄"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MbWdEdkJ0b1NhdFAtUHpBUXdBZ2ZsOWtPYnpNakFUTkxjUm1qVlh2a0hKeVItRlM3QmM3M2F2YVBfSDV0OEdEckxRd2xKRHBKNEh5U3pYbG5HSlk2dnYw?oc=5",
+      "source": "세계환경신문"
+    },
+    {
+      "date": "2026-12-06",
+      "cat": "복지",
+      "senti": "중립",
+      "title": "화성시 \"겨울철 노로바이러스·RSV 동시 확산 주의\"",
+      "summary": "화성시가 겨울철 노로바이러스·RSV 동시 확산 주의를 당부했다.",
+      "kw": [
+        "노로바이러스",
+        "RSV",
+        "감염"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NanM1NTZJeXZkNDBEU1REMmRVdWJsZkk5Y25Na0RRZzI1RWJQMHVHdXJPYklCbmw4VjNsal9nRS16a0doUGtKVFZ5ZDZlaFNpbEQ0NjdPNkF5VWlIMlZZetIBeEFVX3lxTE5uOUlyUzc5cjlzRk0tX2hWSkxrQW0wUHdvblZfd2dseXk2ZnpMeTZQQngzY3l5TDZYZElmaUdmU3M5Qm1kVE1WcEFIazJ0bUd2YVZTVkI5UDBpWlI3VXhwUXJHUXIwTXlabFg2Vi11YTdxVTh2SmY5MA?oc=5",
+      "source": "뉴시스"
+    },
+    {
+      "date": "2026-12-06",
+      "cat": "안전",
+      "senti": "부정",
+      "title": "“현대·기아 팻말이 시민 안전보다 중요한가?”… 남양 장덕리 주민들 뿔났다“",
+      "summary": "현대·기아 팻말 설치로 남양 장덕리 주민들이 안전 우려를 제기했다.",
+      "kw": [
+        "현대기아",
+        "팻말",
+        "주민안전"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFA5YjhFVVp1Sl9lRFVkT2dOa2hZR0VlWGcxcHlLRkQxUVRVUnhDS2R4VDF2VjhZRFBsbzdxYjdBLU1Udw?oc=5",
+      "source": "화성인터넷신문"
+    },
+    {
+      "date": "2026-12-06",
+      "cat": "행정",
+      "senti": "긍정",
+      "title": "화성시 자율방범 행사 참석 주민 소통 행보 선봬",
+      "summary": "화성시가 자율방범 행사를 개최해 주민 소통을 강화했다.",
+      "kw": [
+        "자율방범",
+        "주민소통",
+        "안전"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xVHdSVnBYUHdMdHYzZDc3Mm5FRDA5LXNMQ3ZTcHpJT2dSem9hLU8xWUNpdENrOXl0WnlKNV9PakVvTll6LXpiRnRZQ3hGN1Q3WF9BeXVPTmZLLWV4NUpEeHhub20?oc=5",
+      "source": "열린뉴스통신"
+    },
+    {
+      "date": "2026-12-06",
+      "cat": "안전",
+      "senti": "긍정",
+      "title": "화성특례시 남양읍, 겨울철 산불 예방 캠페인 실시",
+      "summary": "화성특례시 남양읍이 겨울철 산불 예방 캠페인을 실시했다.",
+      "kw": [
+        "산불예방",
+        "캠페인",
+        "남양읍"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1FWGJMRy1VMHFTdHZicXpmTFhrMUdrbDR0WjEzbzBrS1YyeV9scjV5R2c1cm1vU2FVNG5aMkRxcmxrWEJuRGpyNTI4YjE5ZUlKdzhNU0NwQU1PcG9wSGtwdkZSVzR0MTNWUUo2QjNtRVdrQQ?oc=5",
+      "source": "웹이코노미"
+    },
+    {
+      "date": "2026-12-06",
+      "cat": "안전",
+      "senti": "긍정",
+      "title": "화성특례시, ‘2026년 화성시 민간기동자율방범연합대 종무식’ 참석해 격려",
+      "summary": "화성시가 2026년 민간기동자율방범연합대 종무식에 참석해 활동을 격려했다.",
+      "kw": [
+        "자율방범",
+        "민간기동",
+        "치안"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MR2lhWHh3RjM4Q09LdlNCVDVicDFFRm95SUo0N3k4QW50ZFhNVmV3eDRJZW5qeFgyYVFNOU80Yk9Ha2VlaEJiOWN3TTR0ZHE0a1Jjd3UzWUIwaDAtZ09Oclh5VUhKMWdJbmc?oc=5",
+      "source": "뉴스피크"
+    },
+    {
+      "date": "2026-12-06",
+      "cat": "행정",
+      "senti": "부정",
+      "title": "화성시 공무원들 “행감·예산심의 중 호통·비하성 발언…사기 떨어진다”",
+      "summary": "화성시 공무원들이 행감·예산심의 중 호통과 비하성 발언으로 사기가 떨어진다고 불만을 제기했다.",
+      "kw": [
+        "공무원",
+        "행감",
+        "직장문화"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5laTNRSVVwVjNQVlJZejQ5cU56c3JwLTk4RkhnUXdSeENJNWZWQ293aldIeGZjRmxwQWxsdlY1NjRLdDF2aURGQ2NrNGFMVDA0al9SUXAyS3JKbXJaLXYweTVTYVJldkhORXB4N1Mwcw?oc=5",
+      "source": "중부일보"
+    },
+    {
+      "date": "2026-12-06",
+      "cat": "산업경제",
+      "senti": "긍정",
+      "title": "화성시 우주항공 도약 '지역 산업기반 확장' 논의",
+      "summary": "화성시가 우주항공산업을 통한 지역 산업기반 확장을 논의했다.",
+      "kw": [
+        "우주항공",
+        "산업발전",
+        "지역경제"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tUjd4Q2ZBNHRBYVA3M3daSUdzc1VwbkwtZjM0S3hSZjIxYzdvQ0kxVnZFTUliVHR3U2tmaXBYOXJEMkZpRHpmeHZwTkRUMGZHTlBZelAtRXhtNVEyOW43NUxhZUhyQQ?oc=5",
+      "source": "열린뉴스통신"
+    },
+    {
+      "date": "2026-12-06",
+      "cat": "복지",
+      "senti": "긍정",
+      "title": "화성특례시, ‘2026년 화성시 청년정책협의체 및 청년정책 홍보 서포터즈 성과공유회’ 개최",
+      "summary": "화성시가 2026년 청년정책협의체 및 홍보 서포터즈 성과공유회를 개최했다.",
+      "kw": [
+        "청년정책",
+        "협의체",
+        "청년참여"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9TZ2ZmVG0xVzZYMkZBXzFhZkhOaHdGTTJnQVA0eEhnd3VaOXRsTWEyaDNpZllUcFNqdkFfTzRsdzRiUmszYkpoM3E0N3VzOVdMbnl2eVdLeUl2bUlKanlJZnhmQTB4cWR4b1E?oc=5",
+      "source": "뉴스피크"
+    },
+    {
+      "date": "2026-12-06",
+      "cat": "행정",
+      "senti": "중립",
+      "title": "【행감】 21탄 ▶ 화성푸드통합지원센터, 할인 지원금 12억 6,000만 원, 가격 효과 검증했나",
+      "summary": "화성푸드통합지원센터의 12억 6,000만 원 할인 지원금에 대한 가격효과 검증이 필요하다는 지적이 나왔다.",
+      "kw": [
+        "행감",
+        "예산심의",
+        "식품지원"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE56aExkb1ZPTXdWOWNYMXY1RFhHWHZWTDU1QWZvQzcwaW93cXhfX29LMkg2WXZfNm5yU3Q0LVFLcWR0bTVw?oc=5",
+      "source": "화성 투데이"
+    },
+    {
+      "date": "2026-12-06",
+      "cat": "안전",
+      "senti": "긍정",
+      "title": "화성시, 민간기동자율방범대원 한 해 노고 격려",
+      "summary": "화성시가 민간기동자율방범대원의 한 해 노고를 격려했다.",
+      "kw": [
+        "자율방범",
+        "민간기동",
+        "치안"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBYTWZjMm9aakFzQkNLUENBNjljZ19zU3c4YUIwMHVMZEdPUXNGbmxoaFlya2hfb3V0SHVLdFd5bE16ZHlpM3pibV9CQmFkcVFZQWV6a3pNanltMW8xcVJuQXNR?oc=5",
+      "source": "경인미래신문"
+    },
+    {
+      "date": "2026-12-06",
+      "cat": "안전",
+      "senti": "긍정",
+      "title": "화성특례시의회, 화성시 민간기동자율방범연합대 종무식 참석",
+      "summary": "화성시의회가 화성시 민간기동자율방범연합대 종무식에 참석했다.",
+      "kw": [
+        "자율방범",
+        "의회",
+        "치안"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Wb05WZklGZnFyTjVGSk56N1pwc2RZak5XT0t2X1ZTVUdYU2QzQTNLcHNSV082dkxXb19HalNmV2I1d2pEbHVPWEg1cnZuak12Z1JoUXpqMmFkZ2c1cmxQbTBSONIBY0FVX3lxTE5Wb05WZklGZnFyTjVGSk56N1pwc2RZak5XT0t2X1ZTVUdYU2QzQTNLcHNSV082dkxXb19HalNmV2I1d2pEbHVPWEg1cnZuak12Z1JoUXpqMmFkZ2c1cmxQbTBSOA?oc=5",
+      "source": "뉴스인오늘"
+    },
+    {
+      "date": "2026-12-06",
+      "cat": "산업경제",
+      "senti": "긍정",
+      "title": "화성시, 우주항공산업 핵심사업 발굴 나서",
+      "summary": "화성시가 우주항공산업의 핵심사업 발굴에 나섰다.",
+      "kw": [
+        "우주항공",
+        "산업정책",
+        "사업발굴"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1WX3pBbmEyekNDdzdCb3RBV180Y29hbzMzYlFPdTEwTERoUlJQZDZjVFJ2Ri1YYVFqS01hcjhweC1xczYzcEFPX19XVHJELXRhX2R4bFZrVW1YN3pCUTJBSHVB?oc=5",
+      "source": "경인미래신문"
+    },
+    {
+      "date": "2026-12-06",
+      "cat": "안전",
+      "senti": "긍정",
+      "title": "화성시의회, 자율방범대 격려",
+      "summary": "화성시의회가 자율방범대의 활동을 격려했다.",
+      "kw": [
+        "자율방범",
+        "의회",
+        "치안"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5fcEZCRk5hTUFnbEdLY0RqQTZvbkJHMXowMVlpOEl4Y2ZOTF8xNnBJUWlPWFptUkVMQ0M5S1NTWEZWd29qWkRUWQ?oc=5",
+      "source": "브레이크뉴스"
+    },
+    {
+      "date": "2026-12-06",
+      "cat": "복지",
+      "senti": "긍정",
+      "title": "화성시, 청년정책협의체·홍보 서포터즈 성과 공유회 개최",
+      "summary": "화성시가 청년정책협의체와 홍보 서포터즈의 성과 공유회를 개최했다.",
+      "kw": [
+        "청년정책",
+        "협의체",
+        "청년참여"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1qLUNnOTdyWThmN3FoNFBsckI4Q2JlY0R6QmI3NEFPNkFsazZRcWoxempNT3dWaS1zN21mQ2d5a2djWl9PZXlqeGJQNXNwSzBxQ2lfV1BwbWRTSVY3M1B6dG1n?oc=5",
+      "source": "경인미래신문"
+    },
+    {
+      "date": "2026-12-06",
+      "cat": "복지",
+      "senti": "중립",
+      "title": "화성 만세구, 치매환자 실종 후 경찰·치매안심센터 연계 논의",
+      "summary": "화성 만세구, 치매환자 실종 후 경찰과 치매안심센터 연계 논의",
+      "kw": [
+        "치매환자",
+        "실종",
+        "연계"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5nWUpYS3dQSjRSZnY2cXROUHMtaTZLdFVkTjVWNEs0dkN4MG0wdEkwWi1tOWxUX25LWVEwRW1PamtOVjVqd2RPNWw5Q09ZVHN2Sl9tczNPWDBZNVMwdUJwYno2SDI?oc=5",
+      "source": "메디포뉴스"
+    },
+    {
+      "date": "2026-12-06",
+      "cat": "산업경제",
+      "senti": "긍정",
+      "title": "화성시, 수도권 우주항공산업 핵심거점 조성 본격화",
+      "summary": "화성시, 수도권 우주항공산업 핵심거점 조성 본격화",
+      "kw": [
+        "우주항공산업",
+        "핵심거점",
+        "조성"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16eU5paWJ0SEVxUjhwelMyRlBJRlE1N2E0YXBsRnoxcTdzSlpsMzAyWkYtTzFFR3NQX3p4anZTZ3pGUnpZVGpyb21aQUtoZmw0SXZmNVRCRVlYZjVQRG9Sa3pMUnBiQjlxZkHSAW5BVV95cUxPREdxWUZfZzNrQW1JMWZsaDFOSFM1b2x6LXVrZk1FT0JnNEFUcXRPeHJiamZ4bzNXLWNJMkRCX2RyWUpKQlpWSnM1ZFJLZXB3ZWJ5ejNieEw2b0d1UFhjbHNmRDM3UU9nS1Rxbi1oZw?oc=5",
+      "source": "미디어와이"
+    },
+    {
+      "date": "2026-12-06",
+      "cat": "안전",
+      "senti": "중립",
+      "title": "화성시, 우리 아이 위협하는 겨울철 불청객 ‘RSV 감염증’... 이렇게 예방하세요!",
+      "summary": "화성시, 겨울철 RSV 감염증 주의 및 예방법 안내",
+      "kw": [
+        "RSV감염증",
+        "겨울철",
+        "예방"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9YS3BvSXZyTXZnTkdGelpWOVlxbG8zeXlicFZHSW9yVmsxSWhQUXY5SEs4eVMwaU43UElVTXpRT0J1UU1xd1ZtMXdwQ1AxYzNKdE54T2UzZ1NCUE9QVXZudVFrNndqVlkyTThDdW9TS1NqUdIBckFVX3lxTE9YS3BvSXZyTXZnTkdGelpWOVlxbG8zeXlicFZHSW9yVmsxSWhQUXY5SEs4eVMwaU43UElVTXpRT0J1UU1xd1ZtMXdwQ1AxYzNKdE54T2UzZ1NCUE9QVXZudVFrNndqVlkyTThDdW9TS1NqUQ?oc=5",
+      "source": "뉴스 따옴"
+    },
+    {
+      "date": "2026-12-06",
+      "cat": "산업경제",
+      "senti": "긍정",
+      "title": "'반도체·자동차 도시' 화성, 우주 부품 생산기지 꿈꾼다",
+      "summary": "반도체·자동차 도시 화성, 우주 부품 생산기지로 확장 추진",
+      "kw": [
+        "우주부품",
+        "반도체",
+        "자동차"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCV09qSlpVWjZWel9hV2txTU5VUFJqeG80VHNIRUdfV1pkYlcyNGtYanpQVnlOQ2pUa1drNW9BR2U1ekNKYXo0ZVhDUGYxNTNCdGZnejZrWG81WU5HQ1ZLZNIBeEFVX3lxTFBUS2NKN3BzdC1UN1NYeFIxbW95dGhjQWpEd3FUQWYwOUlhUWlsSUpWS1RLQWhjaEd6aGg0SG9RbkxOOVFpU1RvTHVzY29DSWp0bkJaWm9FdEJXbjZkMzFDd2tsLVB6aDl2MUtFckpvWWJQZzhTeWl5UA?oc=5",
+      "source": "뉴시스"
+    },
+    {
+      "date": "2026-12-06",
+      "cat": "행정",
+      "senti": "중립",
+      "title": "화성특례시의회 이계철 의장, 자율방범 유공자 표창",
+      "summary": "화성특례시의회 이계철 의장, 자율방범 유공자 표창",
+      "kw": [
+        "자율방범",
+        "표창",
+        "의장"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9EOUxVQVpRODMzRmtKQjBzV0lSbXN4QXh0SFNNZTh3c21fb3FCN2ltR3FyYWdaTUxUMHFMc1lUSG51U05UOUFzZ0hGTGFhT1d1VTNQWV93TEluQXBva2szbXlfdHd5b0V2OGlnRi1neHN5WDA?oc=5",
+      "source": "오늘경제"
+    },
+    {
+      "date": "2026-12-06",
+      "cat": "안전",
+      "senti": "긍정",
+      "title": "화성특례시의회, 주민 주도 자율방범활동 예산·제도 지원 모색",
+      "summary": "화성특례시의회, 주민 주도 자율방범활동 지원 모색",
+      "kw": [
+        "자율방범",
+        "주민참여",
+        "예산지원"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1OUUp5eTB6a0tpMEVsUnMwOW5FS19PYloyVkJjbWQ0QjB4U1VNaW1SOHh3Qmtqd0NwbEJzbTlDVDQ4R2R6N3RGT2FDVVdhLXJDU3lNeWdfM2tRSWZISFliZmlUU190MTRseHZNWVdZTdIBb0FVX3lxTE1OUUp5eTB6a0tpMEVsUnMwOW5FS19PYloyVkJjbWQ0QjB4U1VNaW1SOHh3Qmtqd0NwbEJzbTlDVDQ4R2R6N3RGT2FDVVdhLXJDU3lNeWdfM2tRSWZISFliZmlUU190MTRseHZNWVdZTQ?oc=5",
+      "source": "한스경제"
+    },
+    {
+      "date": "2026-12-06",
+      "cat": "안전",
+      "senti": "부정",
+      "title": "RSV 입원 환자 2주 새 2배 급증… 화성시, 감염 주의 당부",
+      "summary": "화성시, RSV 입원 환자 2주 새 2배 급증으로 감염 주의 당부",
+      "kw": [
+        "RSV",
+        "입원환자",
+        "감염증"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zbkJWaDhYczg3V1JiTHR4TTBaWkhsWGpRbEllS2RGYlNtSWJvLThnM0g2cW0tR0UwNzhiM0l3M1d3dHNoaFM5YXdsWXFNTm1fOFhjN3lEQ1EzaGlSZHVEeGt3Q2dINEdyU2fSAW5BVV95cUxNQkRWeFlBd0VFRGF4dXNVRGl2cHI2ckdERWJlMTMtQWhVNnhDel9HUlg1WE1UMW9zU3d4Zjg1VkllWjk1VWNzbE1FYkU5ZHhhMGVGNWdGOEcwbWN4RU1ZdkwwWVJ3aUZCOEt5NktRQQ?oc=5",
+      "source": "미디어와이"
+    },
+    {
+      "date": "2026-12-06",
+      "cat": "산업경제",
+      "senti": "긍정",
+      "title": "정명근 화성시장, 반도체·모빌리티 산업 우주항공으로 확장…수도권 핵심거점 육성 추진",
+      "summary": "화성시장, 반도체·모빌리티에서 우주항공으로 산업 확장 추진",
+      "kw": [
+        "우주항공",
+        "산업확장",
+        "거점육성"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Od0xYUzN6OHg4R0VIc2VScTRSSW5OOW90RWlodk5UWVh3YnhpZWZjeFloNjNXYzkyQXFYUmVoRnJqRDdVcVMxRElfYU9FVmVtYWxzWlE4ODIyWHZuQi13TTRYSk16ZlVQejQxWdIBbEFVX3lxTE9Od0xYUzN6OHg4R0VIc2VScTRSSW5OOW90RWlodk5UWVh3YnhpZWZjeFloNjNXYzkyQXFYUmVoRnJqRDdVcVMxRElfYU9FVmVtYWxzWlE4ODIyWHZuQi13TTRYSk16ZlVQejQxWQ?oc=5",
+      "source": "필드뉴스"
+    },
+    {
+      "date": "2026-12-06",
+      "cat": "산업경제",
+      "senti": "긍정",
+      "title": "화성특례시, 수도권 우주항공산업 핵심거점 조성 '실행전략' 구체화",
+      "summary": "화성특례시, 수도권 우주항공산업 핵심거점 조성 실행전략 구체화",
+      "kw": [
+        "우주항공산업",
+        "핵심거점",
+        "실행전략"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1uOXdOYmlzb1hvXzlXOEJUSVo5RV9VSmxRd2l2Nlg5WEVyMGdGY1N4YVRCM1dKYWRYSFdTX3k0Y3FKWWxYODhKZzdUZ1Zkb18xTGdGcXREbkZHeW16MGZRWVN3N3E3R1JwNmhXek5pRQ?oc=5",
+      "source": "기호일보"
+    },
+    {
+      "date": "2026-12-06",
+      "cat": "문화관광",
+      "senti": "긍정",
+      "title": "[포토] 화성시, 국립자연사박물관 유치 업무 협약",
+      "summary": "화성시, 국립자연사박물관 유치 업무 협약 체결",
+      "kw": [
+        "국립자연사박물관",
+        "유치",
+        "협약"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5SeXk4NWJReWpvRDRBX3lBMVhqQ0JVS3Q0RWZDdlVENW5PWTd5eFFvWUxzVk9BbVZmdVR2NFBVV3FRZ3BfUklMRmJxR0ZhcnR1VF9lejk5SlBiRldZNEc0azduWGFIMjhMQVE?oc=5",
+      "source": "suwonilbo.kr"
+    },
+    {
+      "date": "2026-12-06",
+      "cat": "안전",
+      "senti": "긍정",
+      "title": "\"내 마을은 내가 지킨다\"…화성특례시의회, 한 해 밤길 지킨 방범대원들에 감사",
+      "summary": "화성특례시의회가 밤길을 지킨 방범대원들의 활동을 감사한다.",
+      "kw": [
+        "방범대",
+        "밤길",
+        "감사"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DeElBNFVpQ0VUNGhoV21EeXFlbzNCa242RVdOTGdhYVhvdHd3OEZqQTFFY2NJSHk5NExTN0d6WUZLMUVkc250bG5yM0ZHSlFIZXBXTWFRWmx0TmpzdzExQmhmY19qM0JNRVlhYQ?oc=5",
+      "source": "경기타임스 e"
+    },
+    {
+      "date": "2026-12-06",
+      "cat": "환경",
+      "senti": "부정",
+      "title": "화성 농지에 폐기물 2만4천t 묻은 업체, 연천서도 2600t 불법매립",
+      "summary": "화성 농지에 2만4천t의 폐기물을 불법매립한 업체가 적발되었다.",
+      "kw": [
+        "불법매립",
+        "폐기물",
+        "농지"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PQTgxaUoyaldZQlpCTEEwUE5MZWt3NjhFdjZrN0xpQnVscjJfLXo2alN5ZTB4YjZwSV9mSEZVb09FWC1VY1d5d0dpU0xwM29EbENEQ010YWE4c01IUFdnV1Y0QUdocEVPZGlUNg?oc=5",
+      "source": "한겨레"
+    },
+    {
+      "date": "2026-12-06",
+      "cat": "안전",
+      "senti": "중립",
+      "title": "화성특례시의회, 민간기동자율방범연합대 종무식 참석",
+      "summary": "화성특례시의회가 민간기동자율방범연합대 종무식에 참석했다.",
+      "kw": [
+        "방범연합대",
+        "종무식",
+        "참석"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1kNlFvd192UU1Wa1MwMm90RTFvYi02ZU5ka2ZuR20yWXFSR2FuaVRNdXJRVnphbFFibEUtanBkZmptVlRwOTB6MlJ3SnZfQTRqbEJ5aHlGRnpXbFpCTzIyQUNJbldmQWluNVJiS25Db3prUQ?oc=5",
+      "source": "웹이코노미"
+    },
+    {
+      "date": "2026-12-06",
+      "cat": "산업경제",
+      "senti": "긍정",
+      "title": "[FOCUS 경기] 민선 9기 화성, AI·교통·관광으로 새 성장동력 설계",
+      "summary": "화성시가 AI·교통·관광을 새로운 성장동력으로 추진한다.",
+      "kw": [
+        "성장동력",
+        "AI",
+        "관광"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KWWNWN2cwYkE1bFAtVEZSZS1mNE1sNDBKX1E0dk1IX1hoOVpYRjZSdHN3eFNRNlE2WDE0bHlPU0FpaFRJTE8wbmZQWHpBVDIwVXc?oc=5",
+      "source": "경인일보"
+    },
+    {
+      "date": "2026-12-07",
+      "cat": "복지",
+      "senti": "중립",
+      "title": "화성특례시, '2026년 화성시외국인복지센터 사업보고회' 성료",
+      "summary": "화성특례시가 외국인복지센터 사업보고회를 개최했다.",
+      "kw": [
+        "외국인복지",
+        "사업보고회",
+        "화성특례시"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mc0RyNlVLV1gxWXBMWW95S0pEdkRFeXhlVWlwUW5KV3BjdTRIeDU1M1BBWGJJQ3pPZW9seGk4cEFHUkhubnhULW8teXhyMFIxRjE5MFpWODFqNzNhZ3M5dVJIUnJEQQ?oc=5",
+      "source": "이로운넷"
+    },
+    {
+      "date": "2026-12-07",
+      "cat": "복지",
+      "senti": "긍정",
+      "title": "화성시, 청년·임산부 심리검사비 40만원 지원…내년 3월 시행",
+      "summary": "화성시가 청년과 임산부를 위해 심리검사비 40만원을 지원한다.",
+      "kw": [
+        "청년",
+        "임산부",
+        "심리검사비"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03RDVudnY2TU83aWp5d0JpSFpnVHRRZFZrLWUxM3p5Qm5IUDhvM3RWWnRVbEZGeDlINl85WmdDZXdUVXQ3S1ZCNWEyNG1mUlBOQ0Y5b0RnSjN4YkHSAWBBVV95cUxPbXFhV0NGWml5bHl3N25TVnpBM0lzbm1JVXd5dDUxeGFuRU5YNXpSb2NTalMtOXhWLWpZZ2VlSmE5eTNBRmZjXy1DVzVqczRYZkpZMC1jMGlwUXd0S0xaQ2E?oc=5",
+      "source": "연합뉴스"
+    },
+    {
+      "date": "2026-12-07",
+      "cat": "행정",
+      "senti": "중립",
+      "title": "향남 더좋은 도시 시민 모임, 철도망 공청회 결과에 동서균형개발 촉구",
+      "summary": "향남 시민 모임이 철도망 공청회 결과에 대해 동서균형개발을 촉구했다.",
+      "kw": [
+        "향남",
+        "철도망",
+        "균형개발"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mMGNadi1waGwtajNlMk0zNTNvSmdvX3cxbHVHSDFCNDlTZkJib0Z0XzRCdW9SY3pqZkhvWUdhVnpPMDBwYV8yMGd6T1lnbzUtTERjdGMyQ0E1ZGoxcHpPdndacG4?oc=5",
+      "source": "매일일보"
+    },
+    {
+      "date": "2026-12-07",
+      "cat": "안전",
+      "senti": "긍정",
+      "title": "화성특례시의회, 화성동탄경찰서 자율방범연합대장 이·취임식 참석 “초대 연합대장의 노고에 감사, 제2대 연합대장의 새로운 출발 응원”",
+      "summary": "화성특례시의회가 동탄경찰서 자율방범연합대 이·취임식에 참석했다.",
+      "kw": [
+        "경찰서",
+        "자율방범",
+        "이임식"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9FNFR3WkpqS3ZwSTd6a24xV3BNc1F3R2JCSGJLRlJNVzZ2Q1hzaWl6VFRnSV9hRU1ZdGF4cXA1RGxvenlSMXY3cTlJR1dkTy15?oc=5",
+      "source": "경남포스트"
+    },
+    {
+      "date": "2026-12-07",
+      "cat": "환경",
+      "senti": "부정",
+      "title": "화성시, 소나무재선충병 감염목 6배 '쑥'…10억 긴급투입",
+      "summary": "화성시 소나무재선충병 감염목이 급증해 10억 원을 긴급투입했다.",
+      "kw": [
+        "소나무재선충병",
+        "감염목",
+        "환경"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TWEFaX3pJOUNDR0xwdVp2aGV1c3pUaFgtckM2WDhmdUJIZTVHaTZWdnV2QmFHdFBZYWlDM0lhODBkZFhnaTFUTlNQRFd3ZlJrTzlXMzZUMXFqYVRhWGY4LdIBeEFVX3lxTFBJLWdnd1FUWk5TWnFjVHI0TDdNamdSY0FOc3hjZ1JWYTdWRHJzV3ZGX2IxbnQyNGdua1UxTy1jQll1YzRlVVlkOFhISnU2S1IzYXJoMU9rUWh3MF9jaGRnclZGbzJLNTZDQXpUQ3hoWTduY1UtWU9fVw?oc=5",
+      "source": "뉴시스"
+    },
+    {
+      "date": "2026-12-07",
+      "cat": "행정",
+      "senti": "중립",
+      "title": "오석만 화성특례시 공보실장 “지역언론에 관심 갖고 협조하겠다”",
+      "summary": "화성특례시 공보실장이 지역언론 협조 의지를 밝혔다.",
+      "kw": [
+        "공보실장",
+        "지역언론",
+        "협조"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uZFF3Qm9wYmZJekVoRGxMSlVGWllsNHk3UkdJTlk3c3M5ek5iclNRT3NIc2E5bUxQcS0tdkdybkJYNEpVWjhCUWQtT0Z3cjFvY0VVMVRPcEQtcF9jWVY4OUh4TElZUQ?oc=5",
+      "source": "화성저널"
+    },
+    {
+      "date": "2026-12-07",
+      "cat": "행정",
+      "senti": "중립",
+      "title": "화성시 예산안 6조 원 넘어…늘어난 2조 4천억 원, 어디에 쓰나",
+      "summary": "화성시 내년 예산안이 6조 원을 넘어 증액되었다.",
+      "kw": [
+        "예산안",
+        "재정",
+        "화성시"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MRXllMVhPTUJ6RFJiWTZiOEd6Mlc1cDFjOHY5Y0NmU0FDUWVSbU9oNlNRWEdqdUhSdVVQZmFjZ2wwZUZCT0xxSGVOanRWZGN5M3ZFX3ZYcDU0UndPVC1Ub1pIelgteGJTVUJoS05zNDg?oc=5",
+      "source": "화성시민신문"
+    },
+    {
+      "date": "2026-12-07",
+      "cat": "환경",
+      "senti": "중립",
+      "title": "재난관리기금까지 꺼낸 화성시…2028년 재선충병 청정지역 도전",
+      "summary": "화성시가 재난관리기금을 투입해 2028년 재선충병 청정지역 도전을 추진한다.",
+      "kw": [
+        "재선충병",
+        "청정지역",
+        "기금"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTC1kcDl6VjRCZDlSMEItc01qY1Q0eWZFQkdzRVBOVGFJak01TG02N3pfUkxYSThnRjh2a2M3V2hRdUU1cWFwT3UtdUlGTV9pMjY1bW01UjFsblRIT0h1dElwekg4Rzk4RUtvaUhmUnROempEbW9QVXltSTV5NlVadmpVeDg?oc=5",
+      "source": "글로벌이코노믹"
+    },
+    {
+      "date": "2026-12-07",
+      "cat": "산업경제",
+      "senti": "중립",
+      "title": "아크메르 동탄 95·99 잔여 553가구, 7일 무순위 청약",
+      "summary": "아크메르 동탄의 잔여 553가구가 무순위 청약을 진행한다.",
+      "kw": [
+        "동탄",
+        "아크메르",
+        "청약"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fVUdNQURUeVpndmRRTXl6NW1ya3RrLV9uTmdTSU5GcFEyYjJEQzd5N0MxeXdGLXZUZHcxajh5cXRub3dpRFJsU0Jyblo0U2Uyb3JJTy0tcGFoMXZVUWQ4dTlqU1lBdw?oc=5",
+      "source": "비건뉴스"
+    },
+    {
+      "date": "2026-12-07",
+      "cat": "산업경제",
+      "senti": "긍정",
+      "title": "화성특례시-한국폴리텍대학, ‘첨단산업 전문인력 양성’ 업무협약 체결",
+      "summary": "화성특례시와 한국폴리텍대학이 첨단산업 전문인력 양성 협약을 체결했다.",
+      "kw": [
+        "폴리텍대",
+        "전문인력",
+        "산업"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3Vy1wTjI3eTFaQy1iSDltb21tSUd1WEx2eW4wNnA2d1loRGxXV3Z4VjNsdDdUQ2hYUjdGelVmVGRNRzNETGQzcmVoR0pyOFRwWDA1T0hnUFhWeDJVQ3d6dENzZ1FRTVhGMEE?oc=5",
+      "source": "경기시사투데이"
+    },
+    {
+      "date": "2026-12-07",
+      "cat": "행정",
+      "senti": "부정",
+      "title": "12억들인 화성시 노면청소차 ‘운영 효율성’ 도마위",
+      "summary": "화성시가 12억 원을 투입한 노면청소차의 운영 효율성 문제가 제기되었다.",
+      "kw": [
+        "노면청소차",
+        "운영효율성",
+        "예산"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ja205ck1oN0JlWWtpOFdPSEFtT2Z4alltcXFiMFpaTWYydmtRTUlGdEhtSHZxeWVnaGthTGZtTFVqWnRlcVlwNk90MUJVSXJWTmc?oc=5",
+      "source": "경인일보"
+    },
+    {
+      "date": "2026-12-07",
+      "cat": "복지",
+      "senti": "중립",
+      "title": "화성시, ‘2026년 화성시외국인복지센터 사업보고회’ 개최",
+      "summary": "화성특례시가 2026년 외국인복지센터 사업보고회를 개최했다.",
+      "kw": [
+        "외국인복지센터",
+        "사업보고회",
+        "복지"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9yLXhwYTZvZG12WjViRGRCUkNwY09NVTVCTmdGdkNMaGNUYVVidHJpekI0RVhsaE5FNlVvWlhEZVpyMUh2eE14R2g3a0JSRm1jaFlzZUVNM2sxZGRQYk9PQk1n?oc=5",
+      "source": "경기뉴스광장"
+    },
+    {
+      "date": "2026-12-07",
+      "cat": "행정",
+      "senti": "부정",
+      "title": "【행감】 24탄 ▶ 화성시보건소, 9월 말 30% 밑돈 AED 점검, 내년에는 상반기부터 챙겨야",
+      "summary": "화성시보건소의 9월 말 AED 점검률이 30% 미만으로 적절한 관리가 필요하다.",
+      "kw": [
+        "AED",
+        "보건소",
+        "점검"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUkpiLUFhLXZCaWlVYXFPTDQ1cUUzXzUzd3M4Mmt1TlRVSG9kd0lKT2k5NEhFMEZ6RkwybmNmcWdMbUFmaTIwRFVmYmJNZzN1UktORXZjd3lDY2hEY0lzb0xsU1UtNHJBckEtOERYRm5fcWtjWG10NlpLYTNZN0QyRjlaNFY?oc=5",
+      "source": "화성 투데이"
+    },
+    {
+      "date": "2026-12-07",
+      "cat": "환경",
+      "senti": "긍정",
+      "title": "화성시, 재선충병 확산 차단에 10억 긴급 투입…소나무 10만 그루 지킨다",
+      "summary": "화성시가 재선충병 확산 차단을 위해 10억 원을 긴급 투입해 소나무 10만 그루를 보호한다.",
+      "kw": [
+        "재선충병",
+        "소나무",
+        "생태"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGb2dCMElMR21mcjZLLURmM0lTUGdKaFFkZWM3bUs1MnhNQnVGamJjR3Z1bTFuWUlIclR2MldnZkphT1JRajFDVUxnVHV4T2Q2VUE2TWdKZWgzenNDUjdvVw?oc=5",
+      "source": "아시아경제"
+    },
+    {
+      "date": "2026-12-07",
+      "cat": "복지",
+      "senti": "긍정",
+      "title": "화성특례시, ‘2026년 화성시외국인복지센터 사업보고회’ 개최... 내·외국인 상생과 화합 다져",
+      "summary": "화성특례시가 2026년 외국인복지센터 사업으로 내·외국인 상생과 화합을 추진한다.",
+      "kw": [
+        "외국인복지",
+        "사업",
+        "상생"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1rT28zZE1ZM1dHZnBnNC1zR29uUW0ydDJSd0k3ay1yR01pNU1HeXlGSDZSVWNBZzltZE5FbjM0cktIUWtxSHc2NVJqUzZXWEZqWG9MQmhPenlCOW5NdzJJaGtyYWNhT0Y4TGY1SW5Cd29JZ9IBckFVX3lxTE1rT28zZE1ZM1dHZnBnNC1zR29uUW0ydDJSd0k3ay1yR01pNU1HeXlGSDZSVWNBZzltZE5FbjM0cktIUWtxSHc2NVJqUzZXWEZqWG9MQmhPenlCOW5NdzJJaGtyYWNhT0Y4TGY1SW5Cd29JZw?oc=5",
+      "source": "팝콘뉴스"
+    },
+    {
+      "date": "2026-12-07",
+      "cat": "복지",
+      "senti": "긍정",
+      "title": "\"종합심리검사비 최대 40만원 지원\"…화성시, 전국 최초 청년·임산부 정신건강 허브 가동",
+      "summary": "화성시가 전국 최초로 청년·임산부 정신건강 허브를 가동하여 심리검사비를 최대 40만 원 지원한다.",
+      "kw": [
+        "정신건강",
+        "심리검사",
+        "청년"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MX2F2NVdsNXJ5SFFZeWR0Wk8yOFYwUUFKek44NkNlVFNldjd3aGZoZmVsUzJTdkR5ZEQtYWJSMVJtZzEyb2EwR29ZbzdYa1NsS3V5d2hLdmFsdw?oc=5",
+      "source": "파이낸셜뉴스"
+    },
+    {
+      "date": "2026-12-07",
+      "cat": "안전",
+      "senti": "긍정",
+      "title": "“시민 일상 지키는 든든한 힘”... 화성동탄자율방범연합대 제2대 연합대장 취임",
+      "summary": "화성동탄자율방범연합대 제2대 연합대장이 취임하여 시민 안전을 위한 활동을 시작한다.",
+      "kw": [
+        "자율방범",
+        "연합대장",
+        "안전"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE51N0VZSTYyWTI5M2VadHhGcnFlZkZDVzJiN3dfelFRUkI4LS1XQTBTN3VYdU9JdGctdmFHRVdocEt1N1FkcG91M0NsUTBIRE9O?oc=5",
+      "source": "경남포스트"
+    },
+    {
+      "date": "2026-12-07",
+      "cat": "복지",
+      "senti": "긍정",
+      "title": "화성시, 청년 고위험군 심리검사 40만원 지원 추진",
+      "summary": "화성시가 청년 고위험군의 심리검사비 40만 원 지원을 추진한다.",
+      "kw": [
+        "정신건강",
+        "지원",
+        "청년"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE91a2tFWjdaOUZSNXhwWG1HM3NSNG9RMVBoUmNvUm1DM2VaME5IbVhHSEF6eHIyRWQ0dVRzSGdaRGIwamNaMlNZTzVKbkgzS3BwaUZIZ2NhTUdvQm1QTjVwckV3?oc=5",
+      "source": "경인미래신문"
+    },
+    {
+      "date": "2026-12-07",
+      "cat": "안전",
+      "senti": "긍정",
+      "title": "화성시의회, 소형리튬이온전지 화재 예방 조례 추진",
+      "summary": "화성시의회가 소형리튬이온전지 화재 예방 조례 추진을 추진하고 있다.",
+      "kw": [
+        "리튬이온전지",
+        "화재예방",
+        "조례"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1LVZZQU1jZmFFdHN2dkd4RERlUFN4MFMzOVlBYTRfaFNzVVlmeHYyYmRTMTVJckhHaXBGMmYzYTdMTElOQktsTjNoWmV4bUwxMV9IVGRBa1QtNGpscU40NVY0UVVzaGh2RHRDNVUwaUM?oc=5",
+      "source": "신아일보"
+    },
+    {
+      "date": "2026-12-07",
+      "cat": "행정",
+      "senti": "부정",
+      "title": "부서 수요 없이 AI 예산 6억4000만원 잡은 화성시, 전액 불용",
+      "summary": "화성시가 부서 수요 없이 AI 예산 6억4000만원을 편성해 전액 불용됐다.",
+      "kw": [
+        "AI예산",
+        "불용",
+        "예산낭비"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZWWlwbzBnMTlkaWU1WmV3Z0FtUTlHQmNOUGJWa08wUjItY2l0UGNWQTZiTHZLczVISnpZa3VKemI2d0x6c0otUFZSVkJja2FIY1hyeDF2aW1vQlhtdTNBcmJPU01KcnFzekQ0?oc=5",
+      "source": "한국신용신문"
+    },
+    {
+      "date": "2026-12-07",
+      "cat": "행정",
+      "senti": "중립",
+      "title": "김상균 화성특례시의원, ‘화성시 기후격차 해소에 관한 기본 조례안’ 대표발의",
+      "summary": "김상균 의원이 화성시 기후격차 해소 조례안을 대표발의했다.",
+      "kw": [
+        "기후격차",
+        "조례",
+        "의원발의"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JWnF0NEJ4X1FLdTNrVTVEN2psQnRDM0hldnFuRVpVeVpvamxVX29sV29WTWQzZ2p0c0t1VmlKa1hncWhwNS1rRnJSNnFlRklLbUNhczhaRV8weG42QzY5Nl9RNU9yMHZl?oc=5",
+      "source": "수도권지역뉴스"
+    },
+    {
+      "date": "2026-12-07",
+      "cat": "복지",
+      "senti": "긍정",
+      "title": "화성시, 내년부터 ‘청년 마음이음 허브사업’ 추진",
+      "summary": "화성시가 내년부터 청년 대상 심리 지원 사업을 추진한다.",
+      "kw": [
+        "청년",
+        "심리지원",
+        "허브사업"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8yRGRkWGpDZ1Rjd2dwR3plLVF3dWFmU2dwclp6Q3hXOU1vTVBvaVYyVklrVjBJTFUtTjNJbDRsOERaSU1rcE1lTms2Y1NqY3ZzVVBLUnNzLWczZ2JrdWc4cHJR?oc=5",
+      "source": "경기뉴스광장"
+    },
+    {
+      "date": "2026-12-07",
+      "cat": "행정",
+      "senti": "중립",
+      "title": "김상균 화성시의원, 기후격차 해소 조례안 대표발의",
+      "summary": "김상균 의원이 화성시 기후격차 해소 조례안을 대표발의했다.",
+      "kw": [
+        "기후격차",
+        "조례",
+        "의원발의"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11TVlLaU0xekQ5TUlZLWRBdkpQdk1LaWo4VXJITFNGWlFfTk9jeEJaWjhDNFRhZl81ajVtVld0T0k2aUFXYXVfLWVLX216UDVyVVAtcGZnMVZhenRSRFpBT08xZ1E1eEFwY3V3bnloUGg?oc=5",
+      "source": "신아일보"
+    },
+    {
+      "date": "2026-12-07",
+      "cat": "환경",
+      "senti": "긍정",
+      "title": "화성시, 소나무재선충병 방제 10억 긴급 투입",
+      "summary": "화성시가 소나무재선충병 방제에 10억원을 긴급 투입했다.",
+      "kw": [
+        "재선충병",
+        "방제",
+        "재난기금"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1JZ3FybjR2dWU1ZDVGRnNjMl8wcVZOcmdjMnhicUs5T01nZXRabzV1dl9VRlFlN2lmRDJuWDJadEhjcU43V3JpT0JTamdYZC1uSS00c29Nc1ZsY0JZOGlmbTBn?oc=5",
+      "source": "경인미래신문"
+    },
+    {
+      "date": "2026-12-07",
+      "cat": "환경",
+      "senti": "긍정",
+      "title": "정명근 화성시장, 소나무재선충병 확산 차단 총력...재난관리기금 10억 원 긴급 투입",
+      "summary": "정명근 시장이 소나무재선충병 확산 차단을 위해 10억원 긴급 투입을 주도했다.",
+      "kw": [
+        "재선충병",
+        "차단",
+        "재난기금"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QanZ3eThjRzljSVlSaHA5bDNiZE9Tc2sxMk01WlBNZEk0QWNtWUgzNFd1aW5BRldhdndPZmQ1Y29KNnJ6UVg5dzhMUjRaSFFnNW9KX1pyTHZEZ9IBWEFVX3lxTE9QWVY1a1pxNFYxWWNYTVhUMXZkcHFCRlpwMElubnM4LU9Mc0tjN0hKLWpFVE1EUnJjV0pWTXZ6SmJkQnBnVmhiTlEtcGlXa2RMQm5ZNHphNEI?oc=5",
+      "source": "아주경제"
+    },
+    {
+      "date": "2026-12-07",
+      "cat": "환경",
+      "senti": "긍정",
+      "title": "화성시, 소나무재선충병 확산 차단에 재난관리기금 긴급 투입",
+      "summary": "화성시가 소나무재선충병 확산 차단에 재난관리기금을 긴급 투입했다.",
+      "kw": [
+        "재선충병",
+        "차단",
+        "재난기금"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9JLVQ3YWd6a3pBaFlRaUtYRU56REFyV3NXaHFZV1FYYm8weEg3SEVxakw2RDVNQWl6NjBuRXdFT0hrNXBaUm16RUJlWWgwcUFrbkJ4aVIycHJMMngzZEpaVkp3?oc=5",
+      "source": "경기뉴스광장"
+    },
+    {
+      "date": "2026-12-07",
+      "cat": "문화관광",
+      "senti": "긍정",
+      "title": "화성특례시의회, 제17회 화성시동요대회 참석 “17회째 이어온 동요의 무대, 어린이들의 고운 노랫소리로 감동 전해”",
+      "summary": "화성특례시의회가 제17회 화성시동요대회에 참석해 어린이 문화 행사를 지원했다.",
+      "kw": [
+        "동요대회",
+        "어린이",
+        "문화행사"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1yYmxBVWNnRHdib19ZZGN0SGhVQThvVG05dVRoeXdxQmFfZUp0V2xLTWlDUlFLQkY1alR0Z0ZLeXBGV2VkOXg1Zzg5WUFGZUVR?oc=5",
+      "source": "경남포스트"
+    },
+    {
+      "date": "2026-12-07",
+      "cat": "환경",
+      "senti": "긍정",
+      "title": "[위클리오늘] 화성시, 재선충병 의심목 발견 즉시 재난관리기금 10억 투입해 선제 차단 주목",
+      "summary": "화성시가 재선충병 의심목 발견 시 재난관리기금 10억원으로 선제 차단했다.",
+      "kw": [
+        "재선충병",
+        "선제차단",
+        "재난기금"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zdWVTNi11YmkyWlJXRWtETTBiVHRWalFkbzR0ZG8xUjJiVzNiUkp2MDZZQjcyOUhoaXdtdkJFcURDaVBBWm5IcUh2dW5DVDVlRGFZU3RET0tNbnpWMG1lQ1IzR29NYUViM2R1Nnh3?oc=5",
+      "source": "위클리오늘"
+    },
+    {
+      "date": "2026-12-07",
+      "cat": "복지",
+      "senti": "긍정",
+      "title": "마음 아픈 청년·임산부 돕는다…화성, 심리검사 지원",
+      "summary": "화성시가 청년과 임산부 대상 심리검사를 지원한다.",
+      "kw": [
+        "심리검사",
+        "청년",
+        "임산부"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tOVltNF93MEU2RndZdWY0S3VjTXNOQlg3TkxpNlNLdzFYb005Y09RWmw1WUpYc0xlZjNROU0tREk0ZzQzNFJOTFZ2NnNYek1Dak11U3R3c0dvUQ?oc=5",
+      "source": "브릿지경제"
+    },
+    {
+      "date": "2026-12-07",
+      "cat": "복지",
+      "senti": "긍정",
+      "title": "화성특례시, 내년부터 ‘청년 마음이음 허브사업’ 추진… 정신건강 안전망 강화",
+      "summary": "화성시가 청년 정신건강 지원을 위해 내년부터 '청년 마음이음 허브사업'을 추진한다.",
+      "kw": [
+        "청년정책",
+        "정신건강",
+        "복지사업"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9DZTBpYVk2TF9xclBkUzFyb3B3bGMwQ3NqTUh0czJ1M0RhQmNwZ090c1hyYjlSeERrZHpFWHF6ZzJMcUVyUlBNbGhvUVluX0QzMTUyN2k1SmlScXoxRmRJMHdMalAyRlZZ?oc=5",
+      "source": "경기시사투데이"
+    },
+    {
+      "date": "2026-12-07",
+      "cat": "환경",
+      "senti": "긍정",
+      "title": "화성특례시, 소나무재선충병 확산 차단 위한 방제 추진",
+      "summary": "화성시가 소나무재선충병 확산을 차단하기 위해 방제를 추진했다.",
+      "kw": [
+        "소나무재선충병",
+        "산림보호",
+        "방제"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0tM01MR0V6SDJYZjRzSTltbWw3cGZMcmhta2w2TmliZGEtWm5lOWktNUhKNG9iZGIyZ1A4cGVZZm8tTXBadDhyRVg2UVhicGkzS0Z5QjM4Z3MzU2pLRExmdm5lZE10dzM2Z2FjemZGRDVTTVpM?oc=5",
+      "source": "글로벌뉴스통신GNA"
+    },
+    {
+      "date": "2026-12-07",
+      "cat": "환경",
+      "senti": "긍정",
+      "title": "화성 소나무 지키는 29개 마을 방제선",
+      "summary": "화성의 29개 마을이 소나무재선충병 방제선을 구성해 산림을 보호하고 있다.",
+      "kw": [
+        "소나무재선충병",
+        "산림보호",
+        "주민참여"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6NnZBY0pzTVRTOHhidDdrMzFjamtON0J3THZRRmJDV2ZqZk03c3IzSk9CemZvSFRObnpjeHpqM3otTS14RERCV01rV1VqbkZpa1Btc2s0dUQwZG8?oc=5",
+      "source": "한국소통투데이"
+    },
+    {
+      "date": "2026-12-07",
+      "cat": "환경",
+      "senti": "긍정",
+      "title": "정명근 화성시장 “재선충병 골든타임 놓칠 수 없어”…방제에 재난관리기금 10억 투입",
+      "summary": "정명근 화성시장이 소나무재선충병 방제에 재난관리기금 10억을 투입하겠다고 밝혔다.",
+      "kw": [
+        "소나무재선충병",
+        "산림보호",
+        "예산투입"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBCeEtHMG9vZHlWZFFrbGNmZGlXeVFfekdFZkYxbGtBNzFRXzZEMlZCNDVtYzRfV3gyNmExZGFRN3NpZHNvVEdDWXUzN3o1aDctY1Y0OUwxN3BxdFpfRl90c3JxNDBGZkE5Uk1ORlFfU0hoMGM5aUJXMTVwQlU?oc=5",
+      "source": "비욘드포스트"
+    },
+    {
+      "date": "2026-12-07",
+      "cat": "환경",
+      "senti": "긍정",
+      "title": "\"화성의 소나무 마지막 한 그루 까지 지키겠다\"정명근 화성시장, 재선충병 확산 차단에 행정력 집중…재난관리기금 10억 원 긴급 투입",
+      "summary": "화성시장, 재선충병 확산 차단을 위해 재난관리기금 10억 원 긴급 투입",
+      "kw": [
+        "재선충병",
+        "소나무",
+        "재난관리기금"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqcDRSeU5iVlI2NEZLWXY5a0piS0J4NGN0cjktSUdqbFhycXhpVFZOaW1GRlg1czVxblBNcFgtMzFDWktraUxreVBtb2l5aEl2VkFQVm84NnRVazUwbTR6WUFlOWpkWGphOG05cU53?oc=5",
+      "source": "투어코리아"
+    },
+    {
+      "date": "2026-12-07",
+      "cat": "산업경제",
+      "senti": "긍정",
+      "title": "화성특례시, 수도권 우주항공 거점 실행전략 구체화 착수",
+      "summary": "화성특례시, 수도권 우주항공 거점 조성 실행전략 구체화 착수",
+      "kw": [
+        "우주항공산업",
+        "거점",
+        "실행전략"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLbXEyS093QU5VWGV6dmNCSTNPMWx6VTFZcTNQLWpfUEVVYkdlY21UU1M1bHlZMGxvSDBuQnAwWXZoN2xxZnlMcEwzb1F0cmw1YnB1VjRuWlBNcTVFQ2ZWUEZNeXFwWjZwTXkzT1hVZVMyZw?oc=5",
+      "source": "디스커버리뉴스(DISCOVERYNEWS)"
+    },
+    {
+      "date": "2026-12-07",
+      "cat": "복지",
+      "senti": "긍정",
+      "title": "화성특례시 만세구보건소, 치매 지역사회협의체 회의 개최",
+      "summary": "화성특례시 만세구보건소, 치매 지역사회협의체 회의 개최",
+      "kw": [
+        "치매",
+        "지역사회협의체",
+        "만세구"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBnbVZ6aF9MU0NpWWExWi1PQ2dzTTg1VHlBbk55NXlYSmJrRldNNnhxcV9wQ2RWVWt6dXNkVERTclBjS0o1d3FpdmI4T3VDYWx4TVNUS1BsR0p4YW9CeVhYY1c5eFJTcGNmM1ZFb0ZqOGk3cG8?oc=5",
+      "source": "배리어프리뉴스"
+    },
+    {
+      "date": "2026-12-07",
+      "cat": "행정",
+      "senti": "긍정",
+      "title": "김상균 화성특례시의회 도시건설위원장, ‘기후격차 해소’ 조례 대표발의… 취약계층 보호 나선다",
+      "summary": "화성특례시의회 도시건설위원장, 기후격차 해소 조례 대표발의",
+      "kw": [
+        "기후격차",
+        "조례",
+        "취약계층"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9PenNNYjNmWDNhNGhVQWxjd3dXbzc2emZNakhDbEhLWVhMMjNfVHBUWjRXRUxZRkNvRGJ6MmIzSlJRZw?oc=5",
+      "source": "화성인터넷신문"
     }
   ],
   "dropped": {
-    "count": 54,
+    "count": 70,
     "reason": "제목에 화성시 단서가 없거나 동음이의어로 판단",
     "samples": [
-      "【행감】 20탄 ▶ 농식품유통과..수향미 포장재에 1억 8,000만원, 어디에 썼는지 답 못 했다",
-      "대구한의대, 장애학생 꿈 키우는 맞춤형 직업체험",
-      "쇼트트랙 최민정, 월드 투어 1,000ｍ 5개 대회 연속 우승 좌절(종합)",
-      "우리 아이 위협하는 겨울철 불청객 ‘RSV 감염증’… 이렇게 예방하세요",
-      "남양유업·정식품, 단백질 커피·고단백 두유 내세운 마케팅 강화",
-      "쇼트트랙 최민정, 월드투어 1000m 5개 대회 연속 우승 좌절(종합)",
-      "12월 울릉도에 시간당 100㎜ 극한호우…이례적 겨울 폭우",
-      "키친플라워 다담 세라믹 인덕션 뚝배기 냄비, 16cm+16cm, 1세트",
-      "최민정 쇼트트랙 월드투어 1000m 5개 대회 연속 우승 좌절",
-      "영진약품 \"관리종목 지정 사과…5대 1 주식병합·사업 재편\"",
-      "경기남부 420만 시민 숙원 풀리나…경기남부광역철도 국가철도망 계획안 반영",
-      "박유천 전 연인 황하나 남편, 40대 사업가 설",
-      "[반려동물] 생활고에 버려지고 몸집 커져 외면받고…사비로 버티는 보호소",
-      "다음 주 9666가구 청약…지방 대단지 3곳에만 5324가구",
-      "기상청, 울릉군에 호우 경보…울릉군 재난안전대책본부 가동",
-      "수원 관통 경기남부광역철도, 5차 국가철도망 계획안 반영",
-      "'박유천 前약혼녀' 황하나, 재판 동행한 남편 정체…\"40대 사업가, 유명인 No\"",
-      "수원 등 4개 시가 발굴한 경기남부광역철도, 국가계획안에",
-      "[트렌드줌인] 요거트에 단백질 더하고 커피와 섞고…일상형 영양 보충 제품 확대",
-      "경기남부광역철도·GTX-D·E·F, 국가철도망 계획안에 담겼다"
+      "수원시, 경기남부광역철도 반영…격자형 철도망 구축 탄력",
+      "남양유업, 네이버서 연말 할인 행사…주력 제품 최대 66% 할인",
+      "포토뉴스",
+      "수원시, 경기남부광역철도 신규 반영…격자형 철도망 탄력",
+      "분유부터 커피까지 '가격 뚝'…남양유업, 최대 66% 할인",
+      "철도망 확충에 수도권이 들썩 들썩…\"우리 동네 6개 노선 지난다\"",
+      "수원 철도망 대전환…경기남부광역철도 반영",
+      "“12월 한달 남양유업 폭탄세일 잡자”…커피·분유 등 최대 66% 할인",
+      "경기남부광역철도 국가철도망 계획안 반영…수원 격자형 철도망 구축 본궤도",
+      "남양유업, 연말 할인전 진행…주력 제품 최대 66% 할인",
+      "수원 전철역 14곳에서 30곳 가까이 늘어날 전망…이재준 시장 “격자형 철도망 완성 눈앞”",
+      "남양유업, 연말 장바구니 부담 낮춘다…분유·단백질·커피 최대 66% 할인",
+      "한국 쇼트트랙, 월드투어 5차 혼성·남자 계주 동반 우승",
+      "김용찬 경기도의원, 경기남부광역철도 반영 환영…\"개통까지 힘 모을 것”",
+      "남양유업, 네이버서 연말 할인 행사…분유·단백질·커피 최대 66% 할인",
+      "‘은퇴 시즌 맞나’ 최민정, 또 아웃코스 부스터→‘혼성 계주 금빛 질주’",
+      "이재준 수원시장 “격자형 광역철도망 완성”…경기남부광역철도 계획안 반영",
+      "남양유업, 네이버 브랜드스토어 연말 기획전...주력 제품 최대 66% 할인",
+      "'이렇게 잘하는데 무슨 은퇴야' 최민정, 1000m 5연패 실패→혼성 계주서 金 되찾았다 '쇼트트랙 여제 클래스'",
+      "수원시 주도 '경기남부광역철도' 제5차 국가철도망 구축계획안 신규 반영"
     ]
   },
   "briefs": {
-    "all": "전체 기간 [[w]]부정기사 859건(7%)[[/w]] 중 행정 분야가 382건으로 압도적이며, 안전(269건)과의 격차가 크다. [[b]]2026-11-04일에 41건이 집중[[/b]]되어 있으니 해당 날짜의 행정 관련 보도부터 확인이 필요하다.",
-    "7": "최근 7일간 [[w]]부정기사는 19건(3%)[[/w]]으로 제한적이나, 행정(8건) 외에도 교통과 안전이 각각 4건씩 분산되어 있다. 2026-12-03일 7건 중 행정이 3건인 점을 감안하면 그 외 교통·안전 관련 부정 보도도 별도 모니터링이 필요하다.",
-    "30": "최근 30일 [[w]]부정기사 211건(7%)[[/w]]의 절반 이상이 행정(115건)에 집중되어 있고, 안전(54건)이 그 뒤를 따르는 양극화 구조다. [[b]]11월 중순 행정 관련 집중 보도 사건[[/b]]이 있었던 것으로 보이니 그 이후 관련 후속 보도 현황을 점검하는 것이 우선이다."
+    "all": "전체 기간 [[w]]부정기사 867건(7%)[[/w]] 중 행정 분야가 386건으로 압도적이며, 안전 271건과의 격차가 115건입니다. [[b]]2026-11-04일에 41건이 집중[[/b]]되었으므로 해당 날짜의 행정 관련 보도를 먼저 검토할 필요가 있습니다.",
+    "7": "최근 7일간 [[w]]부정기사 23건(4%)[[/w]]으로 전체 기간 대비 비율이 낮으며, 행정 11건 외에 안전·환경 등 여러 분야에 분산되어 있습니다. 2026-12-03일 7건이 최고 수치이므로 해당 날짜부터 확인하시기 바랍니다.",
+    "30": "최근 30일 [[w]]부정기사 215건(7%)[[/w]]의 대부분이 행정(117건)에 집중되어 있으며, 2위 안전(56건)과 3배 이상의 차이가 있습니다. [[b]]행정 분야 부정 보도의 집중도가 높으므로[[/b]] 해당 분야의 주요 이슈를 우선 파악하시기 바랍니다."
   },
-  "briefs_updated": "2026-12-06 12:48",
+  "briefs_updated": "2026-12-07 11:27",
   "issues": {
-    "updated": "2026-12-06 12:48",
+    "updated": "2026-12-07 11:27",
     "items": [
+      {
+        "label": "화성 농지에 폐기물 2만4천t 묻은 업체, 연천서도 2600t 불법매립",
+        "count": 2,
+        "sources": 2,
+        "first": "2026-12-06",
+        "last": "2026-12-06",
+        "cat": "환경",
+        "titles": [
+          "화성에 폐기물 2.4만t 묻은 업체, 연천에도 2600t 불법매립 혐의",
+          "화성 농지에 폐기물 2만4천t 묻은 업체, 연천서도 2600t 불법매립"
+        ]
+      },
       {
         "label": "화성특례시의회 문화체육위원회, 출연기관 주의 지적 “화성시인재육성재단, 대표이사 선임에서부터 정관·규정 충돌까지”",
         "count": 2,
@@ -166977,82 +168011,70 @@
           "화성시인재육성재단 대표이사 선임 무산…화성특례시의원 9명 공동입장 발표",
           "화성시인재육성재단 대표이사 선임 무산… 입장문 발표"
         ]
-      },
-      {
-        "label": "장동희 화성시의원, 도시공사 안전관리 부실 질타…체육·추모시설 전수점검 촉구",
-        "count": 2,
-        "sources": 2,
-        "first": "2026-11-24",
-        "last": "2026-11-24",
-        "cat": "안전",
-        "titles": [
-          "장동희 화성시의원, 화성도시공사 안전관리 부실 질타…“시설 전반 전수조사해야”",
-          "장동희 화성시의원, 도시공사 안전관리 부실 질타…체육·추모시설 전수점검 촉구"
-        ]
       }
     ]
   },
   "today": {
-    "updated": "2026-12-06 12:48",
+    "updated": "2026-12-07 11:27",
     "items": [
       {
-        "label": "화성에 폐기물 2.4만t 묻은 업체, 연천에도 2600t 불법매립 혐의",
-        "count": 1,
-        "sources": 1,
+        "label": "화성 농지에 폐기물 2만4천t 묻은 업체, 연천서도 2600t 불법매립",
+        "count": 2,
+        "sources": 2,
         "first": "2026-12-06",
         "last": "2026-12-06",
         "cat": "환경",
         "titles": [
-          "화성에 폐기물 2.4만t 묻은 업체, 연천에도 2600t 불법매립 혐의"
+          "화성에 폐기물 2.4만t 묻은 업체, 연천에도 2600t 불법매립 혐의",
+          "화성 농지에 폐기물 2만4천t 묻은 업체, 연천서도 2600t 불법매립"
+        ],
+        "score": 68,
+        "state": "확산 중"
+      },
+      {
+        "label": "화성시, 소나무재선충병 감염목 6배 '쑥'…10억 긴급투입",
+        "count": 1,
+        "sources": 1,
+        "first": "2026-12-07",
+        "last": "2026-12-07",
+        "cat": "환경",
+        "titles": [
+          "화성시, 소나무재선충병 감염목 6배 '쑥'…10억 긴급투입"
         ],
         "score": 60,
         "state": "신규"
       },
       {
-        "label": "[연무대] ‘사거리 1km 총구’… 화성시 총기 행정 쇄신 시급",
+        "label": "12억들인 화성시 노면청소차 ‘운영 효율성’ 도마위",
         "count": 1,
         "sources": 1,
-        "first": "2026-12-04",
-        "last": "2026-12-04",
-        "cat": "안전",
+        "first": "2026-12-07",
+        "last": "2026-12-07",
+        "cat": "행정",
         "titles": [
-          "[연무대] ‘사거리 1km 총구’… 화성시 총기 행정 쇄신 시급"
+          "12억들인 화성시 노면청소차 ‘운영 효율성’ 도마위"
         ],
-        "score": 46,
-        "state": "진행 중"
-      },
-      {
-        "label": "화성 동탄서 승용차가 오토바이 추돌 후 인도 돌진...3명 중경상",
-        "count": 12,
-        "sources": 10,
-        "first": "2026-11-27",
-        "last": "2026-11-28",
-        "cat": "안전",
-        "titles": [
-          "화성 동탄서 승용차가 이륜차 치고 인도 돌진…3명 다쳐",
-          "화성 동탄서 승용차 인도로 돌진…보행자 등 3명 부상",
-          "화성 동탄서 승용차 인도 돌진 사고...보행자 등 3명 부상",
-          "화성 동탄서 승용차가 오토바이 치고 인도 돌진…3명 부상",
-          "화성 동탄서 승용차가 오토바이와 부딪힌뒤 인도 돌진…3명 부상",
-          "동탄서 승용차가 오토바이 들이받고 인도 돌진…3명 중경상",
-          "화성 동탄서 승용차기 오토바이 추돌 후 인도 돌진...3명 중경상",
-          "화성 동탄서 SUV 인도로 돌진…오토바이 운전자 등 3명 부상",
-          "동탄서 신호 위반 차량, 오토바이 충돌 뒤 인도로 돌진 : 사회",
-          "화성 동탄구서 신호 위반 차량 인도 돌진…오토바이 운전자 등 3명 부상",
-          "신호 위반 SUV가 오토바이 ‘쾅’...동탄 사고로 3명 부상",
-          "화성 동탄서 승용차가 오토바이 추돌 후 인도 돌진...3명 중경상"
-        ],
-        "score": 45,
-        "state": "종결"
+        "score": 60,
+        "state": "신규"
       }
     ],
-    "surge": []
+    "surge": [
+      {
+        "cat": "환경",
+        "recent": 3,
+        "days": 3,
+        "base": 2,
+        "base_days": 12,
+        "base_daily": 0.17,
+        "ratio": 6.0
+      }
+    ]
   },
   "ops": {
     "runs": 100,
     "days": 33,
-    "since": "2026-11-03",
-    "last": "2026-12-06",
+    "since": "2026-11-04",
+    "last": "2026-12-07",
     "failures": 3,
     "span": 34,
     "skipped": 1
@@ -167070,19 +168092,19 @@
     "note": "팀원 다섯 명이 기사 100건을 나눠 검수한 결과. 겹친 구간에서 한 사람이라도 「틀림」이라 했으면 틀린 것으로 셌다. 너그럽게 세면 분야 95%·긍부정 87%가 된다."
   },
   "keyword_notes": {
-    "updated": "2026-12-06 12:48",
+    "updated": "2026-12-07 11:27",
     "window": "최근 30일",
     "items": {
-      "동탄": "지난달 200건의 기사 중 [[b]]긍정 105건으로 호평[[/b]]이 주를 이루었으나, 교통 혼잡과 개발 지연, [[w]]부정 17건[[/w]]의 주택 공급 과잉 우려가 산업경제 분야에서 지속적으로 제기되고 있습니다.",
-      "화성시": "109건 보도 중 [[b]]긍정 평가가 과반[[/b]]을 차지했으나, 수원 군공항 이전 논쟁으로 [[w]]부정 기사 5건[[/w]]이 모두 행정 갈등 관련으로 집중되어 있으니 주의 깊은 모니터링이 필요합니다.",
-      "광역버스": "[[b]]69건 전수 긍정 평가로 교통 분야 최고의 호감도[[/b]]를 기록했으며, 시민 편의 증진 관련 뉴스가 주요 내용입니다.",
-      "향남": "58건 중 산업경제 뉴스가 대다수이나, [[w]]부정 기사 3건[[/w]]이 읍·동 전환 추진 과정의 인프라 부족 우려와 부실 공사 의혹 등으로 나타나 사업 추진 시 세심한 관리가 요구됩니다.",
-      "AI": "[[b]]긍정 평가 48건으로 압도적 호응[[/b]]을 얻었으나, 돌봄 로봇 등 AI 도입 사업은 공공 체계 내 실질적 작동을 위한 보완책이 필요한 것으로 보입니다.",
-      "HLB제약": "53건의 산업경제 보도가 모두 긍정적이어서 [[b]]지역 제약산업 성과 홍보의 주요 소재[[/b]]로 활용 가치가 높습니다.",
-      "복지": "52건의 보도가 [[b]]부정 사례 없이 순수 긍정만 기록[[/b]]하며, 시민 삶의 질 향상 관련 주요 성과 분야입니다.",
-      "돔구장": "[[b]]29건의 긍정 평가로 문화관광 사업에 대한 기대감이 높으며[[/b]], 대형 문화시설 조성의 실질적 홍보 효과가 나타나고 있습니다.",
-      "의회": "37건 중 대부분이 중립·부정 톤의 행정 뉴스인데, [[w]]부정 2건[[/w]]이 의원 월정수당 개정과 인사 논란 등 투명성 관련 이슈이므로 의회 소통 강화가 필요합니다.",
-      "병점": "36건 중 [[w]]부정 2건[[/w]]이 모두 부실공사와 환경 문제로 나타나, [[b]]도시개발 사업의 품질 관리[[/b]]가 주민 신뢰 확보의 핵심 과제입니다."
+      "동탄": "지난달 199건으로 가장 많은 기사량을 기록했으며 긍정 기사(103건)가 대부분이나, [[w]]부정 기사(16건)[[/w]]에서는 웨딩홀 개장 연기, 아파트 미달, 성범죄 논란 등이 다루어지고 있어 주의가 필요합니다.",
+      "화성시": "110건 기사 중 행정 분야가 65건으로 주류를 이루고 있으며, [[w]]부정 기사 5건은 모두 수원군공항 이전 반대와 관련[[/w]]되어 있어 이 사안에 대한 시정의 입장 전달이 중요합니다.",
+      "광역버스": "[[b]]부정 기사가 0건으로 모두 긍정적인 보도(68건)[[/b]]이며, 교통 분야 기사 65건을 포함해 화성시의 대중교통 개선 정책이 긍정적으로 평가받고 있습니다.",
+      "향남": "59건 기사 중 산업경제 분야가 46건으로 대부분인데, [[w]]부정 기사 3건에서는 인프라 미확충 우려, 위법 광고물, 전환 시기상조 주장[[/w]] 등이 제기되고 있습니다.",
+      "AI": "59건 기사 중 긍정 기사가 49건으로 압도적이지만, [[w]]부정 기사 2건[[/w]]에서 AI 돌봄의 공공성 문제와 실증 사례가 함께 다루어지고 있습니다.",
+      "HLB제약": "[[b]]부정 기사 0건으로 순수 긍정 보도만 39건 기록[[/b]]했으며, 산업경제 분야 53건 중 대부분을 차지해 화성시 제약 산업의 성장을 대표하는 긍정적 뉴스입니다.",
+      "복지": "[[b]]54건 모두 부정 기사 없이 긍정 기사 49건으로 집계[[/b]]되어, 화성시의 복지 정책과 사업이 언론에서 일관되게 호평받고 있습니다.",
+      "의회": "40건 기사 중 행정 분야 31건을 차지하고 있으나, [[w]]긍정 기사는 5건에 불과하고 부정 기사 2건에서 의원 월정수당 처리 절차, 인재육성재단 대표 선임 무산 등이 비판[[/w]]되고 있습니다.",
+      "돔구장": "[[b]]부정 기사 없이 긍정 기사 29건으로만 보도[[/b]]되었으며, 문화관광 22건을 포함해 화성시의 주요 문화시설 프로젝트가 호의적으로 평가받고 있습니다.",
+      "병점": "36건 기사 중 [[w]]부정 기사 2건에서 종친회 건물 부실공사와 주택 블록의 소음·악취 문제[[/w]]가 지적되어, 이 지역 개발 사업의 품질 관리와 민원 해결에 주목할 필요가 있습니다."
     }
   }
 }
