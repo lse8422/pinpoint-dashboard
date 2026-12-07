@@ -1,47 +1,156 @@
 {
- "collected": "2026-12-06",
+ "collected": "2026-12-07",
  "window": "최근 14일",
- "from": "2026-11-22",
- "to": "2026-12-06",
+ "from": "2026-11-23",
+ "to": "2026-12-07",
  "method": "구글 뉴스 RSS를 도시별 단일 검색어로 같은 날 같은 조건으로 수집하고, 같은 AI 모델·같은 지시문으로 분야와 긍부정을 판정했습니다. 기사 수는 수집 시점에 좌우되므로 비교에 쓰지 않고 부정 비율만 견줍니다. 분야별 값은 표본이 5건 이상인 분야만 담았습니다. 비율을 만든 부정 기사를 도시마다 최근 8건까지 함께 담았습니다.",
  "cities": [
   {
-   "name": "성남시",
-   "pop": 920000,
-   "count": 81,
-   "neg": 6,
-   "ratio": 7.4,
+   "name": "고양시",
+   "pop": 1080000,
+   "count": 78,
+   "neg": 8,
+   "ratio": 10.3,
    "cats": {
     "행정": {
-     "count": 37,
+     "count": 20,
      "neg": 4
     },
     "산업경제": {
-     "count": 6,
+     "count": 11,
      "neg": 0
     },
     "교통": {
-     "count": 8,
-     "neg": 1
-    },
-    "환경": {
-     "count": 11,
-     "neg": 1
-    },
-    "복지": {
-     "count": 11,
-     "neg": 0
-    },
-    "안전": {
-     "count": 1,
+     "count": 19,
      "neg": 0
     },
     "문화관광": {
-     "count": 7,
+     "count": 9,
      "neg": 0
+    },
+    "복지": {
+     "count": 9,
+     "neg": 0
+    },
+    "환경": {
+     "count": 7,
+     "neg": 1
+    },
+    "안전": {
+     "count": 3,
+     "neg": 3
     }
    },
    "neg_items": [
+    {
+     "title": "“임금 체불에 회장 직무정지까지”… 풍전등화 고양시체육회, 구원투수 7파전 막 올랐다",
+     "date": "2026-12-06",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5uVV8xWG94MEo2MG0tNzdxS2tsWjd1emRJMnozbmFCYkQ4Y2RnZlNLR1JONjEwblAzNHpRVC1ERGN4YjFXWUtsYzluRm5HR3k1T2g0SVdaQXZYRTVsTjFMejN3Y1hNaDVr?oc=5",
+     "source": "녹색경제신문",
+     "cat": "행정"
+    },
+    {
+     "title": "고양시 행신동 주민들, 레미콘공장 이전 반대 릴레이 1인시위 돌입",
+     "date": "2026-12-06",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXXzI1eUZFeF9Eejd2V3B2RHlsb0k5ekhIQmZ3aVpMY0RjejRkQmNhSWNvVU15UGs0WWpBMnZ0VWo5UHowbmVxYXc3Y0g3VDBQYnozbjh0YlMtQzc0NjdoNFlPT3F0WGowZ25Tdmp6eW4?oc=5",
+     "source": "신아일보",
+     "cat": "안전"
+    },
+    {
+     "title": "‘햇빛연금’ 공언한 고양시, 공영주차장 태양광은 뒷걸음질",
+     "date": "2026-12-04",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vYzVZSzZ0OUFTR25Kb3RwbGpGYXhKcnNFVGw0RVZQX1A2d2hUWjR1Q2xKRmtEVUtKTmk3QU9TRDhha2dKVlJZU0k2RHJocS1RdC15c2hEeU9HUzhLU0ZNc2RDRER5Q2xsM3c?oc=5",
+     "source": "고양신문",
+     "cat": "환경"
+    },
+    {
+     "title": "고양시 고교 침입해 전선 220m 잘라낸 50대…“팔아서 생활비 쓰려”",
+     "date": "2026-12-04",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xQ1UtMGZPSG5tRGt0MVFZenY0V2ExdzNQVjVqcTh3TnhLYk5lWWFCMncyeXluVTJuMmdJUGRCZGZNOXJFdDhlOHZkdlBTSmdZMmNNN3BrYVlaWF8xelNGWWI3QTl4alhaZWp3RjE0UWV2aFZBZkHSAWZBVV95cUxQSm1XZC1PRTRCclgtajdUWEZBQU1wYlZrZnc4T0tiUmFvc3hmWTgyNTB3NU1PLS1VaEltd0V3Qy1ZZlZqdmkwT3JaamZXYlhhQUxPSDhGY3FRMHg1SUo4VUVEWWRBZnc?oc=5",
+     "source": "동아일보",
+     "cat": "안전"
+    },
+    {
+     "title": "'선거법 위반' 경기북부 단체장 중 민경선 고양시장만 기소",
+     "date": "2026-12-04",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zY0FuX19HZng2c0d6REViLTlNY1FfSGtCU19FUG4tTTRaYm1kYzgtOTdrRzVuNjgwd3pPMTlSRXd5UTktUE9CNklzN2JWWUMtWDc5MXdmY0g5eVnSAWBBVV95cUxQSF9QNkhlZ0x1Q0oyU3lUTk1jX3VTbzFaWlFfTE1ONkZMdUJrcXNmVmRyRFZ5d19ZdnNLTTJWVGFMN2tJVFNwcGdfdl9PcDZ0SjZhWVZjMzhFMG9CWC1sck4?oc=5",
+     "source": "연합뉴스",
+     "cat": "행정"
+    },
+    {
+     "title": "고양시 민경선 시장, 공직선거법·정치자금 위반 혐의로 불구속 기소",
+     "date": "2026-12-03",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84N3NtcWxBMTVKLWcyalI3VzJMbWJsdTVBb1h2YUhXMHZmcWd4MURXYXA4ZWUzTjRWeG03SUJIMDR2aDJfN3dwWEFFNUlQTUMyZ3BLVlZucGhCZHJaVWsta2NUZ0tBRm5UbDB2dk00a0M?oc=5",
+     "source": "인천일보",
+     "cat": "행정"
+    },
+    {
+     "title": "고양시 한 사거리서 승용차간 충돌…1명 사망",
+     "date": "2026-12-03",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XbzVyZUtad0hGYkpaVGJsVkQ5NTU1MFlxVzVzM2hyeFZKVVVZV190dkItcUhjTU9ma2IzR1lvRkZUaklKVWNYRW4zRXRSTXVJdzE0VWVBTG9IZ3Y4c2VMOVNWenRfaTl1eVBNcEszcw?oc=5",
+     "source": "기호일보",
+     "cat": "안전"
+    },
+    {
+     "title": "고양시, 과태료 등 징수율 35%로 하락",
+     "date": "2026-11-26",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5oblQyLWpUYmVaTEFUUER5SHA4RU4wQlB2ZjUyTW1Vd0I1QWpJRW9QT3FTWGdYdmtyUDczelBSS0FZcVNXV0txeGM5REluN2NRdFQ1NGk1U2p3OHh5V2FYRG40QklkUWFrbFRr?oc=5",
+     "source": "서울경제TV",
+     "cat": "행정"
+    }
+   ]
+  },
+  {
+   "name": "성남시",
+   "pop": 920000,
+   "count": 88,
+   "neg": 7,
+   "ratio": 8.0,
+   "cats": {
+    "환경": {
+     "count": 9,
+     "neg": 0
+    },
+    "산업경제": {
+     "count": 2,
+     "neg": 0
+    },
+    "행정": {
+     "count": 40,
+     "neg": 5
+    },
+    "교통": {
+     "count": 9,
+     "neg": 1
+    },
+    "복지": {
+     "count": 15,
+     "neg": 0
+    },
+    "문화관광": {
+     "count": 9,
+     "neg": 0
+    },
+    "안전": {
+     "count": 4,
+     "neg": 1
+    }
+   },
+   "neg_items": [
+    {
+     "title": "성남시, 1주택자 재산세 한시 경감안, 상임위 이어 본회의서도 부결",
+     "date": "2026-12-06",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4tcnRMb21DdnRycUpMMXdvRGJMSjFHVUtNT0VGanNNeldFc1hzdnN3WXhGd0JkYWdkaW5RYWZDSkFER0RFQUpfWGpSa3Z5OXE1VHc1ZThDZUxDclN4MDN5QjZ3?oc=5",
+     "source": "경기신문",
+     "cat": "행정"
+    },
+    {
+     "title": "‘성남시의료원’ 대립 언제까지…‘위탁 삭제 조례 관철’ 또 충돌",
+     "date": "2026-12-06",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uQ0JPNlh2akJoX1RWSTZGS2NOcmNVd0FpbGQ3dkdfNzFSX0dJeVgxZmdfYU04VjBiNDREUjJCVFFzT0NJMjlFUldIWWlqMzFqc3c?oc=5",
+     "source": "경인일보",
+     "cat": "행정"
+    },
     {
      "title": "성남시 재산세 감면 조례안, 시의회 본회의서 최종 부결",
      "date": "2026-12-05",
@@ -64,11 +173,11 @@
      "cat": "행정"
     },
     {
-     "title": "성남시, '엇갈린 하천 행정' …탄천 물길 복원 vs 카약체험 위해 '보 가동 수심 확보'",
-     "date": "2026-12-03",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9oNVEzNGpJZVlwMTVvVzZFa3JQY0FzdkZ1a2JjcnBZcmhBSDRlOTU3WWtlX3hSdXVlTlJfQXJScDM5YUtZazFaTHZteGxLUG9jUUd0WHVpS2pDVktZSjNDZUU2bkhvbkNLZ05TcG11TUMzQQ?oc=5",
-     "source": "https://www.newscenterkorea.com/",
-     "cat": "환경"
+     "title": "백진규 성남시의원, 노인학대 시설 감독과 재발 방지 대책 촉구",
+     "date": "2026-12-04",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40aHVMcXduNG01V094QkxNQ09rZWtocG1mQjM4bDRmNzR1c0pSaDRJY2dqWmFXZURHY0lUOEpQcGNiUVlvcE5lT2NFWlExbU4zME9BZTNXOWo4YlB6ejZ4QS1rc08?oc=5",
+     "source": "매일일보",
+     "cat": "안전"
     },
     {
      "title": "성남시의회 최옥희 의원, “도촌·야탑 장래역 가능성 스스로 차단하는 성남시 강력 질타”",
@@ -76,134 +185,74 @@
      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE01UWktYnk2VjZEbWU3dVdQeWd4c2RZVmRaaVN4ZWlfODhoeXZBSjU5VHExbWl5b3FyZjVrN0xabnVFT2M?oc=5",
      "source": "성남포커스",
      "cat": "교통"
-    },
-    {
-     "title": "김일성·김정일 생일은 언제?... 성남시 초등생 학습지 논란",
-     "date": "2026-12-01",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTVRXWm5seE1VcjBWS0Z1R1lELVNpb1hHSEZ4a29VQnpkX295QkFDWXgxQnRYaDlXWDhGX3VQZHF5Zy1vOE9falJzRnFZcUpGNVN4SUtKWWJzM1JjNEhyck95X1RLZUk2NFFDQ3VtUmhnMXhtVXRrNVVrVDlKa0dKR1prbmNiQ0R1bnRkekxPM3E?oc=5",
-     "source": "조선일보",
-     "cat": "행정"
-    }
-   ]
-  },
-  {
-   "name": "고양시",
-   "pop": 1080000,
-   "count": 85,
-   "neg": 6,
-   "ratio": 7.1,
-   "cats": {
-    "산업경제": {
-     "count": 11,
-     "neg": 0
-    },
-    "문화관광": {
-     "count": 14,
-     "neg": 0
-    },
-    "환경": {
-     "count": 8,
-     "neg": 1
-    },
-    "행정": {
-     "count": 18,
-     "neg": 3
-    },
-    "교통": {
-     "count": 17,
-     "neg": 0
-    },
-    "복지": {
-     "count": 15,
-     "neg": 0
-    },
-    "안전": {
-     "count": 2,
-     "neg": 2
-    }
-   },
-   "neg_items": [
-    {
-     "title": "‘햇빛연금’ 공언한 고양시, 공영주차장 태양광은 뒷걸음질",
-     "date": "2026-12-04",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vYzVZSzZ0OUFTR25Kb3RwbGpGYXhKcnNFVGw0RVZQX1A2d2hUWjR1Q2xKRmtEVUtKTmk3QU9TRDhha2dKVlJZU0k2RHJocS1RdC15c2hEeU9HUzhLU0ZNc2RDRER5Q2xsM3c?oc=5",
-     "source": "고양신문",
-     "cat": "환경"
-    },
-    {
-     "title": "'선거법 위반' 경기북부 단체장 중 민경선 고양시장만 기소",
-     "date": "2026-12-04",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIX1A2SGVnTHVDSjJTeVROTWNfdVNvMVpaUV9MTU42Rkx1Qmtxc2ZWZHJEVnl3X1l2c0tNMlZUYUw3a0lUU3BwZ192X09wNnRKNmFZVmMzOEUwb0JYLWxyTtIBYEFVX3lxTFBIX1A2SGVnTHVDSjJTeVROTWNfdVNvMVpaUV9MTU42Rkx1Qmtxc2ZWZHJEVnl3X1l2c0tNMlZUYUw3a0lUU3BwZ192X09wNnRKNmFZVmMzOEUwb0JYLWxyTg?oc=5",
-     "source": "연합뉴스",
-     "cat": "행정"
-    },
-    {
-     "title": "고양시 고교 침입해 전선 220m 잘라낸 50대…“팔아서 생활비 쓰려”",
-     "date": "2026-12-04",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xQ1UtMGZPSG5tRGt0MVFZenY0V2ExdzNQVjVqcTh3TnhLYk5lWWFCMncyeXluVTJuMmdJUGRCZGZNOXJFdDhlOHZkdlBTSmdZMmNNN3BrYVlaWF8xelNGWWI3QTl4alhaZWp3RjE0UWV2aFZBZkHSAWZBVV95cUxQSm1XZC1PRTRCclgtajdUWEZBQU1wYlZrZnc4T0tiUmFvc3hmWTgyNTB3NU1PLS1VaEltd0V3Qy1ZZlZqdmkwT3JaamZXYlhhQUxPSDhGY3FRMHg1SUo4VUVEWWRBZnc?oc=5",
-     "source": "동아일보",
-     "cat": "안전"
-    },
-    {
-     "title": "송금희 고양시의원 \"고양도시공사 사장 후보자, 4천억대 만기 앞두고 차환·재무 대책 부실\"",
-     "date": "2026-12-04",
-     "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5KMTBwdG83ZFUzRW95aTBOSk1MaFp3LWNSOUcyUEVkYzhTUVFnWHBSTkJaSFR4WEhWUEg3VDF3?oc=5",
-     "source": "인디포커스",
-     "cat": "행정"
-    },
-    {
-     "title": "고양시 민경선 시장, 공직선거법·정치자금 위반 혐의로 불구속 기소",
-     "date": "2026-12-03",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84N3NtcWxBMTVKLWcyalI3VzJMbWJsdTVBb1h2YUhXMHZmcWd4MURXYXA4ZWUzTjRWeG03SUJIMDR2aDJfN3dwWEFFNUlQTUMyZ3BLVlZucGhCZHJaVWsta2NUZ0tBRm5UbDB2dk00a0M?oc=5",
-     "source": "인천일보",
-     "cat": "행정"
-    },
-    {
-     "title": "고양시 한 사거리서 승용차간 충돌…1명 사망",
-     "date": "2026-12-03",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XbzVyZUtad0hGYkpaVGJsVkQ5NTU1MFlxVzVzM2hyeFZKVVVZV190dkItcUhjTU9ma2IzR1lvRkZUaklKVWNYRW4zRXRSTXVJdzE0VWVBTG9IZ3Y4c2VMOVNWenRfaTl1eVBNcEszcw?oc=5",
-     "source": "기호일보",
-     "cat": "안전"
     }
    ]
   },
   {
    "name": "화성시",
    "pop": 1000000,
-   "count": 96,
-   "neg": 4,
-   "ratio": 4.2,
+   "count": 94,
+   "neg": 7,
+   "ratio": 7.4,
    "cats": {
-    "교통": {
-     "count": 6,
-     "neg": 0
-    },
     "산업경제": {
-     "count": 13,
+     "count": 9,
      "neg": 0
-    },
-    "행정": {
-     "count": 21,
-     "neg": 2
     },
     "복지": {
-     "count": 25,
+     "count": 23,
      "neg": 0
     },
-    "문화관광": {
-     "count": 11,
+    "환경": {
+     "count": 6,
+     "neg": 2
+    },
+    "행정": {
+     "count": 26,
+     "neg": 3
+    },
+    "교통": {
+     "count": 9,
      "neg": 0
     },
     "안전": {
-     "count": 15,
+     "count": 12,
      "neg": 2
     },
-    "환경": {
-     "count": 5,
+    "문화관광": {
+     "count": 9,
      "neg": 0
     }
    },
    "neg_items": [
+    {
+     "title": "화성시 소나무재선충병 감염목 1년 새 6배 급증…재난기금 10억 투입",
+     "date": "2026-12-07",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1BUi1xRVdreUJDT0s1UHd5WHhwVk02SGVxRHU4OWhTeW1oZjhjMmJtMUpTQy1nVzU0NlRxMklUOGhLZzA1Vm9ZaWZWS1FjNnU0ZExmdDJ6S1NNUEZVakFFbzBFYm9kTTI4QmfSAW9BVV95cUxPeDR6QnFxYUFTRXlEbFFSQ2xkY0V1UWVidXUwUUFEby1GVGJfQl9naWkwb0lIN0pTNFVWVGdZUXJaSzBuVFotdjFTVHRLUDIyT0dYejRMaVgwME52M2JLMXo3SGE3NXdvRE1GWXIxMms?oc=5",
+     "source": "머니투데이",
+     "cat": "환경"
+    },
+    {
+     "title": "화성시, 소나무재선충병 감염목 6배 '쑥'…10억 긴급투입",
+     "date": "2026-12-07",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TWEFaX3pJOUNDR0xwdVp2aGV1c3pUaFgtckM2WDhmdUJIZTVHaTZWdnV2QmFHdFBZYWlDM0lhODBkZFhnaTFUTlNQRFd3ZlJrTzlXMzZUMXFqYVRhWGY4LdIBeEFVX3lxTFBJLWdnd1FUWk5TWnFjVHI0TDdNamdSY0FOc3hjZ1JWYTdWRHJzV3ZGX2IxbnQyNGdua1UxTy1jQll1YzRlVVlkOFhISnU2S1IzYXJoMU9rUWh3MF9jaGRnclZGbzJLNTZDQXpUQ3hoWTduY1UtWU9fVw?oc=5",
+     "source": "뉴시스",
+     "cat": "환경"
+    },
+    {
+     "title": "12억들인 화성시 노면청소차 ‘운영 효율성’ 도마위",
+     "date": "2026-12-07",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ja205ck1oN0JlWWtpOFdPSEFtT2Z4alltcXFiMFpaTWYydmtRTUlGdEhtSHZxeWVnaGthTGZtTFVqWnRlcVlwNk90MUJVSXJWTmc?oc=5",
+     "source": "경인일보",
+     "cat": "행정"
+    },
+    {
+     "title": "화성시 공무원들 “행감·예산심의 중 호통·비하성 발언…사기 떨어진다”",
+     "date": "2026-12-06",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5laTNRSVVwVjNQVlJZejQ5cU56c3JwLTk4RkhnUXdSeENJNWZWQ293aldIeGZjRmxwQWxsdlY1NjRLdDF2aURGQ2NrNGFMVDA0al9SUXAyS3JKbXJaLXYweTVTYVJldkhORXB4N1Mwcw?oc=5",
+     "source": "중부일보",
+     "cat": "행정"
+    },
     {
      "title": "[연무대] ‘사거리 1km 총구’… 화성시 총기 행정 쇄신 시급",
      "date": "2026-12-04",
@@ -224,49 +273,42 @@
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zdDJfdnJFcXhoNVBnOGRka0IwNEtIeG0wS1NxcXpLLUV2YXFJbHRhdjZOVEplNWhWMzhsZEpEa3drNWF4NzJGSS0zZEJEbVI1WF84WHROWmlRLTAyakd0LXVIOS1lMHpOX19TNURWQ0w4cHM?oc=5",
      "source": "스페셜타임스",
      "cat": "안전"
-    },
-    {
-     "title": "화성시, 팔탄매립장 공법선정 '공정성 논란'… \"블라인드 위반 업체 평가 제외, 관행상 근거\"",
-     "date": "2026-11-25",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1MMTZ1ZGJmUEFfYzdHTGZLOEJiT3dMUXJSWWRxNnRQMkR3MnhYbU9fbEIxWEhCdlkzV08wd1U4V21BQU5aVGdMSXVLc2NULXRwV0pOdzVtZnd2TFNxUnU1NE01WHN5bXpyZFhr?oc=5",
-     "source": "투데이경제",
-     "cat": "행정"
     }
    ]
   },
   {
    "name": "용인시",
    "pop": 1070000,
-   "count": 91,
-   "neg": 3,
-   "ratio": 3.3,
+   "count": 92,
+   "neg": 4,
+   "ratio": 4.3,
    "cats": {
+    "교통": {
+     "count": 19,
+     "neg": 0
+    },
+    "행정": {
+     "count": 33,
+     "neg": 1
+    },
+    "복지": {
+     "count": 12,
+     "neg": 1
+    },
+    "환경": {
+     "count": 6,
+     "neg": 1
+    },
     "산업경제": {
      "count": 10,
      "neg": 0
     },
-    "환경": {
-     "count": 10,
-     "neg": 0
-    },
-    "교통": {
-     "count": 17,
-     "neg": 0
-    },
-    "행정": {
-     "count": 28,
-     "neg": 3
-    },
     "안전": {
-     "count": 11,
-     "neg": 0
-    },
-    "복지": {
-     "count": 11,
-     "neg": 0
+     "count": 6,
+     "neg": 1
     },
     "문화관광": {
-     "count": 4,
+     "count": 6,
      "neg": 0
     }
    },
@@ -276,14 +318,21 @@
      "date": "2026-12-04",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FVDFqOEdjLXY2YkNnQ25VZ01KVXVsbXRnODdtNFFUdS1hcTFQR2Fadl9ZdUl4Q0ZEY1BveEhYLVlIeklqUWZrZjVFZTNpNjRBeHR3ejVSZk1EQ29pLXFVallNanE?oc=5",
      "source": "용인신문",
-     "cat": "행정"
+     "cat": "복지"
     },
     {
      "title": "[시리즈 193] 용인시 하수도 민간투자사업에 올해만 494억 원…경전철까지 합하면 999억 원, 시민 재정부담 이대로 괜찮은가?",
      "date": "2026-12-03",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5sdk05UEdKY3czQzk0Q045RUNKTXNmLWZSc2ZHckY2RVVFYWtYN1hySXlzR2s2ZlZZUzI0Z0JEelI1SzNwNmxFeGJqbFNUeHNMbE10ZzljUjF6c25XaW9jdThtOE9wQXRh0gFrQVVfeXFMT25Dc2JsVGRaLW51eXdTQmZjaTBvSGd3WV9vOFY4MVpWSUxudjM0LUZJY2JqaEZGbWhvQVQzZTc1WVBLc0lUbE1GTkFqQ1UyTUNmSXpuNXlDRlpmYWhCd0ZFTUtHMHVwZXp5RHc?oc=5",
      "source": "경기남부저널",
-     "cat": "행정"
+     "cat": "환경"
+    },
+    {
+     "title": "용인시, 체육계 인권 실태조사…과거 조사 후속조치 논란 속 재점검",
+     "date": "2026-12-02",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kUy1tZVlxaWhnNFZQcDd0UTI0N2JTTl9JLUNDLWF6dHhSbE11THAtNllZTGgxXzVFMEt5R1FxVE5Rd1VFUWQ0dnJVLXVuUXlrdlljSHRYcUR1bmo1OXlxazNCMlpkRDBiN2RfazhkONIBc0FVX3lxTE4yeS1PTkFYQWxVVUpaUWtMUVFqT3RWY1JUcmZzcEZOcnNBN3FJZ1Z0WmdpUGZvWFNXVk1XbFdMc1JsQjg3M0lDNzRDQUVpZV9hQk5sMl9nT2Q1UzZscUZhWUFRTHRJUU1jVGVXd0FmMjFUcWs?oc=5",
+     "source": "뉴스웍스",
+     "cat": "안전"
     },
     {
      "title": "용인시 홍보대사 예산 42% 증액…용인시의회 활동계획 미비 지적",
@@ -297,16 +346,28 @@
   {
    "name": "수원시",
    "pop": 1190000,
-   "count": 82,
-   "neg": 0,
-   "ratio": 0.0,
+   "count": 88,
+   "neg": 1,
+   "ratio": 1.1,
    "cats": {
-    "행정": {
-     "count": 34,
+    "복지": {
+     "count": 22,
      "neg": 0
     },
-    "복지": {
-     "count": 20,
+    "환경": {
+     "count": 3,
+     "neg": 0
+    },
+    "교통": {
+     "count": 9,
+     "neg": 0
+    },
+    "안전": {
+     "count": 6,
+     "neg": 1
+    },
+    "행정": {
+     "count": 33,
      "neg": 0
     },
     "문화관광": {
@@ -314,23 +375,19 @@
      "neg": 0
     },
     "산업경제": {
-     "count": 10,
-     "neg": 0
-    },
-    "교통": {
-     "count": 3,
-     "neg": 0
-    },
-    "안전": {
-     "count": 6,
-     "neg": 0
-    },
-    "환경": {
-     "count": 1,
+     "count": 7,
      "neg": 0
     }
    },
-   "neg_items": []
+   "neg_items": [
+    {
+     "title": "“수원시 재난 대응, 약자 보호에 한계”",
+     "date": "2026-12-07",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE12MzdUS1VOYlBZeTNybkVaMHdzanVWYWZjWDA3cWRsSW4xZ1BKVzdROGl2REJsdmlDSXptUXRoem0tY19RSE5WeXdYMXNkNkppWFVrdV9TUGM4N285cUd0dTJaRnZQdWtmWi1xNkx5MA?oc=5",
+     "source": "기호일보",
+     "cat": "안전"
+    }
+   ]
   }
  ]
 }
