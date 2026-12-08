@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-08 16:05",
+  "updated": "2026-12-08 17:07",
   "source": "구글 뉴스 RSS",
   "method": "AI 분류",
-  "count": 12117,
+  "count": 12146,
   "items": [
     {
       "date": "2026-08-02",
@@ -168735,6 +168735,48 @@
       "source": "현대일보"
     },
     {
+      "date": "2026-12-07",
+      "cat": "교통",
+      "senti": "긍정",
+      "title": "신미숙 도의원 “동탄~청주공항 광역철도 제5차 국가철도망 반영 환영”",
+      "summary": "동탄~청주공항 광역철도가 제5차 국가철도망에 반영되었다.",
+      "kw": [
+        "동탄청주공항철도",
+        "광역철도",
+        "국가철도망"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1Nb0JISVVkZUFIQ1owNThwVU51SkNOVTJwUTliaW9Lb1d1dDhmRE1KTlV3RHQxUGVxTHVtclJFY1BYZw?oc=5",
+      "source": "화성신문"
+    },
+    {
+      "date": "2026-12-07",
+      "cat": "산업경제",
+      "senti": "긍정",
+      "title": "웹에이전시 소이정, 동탄제일병원 홈페이지 리뉴얼 구축…2026 지디웹 WINNER 선정",
+      "summary": "동탄제일병원 홈페이지가 리뉴얼되어 웹어워드를 수상했다.",
+      "kw": [
+        "동탄제일병원",
+        "홈페이지리뉴얼",
+        "지디웹"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSX3ZYMExOY2F3Uzdpa0ZkSUt5eG55WFktay1uQklnODR5Ymo2MlVXNEc1MVdXcVVlck5DelVaZTkwVURmaW9pZEtkOFIycEg5Tm5N?oc=5",
+      "source": "유스연합"
+    },
+    {
+      "date": "2026-12-07",
+      "cat": "안전",
+      "senti": "중립",
+      "title": "화성특례시 산림에 번진 재선충병 비상…10억 원 긴급 투입해 확산 차단 나섰다",
+      "summary": "화성특례시가 산림 재선충병 확산 차단에 10억 원을 긴급 투입했다.",
+      "kw": [
+        "재선충병",
+        "산림",
+        "긴급투자"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxNVBHRHNjd3QwQ0dZN2h4Q3p5RmRRSkR1d2p0cFRVdXZEeGVTcXVVXzZwVXB6bHFuRF9FbENmYWhmME85R3NLTXlXektBTEZzYVZ6UDJRN2hqUFZheGc?oc=5",
+      "source": "이런뉴스"
+    },
+    {
       "date": "2026-12-08",
       "cat": "안전",
       "senti": "부정",
@@ -170245,42 +170287,406 @@
       ],
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE02RXhKOWZuZmFKOUc4bFJGQ25Cc2NkRHZ3TFQ4OHFWbHlLcFduaTJLX1FoRHU1R29zVWVzNVR0S0pBZ0d3WEJjSTEyTXd4Y0NaaGt4WFN5YklGM2ZmRThrdtIBeEFVX3lxTE5VWEJjV19yRm56UkJ6MVpHMElmd0hRR2VLR0s5SVdVbjg2T29xNTJWYUtFOEFUdEQ3SGVGNC1kWkNfTGVodjJXUUhBTUFYcERMcEVJNDVmYWFNblEyT3JieDFwdllZb2ZJLTFZOFFtUFI5VGVZVlAycw?oc=5",
       "source": "뉴시스"
+    },
+    {
+      "date": "2026-12-08",
+      "cat": "산업경제",
+      "senti": "긍정",
+      "title": "화성특례시·한국폴리텍대학, 첨단산업 기술인력 양성 ‘맞손’",
+      "summary": "화성특례시와 한국폴리텍대학이 첨단산업 기술인력 양성을 위해 협력한다.",
+      "kw": [
+        "화성특례시",
+        "기술인력양성",
+        "첨단산업"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZVHlhZjFCUndtTzhtbFIzc2owMk9oWnIwb3ZnZlVPdDhVYTRaN0szLWRoTjJSMTZ4V2JKTG5Zei1keWtrOWRYWGJtY04wQWI3RWRrOFNWS0RGbjBaMDJ4VURR?oc=5",
+      "source": "경기신문"
+    },
+    {
+      "date": "2026-12-08",
+      "cat": "산업경제",
+      "senti": "긍정",
+      "title": "화성특례시, 삼성전자·ASML과 반도체산업 중장기 육성 전략 논의",
+      "summary": "화성특례시가 삼성전자·ASML과 반도체산업 중장기 육성 전략을 논의한다.",
+      "kw": [
+        "반도체산업",
+        "삼성전자",
+        "ASML"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53a1hJdHRDSVJ0cHROQ2xMVW1JbTNwNnRLTFpjcEdGaVl4enZaN1haS1NOZjZYbzhUTVhBWmQ0bHdZMTdsX0xvV3hReWh5T2p4NjEzT21JYmphd2QtclBNRl9SZXV5UQ?oc=5",
+      "source": "www.kgdm.kr"
+    },
+    {
+      "date": "2026-12-08",
+      "cat": "교통",
+      "senti": "긍정",
+      "title": "송옥주 의원, “신안산선 송산그린시티 연장\", 경기남부동서횡단선 제5차 국가철도망 추가검토사업 반영",
+      "summary": "송옥주 의원이 신안산선 송산그린시티 연장과 경기남부동서횡단선의 국가철도망 추가검토 반영을 추진한다.",
+      "kw": [
+        "신안산선",
+        "송산그린시티",
+        "철도망"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52eHhnYTRXNzlIRjBPZVdJUncyQkFVcXVVMlNuNExaNjB4S1hHakFjdXRmLU10Sm1YMms0NTNJdEExc1JNVzNzN3dkODJTUGIzWHkwYTFXMUc4aC1jUThaQkZQWXozZ3lncW9ZRlZjd3VFMDZz?oc=5",
+      "source": "경기종합뉴스"
+    },
+    {
+      "date": "2026-12-08",
+      "cat": "교통",
+      "senti": "중립",
+      "title": "김상균 화성시의원 “경기남부 동서횡단선 신규 반영·GTX-C 동탄 연장해야”",
+      "summary": "김상균 화성시의원이 경기남부동서횡단선 신규 반영과 GTX-C 동탄 연장을 주장한다.",
+      "kw": [
+        "동서횡단선",
+        "GTX-C",
+        "동탄"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE00WFJQQktkT3BjZ3FlVHlmVW1FbEc0aWtSeXJJYkt2eWxtVlhfYUJ4SExPbzdEQWt5ZkhOWVBiQkdxLTVHU08zQmdzY0Noc0xZaTJuTV9ZM0VUNnRXMXBVcF93?oc=5",
+      "source": "경기신문"
+    },
+    {
+      "date": "2026-12-08",
+      "cat": "산업경제",
+      "senti": "긍정",
+      "title": "화성시, 삼성전자·ASML과 반도체 발전전략 모색",
+      "summary": "화성시가 삼성전자·ASML과 반도체 발전전략을 모색한다.",
+      "kw": [
+        "반도체",
+        "삼성전자",
+        "발전전략"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3THJaMGtXdHFqRXBqZGtHaW00RXRvWXhLLUlNbnV3QlZwR2pPYzVHZWdWSEJNSVVNaEp3UUNhSlF2N1VfNkNYX2FIQl9CS1VkWklwOHE3di1SX1V0N3ZLRHQxenc?oc=5",
+      "source": "서울경제TV"
+    },
+    {
+      "date": "2026-12-08",
+      "cat": "행정",
+      "senti": "부정",
+      "title": "화성 108만 특례시 이면의 지역격차…송현미 의원 대책 촉구",
+      "summary": "송현미 의원이 화성 108만 특례시 이면의 지역격차 문제에 대한 대책을 촉구한다.",
+      "kw": [
+        "지역격차",
+        "화성특례시",
+        "불균형"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Id0JERks4eE1iLTNScXV0U1RFMVp6VFdTNTZDOTFsRndaNjlaZVA0eDNJVDA3S2h0WUxNcVNUVXRrS1Ryblh5ajJJcjZ6dUQ0NlNURk1Ia2F0ZVpoMXdXSGRwWTk?oc=5",
+      "source": "서울경제TV"
+    },
+    {
+      "date": "2026-12-08",
+      "cat": "행정",
+      "senti": "긍정",
+      "title": "화성특례시의회 최청환 도시건설위원회 부위원장, \"교통복지에서 지형균형발전까지... 주민 숙원사업 해결에 앞장\"",
+      "summary": "최청환 도시건설위원회 부위원장이 교통복지와 지역균형발전을 위한 주민 숙원사업 추진을 강조한다.",
+      "kw": [
+        "도시건설",
+        "교통복지",
+        "주민숙원"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wSkU3TWRCRE4zenBGbl9DSm5YdW5MT2ViZmxybnJZd2pDT0toOVZYbGtPNi01OUVwM05ORXg4eEVBNVRJbXdTaUtjcksxd2xpdENCblowRVFkTHFWU1ctVjl2bHl6X1JpSTlPRHFOVkRFdw?oc=5",
+      "source": "뉴스 따옴"
+    },
+    {
+      "date": "2026-12-08",
+      "cat": "환경",
+      "senti": "긍정",
+      "title": "화성시 기후격차 해소 조례안 상임위 통과…취약계층·중소기업 맞춤 지원",
+      "summary": "화성시 기후격차 해소 조례안이 상임위를 통과하여 취약계층과 중소기업에 맞춤 지원을 제공한다.",
+      "kw": [
+        "기후격차",
+        "취약계층",
+        "조례"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAta01mTVNic0JMQnYxVmNlNC1Qc3R1T0dJYU9VdXZmUlVqcHh2NHNXT1FFb2prZy1lb1k0b3ljVmtKak5jSmZvWEdqWXpoNDQ2MHpPTXhFUmMxU29jLXcyWURn?oc=5",
+      "source": "경기신문"
+    },
+    {
+      "date": "2026-12-08",
+      "cat": "산업경제",
+      "senti": "긍정",
+      "title": "화성시, 지역 특성 담은 반도체산업 육성 나선다",
+      "summary": "화성시가 지역 특성을 반영한 반도체산업 육성을 추진한다.",
+      "kw": [
+        "반도체산업",
+        "지역특성",
+        "산업육성"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IMldtUno3eXdTa1NwN2JOQlp5cUtTSjZYYWpkcUxvU01CVzVHRXBtUFJTbXJFajlUbFM1X25NWGtXa0lKNEpvc0tid016aFhEMUZrWGFhM09SckgySFFaRQ?oc=5",
+      "source": "NSP통신"
+    },
+    {
+      "date": "2026-12-08",
+      "cat": "문화관광",
+      "senti": "중립",
+      "title": "아이스크림에듀, 동탄서 2027학년도 고교 입시 전략 설명회 열어",
+      "summary": "아이스크림에듀가 동탄에서 2027학년도 고교 입시 전략 설명회를 개최한다.",
+      "kw": [
+        "동탄",
+        "입시전략",
+        "설명회"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpRXhKemU5eWlEc0pzTkJXcTNNT3ZmQ2JqcXdubVdCZlJxV2d6Uk5Fd0pfSmlJMEdZUk4xSVBUX0paUDBYLTlIdXhBWmxveDF1MEdndWhBbFB0MDFlZlNLdGV2Uzc1eW5VcHBV0gFvQVVfeXFMT2hKVXZIZ24yMEpZXzNTSy1KeDAyWTF6cy1xMEpSWDdua2x6NlZnbUdHZnpBXzJwazBtZ0dDM2JuVmYzT0ZkVEhtZlM2b2haUlZTc0w4QVRCR2pUOEVqd1l3WDNXalE2RnExbThFWVJB?oc=5",
+      "source": "더퍼블릭"
+    },
+    {
+      "date": "2026-12-08",
+      "cat": "산업경제",
+      "senti": "중립",
+      "title": "화성시의회 예결특위, AI혁신센터·AI허브 현장 점검",
+      "summary": "화성시의회 예결특위가 AI혁신센터·AI허브를 현장 점검한다.",
+      "kw": [
+        "AI혁신센터",
+        "AI허브",
+        "현장점검"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01WDdzVTFmSlhwY0tWQ0tEZnBrY2phSnBKOGNUY3NVbXI2Ty05Q29vdFZodVgycFdWUDFMd0dtbXYzSWVqY1F4WHQxNDd6T3UxcFd5dm4ySHM5MFNiT2pTWE5QUnNueldoZFN4N1g2ME5qRnh2ZHYxMWo5Y2U4QzjSAX9BVV95cUxNNVg3c1UxZkpYcGNLVkNLRGZwa2NqYUpwSjhjVGNzVW1yNk8tOUNvb3RWaHVYMnBXVlAxTHdHbW12M0llamNReFh0MTQ3ek91MXBXeXZuMkhzOTBTYk9qU1hOUFJzbnpXaGRTeDdYNjBOakZ4dmR2MTFqOWNlOEM4?oc=5",
+      "source": "뉴데일리 경기"
+    },
+    {
+      "date": "2026-12-08",
+      "cat": "행정",
+      "senti": "긍정",
+      "title": "화성특례시의회, 미래전략국 신설·정원 148명 증원 조례안 의결",
+      "summary": "화성특례시의회가 미래전략국 신설과 148명 증원 조례안을 의결한다.",
+      "kw": [
+        "미래전략국",
+        "정원증원",
+        "조례"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFByemhwY0otaDVLQnJvd2x3VmtjQTdXdjBkNnJGSGdHcVFya0VuREcxc0VYOUU4U3VQeVcyTklXeENrNmd4OGJHOFBmYWVkcEgxVEFSdmI3Z0s0Ry1hZ0dxQnJR?oc=5",
+      "source": "경기신문"
+    },
+    {
+      "date": "2026-12-08",
+      "cat": "문화관광",
+      "senti": "긍정",
+      "title": "화성시문화관광재단, 성평등가족부‘가족친화인증’재인증 획득",
+      "summary": "화성시문화관광재단이 성평등가족부 가족친화인증을 재인증 획득한다.",
+      "kw": [
+        "문화관광재단",
+        "성평등",
+        "가족친화"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQcHNMUWUydUlYQkhjWkFhcWpoS2VFS2ZkWTh2WTA3eV9xUHJIZXJpR2R3bC1USlplN0p3ay1SQlh4cmp4bHo1WkQxczJqdUhqTnVtbDBoNVBsYV9WZk5GaVhYOEhHZHBmQ1lsNWlR?oc=5",
+      "source": "서프라이즈뉴스"
+    },
+    {
+      "date": "2026-12-08",
+      "cat": "행정",
+      "senti": "중립",
+      "title": "화성시 공사장 관리 조례 제정",
+      "summary": "화성시가 공사장 관리를 위한 조례를 제정했다.",
+      "kw": [
+        "공사장관리",
+        "조례제정",
+        "화성시"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tOUlUOVZjaW9ackxGSDBMcnh0QzU0TUtlVV91dUJya0NTb25LOENiMXBYT181akMtbVBOYlh0RUxOT0YxRkNqRHR5YTZTWFBWNFNFTXlNT3hrVWY2YzJ4ZGVSejBBTHZ5anc?oc=5",
+      "source": "경기도민일보 미디어"
+    },
+    {
+      "date": "2026-12-08",
+      "cat": "행정",
+      "senti": "중립",
+      "title": "화성시의회, 「지방의회법」 제정 촉구 결의안 채택…시정 현안도 점검",
+      "summary": "화성시의회가 지방의회법 제정 촉구 결의안을 채택했다.",
+      "kw": [
+        "지방의회법",
+        "결의안",
+        "시정현안"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE85Tm54WGhMelJ3M3FiMHk1YTZ6Wm1VYUMxSEZ0cGF0YUZrbzFYRGE3NG8tOVBRUlA4VkxkOUl4YW1rRHRSUTZQMV9YaGFRblR3OVg3SG5RQTNIUGxsbDlaTFhkbU0xYUdSNXlYbkJB?oc=5",
+      "source": "현대일보"
+    },
+    {
+      "date": "2026-12-08",
+      "cat": "행정",
+      "senti": "중립",
+      "title": "화성시의회, 4개 구청 출범 후 첫 행정감사…공공시설·예산집행 집중 점검",
+      "summary": "화성시의회가 4개 구청 출범 후 첫 행정감사를 실시했다.",
+      "kw": [
+        "행정감사",
+        "공공시설",
+        "예산집행"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSM3ljak5PUTJoVlh1OVZRT2kwRGxvTU53ZnF1TkxISl9Oam42MTUtTnZ2UWx4cnU2cDF0cW45emZLZURiVEM3MTk1OVpJZE8wOVRhODVsdHduS2dLZy1tZGtKMUdxZGtwMHc?oc=5",
+      "source": "뉴스티앤티"
+    },
+    {
+      "date": "2026-12-08",
+      "cat": "산업경제",
+      "senti": "긍정",
+      "title": "화성시-한국폴리텍대학 업무협약 체결",
+      "summary": "화성시와 한국폴리텍대학이 인력양성을 위한 업무협약을 체결했다.",
+      "kw": [
+        "업무협약",
+        "폴리텍대학",
+        "인력양성"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxYWpacXlXeHlPY1NwdWhUOXZGb1EzZUdncFlic0VNdHI3ZFFZNmVnSUFGc0RWVnhZYVRpcnlELTI2Y2RQbjdFM2RLcXZjdGFkTzkxaHlJWFZoNFpBMU12bThxNE9WZVNGMFE?oc=5",
+      "source": "경기도민일보 미디어"
+    },
+    {
+      "date": "2026-12-08",
+      "cat": "문화관광",
+      "senti": "긍정",
+      "title": "화성시정조효노인복지관, 어르신 재능과 열정 빛난 '2026 정조효예술제'",
+      "summary": "화성시정조효노인복지관이 2026 정조효예술제를 개최한다.",
+      "kw": [
+        "정조효예술제",
+        "노인복지",
+        "예술활동"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBCRHVWbzZ4c0REUWU5aXdLN3pWd1hCclZHNzlnaUZHU3dEMnBBcnBtQkxadzhDTjR2Z1FodHZpQ0RGMjlmUUhqdVRpZ1pMR28yOERFZ24xYU4xTzlUWVVNc3h4UWJ6Z9IBa0FVX3lxTE1zV184U3huSHBsemZfdnAtOEFnRFZjWGhZSVpSMGVCSVIyWHdvUlBVMVRNWURlZDFjNFVic0JrczVabm9FUENocHZvT0FXVy1sODJSaWZTYmlTQWJSX3A4VnJaZWpjaXk3WUVJ?oc=5",
+      "source": "BTN불교TV"
+    },
+    {
+      "date": "2026-12-08",
+      "cat": "안전",
+      "senti": "긍정",
+      "title": "“행정은 속도다!”…화성특례시, 재선충병 선제 차단 주목",
+      "summary": "화성특례시가 재선충병 선제 차단에 주력하고 있다.",
+      "kw": [
+        "재선충병",
+        "방역",
+        "산림보호"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1CLXVxS1JCUzUtVGFKY0lpQlM0QWlEbm55dVBnUDlJQkZ6cFNnelJLbXp0bWNaQVNoYUw3N3dzVnZpUDRJU2xfcERmU0pLXzJBNmtGaUFuaTRQelFUS256VmxUSzhPMGV00gFrQVVfeXFMUGcxcERvc0ZDVHA1dzhvTFdtakM4bmowc05tSDhsYjA1WTRPZVdUMk1seTRQN1QwWEdtVS1JQW80VGNmVEtCc3J2QlJTNFpPU2V0a2JEMHlMbHlRcDM2cGJMRW0wYjU5eWx1Ulk?oc=5",
+      "source": "전국도민일보"
+    },
+    {
+      "date": "2026-12-08",
+      "cat": "행정",
+      "senti": "중립",
+      "title": "화성시의회, 제256회 제2차 정례회 제2차 본회의 개의",
+      "summary": "화성시의회 제256회 정례회 제2차 본회의가 개의되었다.",
+      "kw": [
+        "정례회",
+        "본회의",
+        "의회"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQcm9Eb2ZhbVY2N1pYU0VwZzlQSEU0QXZGcW10TmVvZFM4NVF6TFBlT3NubzV1SXQ3UWdLWG53LUlWZHJXdGRqWGdDOS02NkZXOGwxV2RCamwzNHRnUHIwdFViM3VpcVoyOGgzS21Jbk16b1oyLU5mOXE5TTQ2LWQ4UTIyR2xIak1ENEhxeFZNY0d2ckhQZjREaVFGYUlWQzRfSTVvMmlBTGZiTFpXNU9hdEgyOG5tV0NNVlVuak43WWxiYWhTYmkxLThNMzhlbDdFSzVlUzA2MVRobGNUeTN1bVIzWE16NTRVQTdmNDN1ckZpX1ByTk5R?oc=5",
+      "source": "데일리안"
+    },
+    {
+      "date": "2026-12-08",
+      "cat": "행정",
+      "senti": "중립",
+      "title": "조정옥 화성시의원, 공공기관 계약·회계 관리 허점 지적…개선 촉구",
+      "summary": "조정옥 의원이 공공기관 계약·회계 관리 개선을 촉구했다.",
+      "kw": [
+        "공공기관",
+        "계약회계관리",
+        "감시"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBuXy1pdS1Eajk4d0R0T0c1ejdMMlFnQUNqNjdkU2pXdXFQQmdkUlViN2ctSGlIa1FRelZhbFNQcV9aVkRfaW5OeXZoWVhwbDdrSXFUa25uOEdzY3RzSjR0bW53QVUtdTZaR2c2T2F3?oc=5",
+      "source": "아시아투데이"
+    },
+    {
+      "date": "2026-12-08",
+      "cat": "행정",
+      "senti": "중립",
+      "title": "화성시의회 도시건설위, 2026 행정사무감사 마무리",
+      "summary": "화성시의회 도시건설위가 2026 행정사무감사를 마무리했다.",
+      "kw": [
+        "행정사무감사",
+        "도시건설위",
+        "감사"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBuU2xrZm9GeDdpMGx2UGQ0OUlMM1ViRklyMmc4WU1tdFhVc1RVQXIyUmV5Z1R0TFRXLWt6dXJYREJUTWxkTEFaRGtkNDZjOXhmUkdkVGlwVXFBdWE2MFlvUVBR?oc=5",
+      "source": "경인미래신문"
+    },
+    {
+      "date": "2026-12-08",
+      "cat": "행정",
+      "senti": "중립",
+      "title": "화성시의회 송현미 의원 '서부권 균형발전, 결과로 증명해야'",
+      "summary": "송현미 의원이 화성시 서부권 균형발전을 주장했다.",
+      "kw": [
+        "균형발전",
+        "서부권",
+        "지역발전"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE4xXzNET0VHVUxTN3p1QVI2TERCa0hFVWlOSXFmNW9hTC0wRW5ta0t3aE1JOFlPMmVPazJ5Vl9HamlNQQ?oc=5",
+      "source": "브레이크뉴스"
+    },
+    {
+      "date": "2026-12-08",
+      "cat": "행정",
+      "senti": "중립",
+      "title": "화성특례시의회, 제256회 정례회 제2차 본회의 개최",
+      "summary": "화성특례시의회 제256회 정례회 제2차 본회의가 개최되었다.",
+      "kw": [
+        "정례회",
+        "본회의",
+        "의회"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MN0ttQkxYRWFxM1dSYWczWTlIc2FscmNhbm9tZVRKNEJ5eW9uamdEUlVJR19rc1hBb0xDS2dBckVXT0JPRTJ2eHVWNHZhcmZ4SjJuakRsZm1fWWM?oc=5",
+      "source": "에너지경제신문"
+    },
+    {
+      "date": "2026-12-08",
+      "cat": "행정",
+      "senti": "중립",
+      "title": "화성특례시의회, 본회의서 행정기구 개편 조례안 등 2건 의결",
+      "summary": "화성특례시의회가 행정기구 개편 조례안 등 2건을 본회의에서 의결했다.",
+      "kw": [
+        "행정기구개편",
+        "조례안",
+        "의회"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9IR1E0d1ZBZFhoX2Z5eWJiWUt0MmpPNEdtYmp4QnBOQ0lxMTdXT090YmdtdzB6aWRfQTZDRFZFZWdJTk1vc2E2S3pUNE4tRTJEbWhlbWRtNXZFdzZsWEl1ZkdscjE?oc=5",
+      "source": "매일일보"
+    },
+    {
+      "date": "2026-12-08",
+      "cat": "산업경제",
+      "senti": "긍정",
+      "title": "화성도시공사, 국가 공인 전문가 획득…노사분쟁 선제 예방 나선다",
+      "summary": "화성도시공사가 국가 공인 전문가를 확보해 노사분쟁 예방에 나섰다.",
+      "kw": [
+        "화성도시공사",
+        "전문가",
+        "노사분쟁"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yQ2NzUFhWOUxwOTRTTy1scno1OGNYcWhncmlWc2RLYU5Cc1JqZ3I3aGRiLTF4dERvOTMwRkdDZzhBSDJGSHBVMC1nODdjdnRHcXRMV1VWOXNfUkpZMmpVUA?oc=5",
+      "source": "NSP통신"
     }
   ],
   "dropped": {
-    "count": 82,
+    "count": 77,
     "reason": "제목에 화성시 단서가 없거나 동음이의어로 판단",
     "samples": [
       "남양유업, 네이버서 연말 할인 행사…주력 제품 최대 66% 할인",
-      "“12월 한달 남양유업 폭탄세일 잡자”…커피·분유 등 최대 66% 할인",
       "청약 경쟁률 총정리 | 2026 청약 일정·무순위(줍줍)·임대청약 한눈에",
-      "수원시, 철도망에 새 줄…'경기남부광역철도' 국가계획안 반영",
       "남양유업, 연말 할인전 진행…주력 제품 최대 66% 할인",
+      "[청약 브리핑] 세종·부산·경북 대단지 분양 격돌..위례 오피스텔 576실도 청약",
+      "수원시, 철도망에 새 줄…'경기남부광역철도' 국가계획안 반영",
+      "분유부터 커피까지 '가격 뚝'…남양유업, 최대 66% 할인",
       "[수원 24시] 수원시, ‘경기남부광역철도’ 국가계획 반영…격자형 철도망 구축 속도",
       "남양유업, 연말 온라인 할인전···분유·단백질·커피 최대 66% ↓",
+      "“12월 한달 남양유업 폭탄세일 잡자”…커피·분유 등 최대 66% 할인",
       "수원시, 경기남부광역철도 국가계획안 반영…전철역 30개 시대 눈앞",
-      "분유부터 커피까지 '가격 뚝'…남양유업, 최대 66% 할인",
-      "[청약 브리핑] 세종·부산·경북 대단지 분양 격돌..위례 오피스텔 576실도 청약",
-      "수원시, 경기남부광역철도 반영…격자형 철도망 구축 탄력",
       "[더 빨라진 오산 교통혁신 프로젝트] 조용호 오산시장 “6대 핵심도로망 조속 확충” 주거·산업·관광지 접근성 높이고 지역 교통난 해소",
+      "수원시, 경기남부광역철도 반영…격자형 철도망 구축 탄력",
+      "재선충병 의심목 발견 후 방제에 10억 투입",
       "남양유업, 연말 맞아 주력 제품 '최대 66% 할인' 프로모션",
       "\"공장이 모자란다\"‥ 제약기업 '풀가동'에 증설 행렬",
-      "경기남부광역철도 수원 정거장 위치는 2030년 이후 윤곽",
-      "남양유업, 연말 장바구니 부담 낮춘다…분유·단백질·커피 최대 66% 할인",
       "수원시, 경기남부광역철도 신규 반영…격자형 철도망 탄력",
       "남양유업, 네이버 브랜드스토어 연말 기획전...주력 제품 최대 66% 할인",
-      "수원시, 경기남부광역철도 계획안 반영…철도망 확장",
-      "남양유업, 분유·단백질 음료·커피 최대 66% 할인"
+      "경기남부광역철도 수원 정거장 위치는 2030년 이후 윤곽",
+      "남양유업, 분유·단백질 음료·커피 최대 66% 할인",
+      "수원시, 경기남부광역철도 계획안 반영…철도망 확장"
     ]
   },
   "briefs": {
-    "all": "전체 기간 [[w]]부정기사 889건(7%)[[/w]] 중 행정 분야가 389건으로 압도적이며, 안전 280건과 함께 두 분야가 전체 부정 보도의 75%를 차지하고 있습니다. [[b]]2026-11-04일에 41건이 집중[[/b]]되었으므로 해당 날짜의 행정 관련 이슈를 우선 확인하시기 바랍니다.",
-    "7": "최근 7일간 [[w]]부정기사 43건(6%)[[/w]]으로 안전, 행정, 환경 분야에 고르게 분산되어 있으며, 특히 [[b]]12월 8일 15건[[/b]]이 단일 최고치입니다. 안전 분야가 최다이므로 해당 분야의 보도 내용을 먼저 검토하시기 바랍니다.",
-    "30": "최근 30일 동안 [[w]]부정기사 234건(8%)[[/w]]의 대부분이 행정(118건)에 집중되어 있고 안전(65건)이 뒤따르며, 산업경제는 19건에 불과합니다. [[b]]행정 분야 부정 보도의 편중 추세[[/b]]가 뚜렷하므로 행정 관련 현안을 집중 점검하시길 권장합니다."
+    "all": "전체 기간 [[w]]부정기사 890건(7%)[[/w]] 중 행정 분야가 390건으로 압도적이며, 안전(280건)과의 격차가 크다. [[b]]2026-11-04일에 41건이 집중[[/b]]되어 해당 날짜 보도를 먼저 검토할 필요가 있다.",
+    "7": "최근 7일간 [[w]]44건(6%)[[/w]]의 부정기사 중 안전·행정·환경이 비슷한 수준으로 분산되었으며, [[b]]12월 8일 16건 중 절반이 안전 분야[[/b]]다. 안전 분야 보도부터 확인하길 권장한다.",
+    "30": "지난 30일 [[w]]235건(8%)[[/w]]은 행정 분야(119건)에 집중되어 있고 안전(65건)이 뒤따른다. [[b]]11월 중순에 일일 최다(33건) 발생[[/b]]했으므로, 행정 분야의 최근 주요 사안부터 검토하기 바란다."
   },
-  "briefs_updated": "2026-12-08 16:05",
+  "briefs_updated": "2026-12-08 17:07",
   "issues": {
-    "updated": "2026-12-08 16:05",
+    "updated": "2026-12-08 17:07",
     "items": [
       {
         "label": "화성 3층 주택 화재…진화 중 소방관 1명 추락 부상",
@@ -170394,7 +170800,7 @@
     ]
   },
   "today": {
-    "updated": "2026-12-08 16:05",
+    "updated": "2026-12-08 17:07",
     "items": [
       {
         "label": "화성 3층 주택 화재…진화 중 소방관 1명 추락 부상",
@@ -170474,19 +170880,19 @@
     "note": "팀원 다섯 명이 기사 100건을 나눠 검수한 결과. 겹친 구간에서 한 사람이라도 「틀림」이라 했으면 틀린 것으로 셌다. 너그럽게 세면 분야 95%·긍부정 87%가 된다."
   },
   "keyword_notes": {
-    "updated": "2026-12-08 16:05",
+    "updated": "2026-12-08 17:07",
     "window": "최근 30일",
     "items": {
-      "동탄": "지난달 208건의 기사 중 [[b]]긍정 110건으로 압도적 호응[[/b]]을 얻었으나, [[w]]부정 18건[[/w]]에서 부동산 미달, 안전 시설 방치 등 현안이 제기되고 있습니다.",
-      "화성시": "행정 분야 중심 111건 보도 중 [[b]]긍정 59건[[/b]]으로 긍정 평가가 우세하지만, [[w]]부정 5건[[/w]]은 모두 수원군공항 이전 관련 시 반발로 집중되어 있습니다.",
-      "광역버스": "[[b]]69건 전수가 긍정 68건으로, 교통 개선에 대한 시민 호응이 매우 높은 상황[[/b]]입니다.",
-      "AI": "59건 중 [[b]]긍정 49건으로 높은 관심[[/b]]을 받고 있으며, 돌봄·의료 등 다양한 분야에서 실제 활용 성과가 보도되고 있습니다.",
-      "향남": "58건 보도 중 산업경제 45건이 주를 이루나, [[w]]부정 3건[[/w]]에서 읍·동 전환 시 인프라 부족과 시기상조 우려가 제시되고 있습니다.",
-      "복지": "[[b]]56건 중 긍정 51건으로 복지 정책에 대한 긍정 평가가 압도적이며, 부정 기사가 전무[[/b]]합니다.",
-      "HLB제약": "[[b]]55건 전수가 산업경제 중심 보도로 긍정 39건을 기록하며, 지역 산업 성과로 주목[[/b]]받고 있습니다.",
-      "의회": "39건 중 [[w]]부정 2건[[/w]]이 월정수당 개정과 인사 논란으로 보도되어, 의회 투명성과 절차 관련 개선 필요성이 대두되고 있습니다.",
-      "돔구장": "[[b]]39건 중 긍정 29건으로 문화관광 사업에 대한 호응이 높으며, 부정 기사가 없어 우호적 여론이 형성[[/b]]되어 있습니다.",
-      "병점": "37건 중 [[w]]부정 2건[[/w]]에서 부실공사와 주거 환경 악화 민원이 제기되어, 개발 과정의 품질 관리와 주민 편의 개선이 과제입니다."
+      "동탄": "지난달 210건 중 [[b]]긍정 기사가 110건(52%)[[/b]]으로 대부분 산업경제 분야에서 긍정적으로 보도되었으나, [[w]]부정 기사 18건[[/w]]에서는 미분양, 안전 문제 등이 지적되고 있습니다.",
+      "화성시": "행정 분야 보도가 주를 이루며 [[b]]긍정 기사가 59건[[/b]]이지만, [[w]]부정 기사 5건[[/w]]은 모두 수원 군공항 이전 반대 관련으로 시정의 대응 의지가 집중되어 있습니다.",
+      "광역버스": "[[b]]69건 중 부정 기사 없이 긍정 68건[[/b]]으로 교통 분야에서 가장 호의적인 반응을 보이고 있습니다.",
+      "AI": "[[b]]행정·보건 영역에서 59건 중 긍정 49건[[/b]]으로 주로 의료와 돌봄 사업 중심으로 보도되고 있습니다.",
+      "향남": "산업경제 중심 45건 보도 중 [[w]]부정 기사 3건[[/w]]은 읍·동 전환 추진에 따른 인프라 우려와 개발사업 관련 적발 사항입니다.",
+      "복지": "[[b]]56건 모두 긍정적 보도로 부정 기사 없이, 복지 정책이 시민에게 호응[[/b]]을 얻고 있습니다.",
+      "HLB제약": "[[b]]산업경제 중심 55건이 모두 긍정적[[/b]]으로 화성시의 주요 기업으로 긍정적 이미지 형성 중입니다.",
+      "의회": "[[w]]부정 기사 2건에서 의원 월정수당 개정안 처리 과정과 인재육성재단 선임 문제[[/w]]가 도출되어 의회 투명성 관련 주의가 필요합니다.",
+      "돔구장": "[[b]]39건 중 부정 없이 긍정 29건[[/b]]으로 문화관광 사업으로서 긍정적 평가를 받고 있습니다.",
+      "병점": "[[w]]부정 기사 2건에서 종친회 건물 부실공사와 주거지 소음·악취 문제[[/w]]가 제기되어 개발 사업 품질 관리 개선이 요구됩니다."
     }
   }
 }
