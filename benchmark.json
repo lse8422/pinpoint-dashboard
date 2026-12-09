@@ -1,65 +1,72 @@
 {
- "collected": "2026-12-08",
+ "collected": "2026-12-09",
  "window": "최근 14일",
- "from": "2026-11-24",
- "to": "2026-12-08",
+ "from": "2026-11-25",
+ "to": "2026-12-09",
  "method": "구글 뉴스 RSS를 도시별 단일 검색어로 같은 날 같은 조건으로 수집하고, 같은 AI 모델·같은 지시문으로 분야와 긍부정을 판정했습니다. 기사 수는 수집 시점에 좌우되므로 비교에 쓰지 않고 부정 비율만 견줍니다. 분야별 값은 표본이 5건 이상인 분야만 담았습니다. 비율을 만든 부정 기사를 도시마다 최근 8건까지 함께 담았습니다.",
  "cities": [
   {
    "name": "성남시",
    "pop": 920000,
-   "count": 87,
-   "neg": 19,
-   "ratio": 21.8,
+   "count": 86,
+   "neg": 21,
+   "ratio": 24.4,
    "cats": {
-    "문화관광": {
-     "count": 16,
+    "복지": {
+     "count": 14,
      "neg": 0
     },
     "행정": {
-     "count": 43,
-     "neg": 16
+     "count": 36,
+     "neg": 21
     },
-    "복지": {
-     "count": 16,
+    "문화관광": {
+     "count": 21,
      "neg": 0
     },
     "산업경제": {
-     "count": 1,
-     "neg": 0
-    },
-    "환경": {
-     "count": 4,
-     "neg": 0
-    },
-    "안전": {
-     "count": 4,
+     "count": 3,
      "neg": 0
     },
     "교통": {
-     "count": 3,
-     "neg": 3
+     "count": 5,
+     "neg": 0
+    },
+    "환경": {
+     "count": 5,
+     "neg": 0
+    },
+    "안전": {
+     "count": 2,
+     "neg": 0
     }
    },
    "neg_items": [
     {
-     "title": "성남시 관가, 잇단 감사 청구 추진에 불만…“행정업무 부담”",
-     "date": "2026-12-08",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XaHg0MkwtbUNXbS1qY2g4Z0xMOF83WWhYRzVKaGR6RGJncy0tNnhuSEZGN0FON1k0RndHbXprYnE0ZS1aRW9HLVN2V2VMOENZSjFPX0wwSXZQenc?oc=5",
-     "source": "경기일보",
+     "title": "\"도시재생 사업했다\"‥성남시 \"한 역할 없다\"",
+     "date": "2026-12-09",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9iY3loVXBBd3hDQnZMNHU4Tk5WRFh0QS1EM1dWVlNUQTIxQXhQb3lSc3o5eTEwRHVfM1pYYlB5Mno3MTMxU2lGZUV3SlljNkVmOVNmMmxjR2NoS1I1cE1UMlROcnhEdjdRM3d0VzFrZkFUbmctdkdWT25B0gF6QVVfeXFMUGROdTU3NEphaTRLcUthUVROVnRrQld4TUNQRjRHM1pLNjR2VXltX0FMMkNsMzNEZnNqM19wT000NnB3amxYSXRTU21maXktUC02WlctMGZFSUpZcUFEZ04zTmtsWHd2TTUyOFBQSjhSUHc3N1NEcWVoVVE?oc=5",
+     "source": "MBC 뉴스",
      "cat": "행정"
     },
     {
-     "title": "성남시, 재산세 한시 경감 조례안 부결에 시의회 결정 유감 표명",
-     "date": "2026-12-08",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGVU11bUV6cVFQRkg1cFAxV1JQdE5IMEFKdWU0YWQwSDlaenNOelhpMGZibWZqeFZsMzIwVjM4eXFHSDYteDBaQ3ZlVjJzVWZjdkhjQjdPV3h2ZGRIbk9OeVljdl8?oc=5",
-     "source": "매일일보",
+     "title": "성남시 - 성남시의회 재산세 경감 충돌 … 성남시 “민생 앞에 여야 없어, 시의회 동참 촉구”",
+     "date": "2026-12-09",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01MXhaUG9EWF8zWGZnaURQeEZXbXRpODZxalRRbXZlU1M4SVZCX2JqaTZjYjNCaGdyNndwSmVFX1FNa3piMTN4Q0dOYVNwMzVzQktnb3BPM3dUWEpSMlRN?oc=5",
+     "source": "성남일보",
      "cat": "행정"
     },
     {
-     "title": "성남시의회 행감 방청 거부에 시민단체 “알 권리 외면” vs 상임위 “질서 유지·생방송”",
+     "title": "성남시, ‘재산세 한시 경감’ 조례안 부결시킨 시의회에 깊은 유감 표명",
+     "date": "2026-12-09",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9uc2pyX3lSbE12dDNZYzh6YUx1MjhCajFEczVOWW9MclpzWXAtaGtJUXlMZllOa1Vzb1NoX2xQdXdMell5R2VWZmM5TkRCd1d3RkxCTy1zTHJIMTU5QjVaSlBLVTBBVXJvQUQzNTlPTktHZ9IBckFVX3lxTE9uc2pyX3lSbE12dDNZYzh6YUx1MjhCajFEczVOWW9MclpzWXAtaGtJUXlMZllOa1Vzb1NoX2xQdXdMell5R2VWZmM5TkRCd1d3RkxCTy1zTHJIMTU5QjVaSlBLVTBBVXJvQUQzNTlPTktHZw?oc=5",
+     "source": "경인종합일보",
+     "cat": "행정"
+    },
+    {
+     "title": "성남시, 재산세 경감 부결 유감…민주당 “무주택자와 형평성 어긋나”",
      "date": "2026-12-08",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1HRG8wZVY5OXpCY0dVVk5CRFQ1ZDM2RFA2bkt5TXpqN0JOM25HTXc3RjlMbUIxd29Bc2dlUUE4NktLazdLa1hoaEROcm5NelRVczdmN1FtU2VDOFNGTHkxVEJZUTV1SzdETzBralFaTUg?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92WkFCNXU2NF9wa1hodTZETVIyVV9abXAxQ05HUWJaRHJvNHJSV0lwOHRobXhlODItdXhCWjBlWlpkTFlkU3U5bm5XejFWVGFiV1VkSDB4SlNqd2p0d1JOTWE4b1htTWotVkpOSU9lNk4?oc=5",
      "source": "인천일보",
      "cat": "행정"
     },
@@ -71,31 +78,119 @@
      "cat": "행정"
     },
     {
-     "title": "최종성 성남시의원, 골목상권 공영주차장 요금 감면 확대 촉구",
+     "title": "\"한준호, 성남서 도시재생 사업 했다더니…성남시 ‘참여한 적 없다’\"",
      "date": "2026-12-08",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5fMVBPRTMxU01vTm50VkEwMWhtM1haeXRMS0dGRWR3bGN6X3hjcnN5RUdGZVo0V1JlaC1xYjhaeW5GSWpXYkZDd0xzLVZWMmFfUnhiRjNHbmU4VnNXOWJDcWN2VDM5dEVVMDlzM2dTcmM?oc=5",
-     "source": "신아일보",
-     "cat": "교통"
-    },
-    {
-     "title": "성남시의회 국민의힘, 의료원 위탁운영 근거 삭제 추진 반발",
-     "date": "2026-12-08",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE00VWxOTlc3M3p6cTZTTmxFa1BTekFmTlgwV3dfay1pcEVkbFR1X0FBWUU5X2MtbEZoZzZnT3p1Y3VBV1lPWmJ5RGRQUGZQS1VRVFJDUVIwY3V0ZlhuVG9vMXhEV0xHb1FfSjFmUWg2Ujc?oc=5",
-     "source": "신아일보",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4wUE8xS2RjQWp2ZEwxR0pqYlBGSFN2LUtzWFFvaUQ0WFZuRFp0S2swa29PUHg3M21CbzhrVjNFOUpKQWJuczFLOW03bUxCZGEyY3pVRg?oc=5",
+     "source": "JTBC",
      "cat": "행정"
     },
     {
-     "title": "성남시의회 국민의힘, 성남의료원 위탁 근거 삭제 조례안 민주당 일방 상정 비판",
-     "date": "2026-12-07",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zdEJTQWE4QTFUTUVhZjlTWHU0bmJodjIxcGVBVkhnMkl4cnVNdHFiSDUwT3FsUEJ5dEJDMTZVRmo0Y0h5VVRzYlZWa1poWDhqSk82XzhWSXFSVXFodHQtZHlPbkM?oc=5",
-     "source": "매일일보",
+     "title": "성남시의회 행감 방청 거부에 시민단체 “알 권리 외면” vs 상임위 “질서 유지·생방송”",
+     "date": "2026-12-08",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1HRG8wZVY5OXpCY0dVVk5CRFQ1ZDM2RFA2bkt5TXpqN0JOM25HTXc3RjlMbUIxd29Bc2dlUUE4NktLazdLa1hoaEROcm5NelRVczdmN1FtU2VDOFNGTHkxVEJZUTV1SzdETzBralFaTUg?oc=5",
+     "source": "인천일보",
      "cat": "행정"
     },
     {
-     "title": "성남시의회 국민의힘협의회, 야구전용구장 제외에 재논의 요구",
-     "date": "2026-12-07",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fbHFqOThxYVIwOEUyMEVUTWoxYmVaMU5YVFNJRWF0bU9vaWYwSUdZZUN2YVJfZjJfaFZhc09JdnBTdllUS0dTelZpY3ZBWlhIUU1wUk1HWS1pZ1U3bE42ci1QZmw?oc=5",
+     "title": "성남시, 재산세 한시 경감 조례안 부결시킨 시의회에 유감 표명",
+     "date": "2026-12-08",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGVU11bUV6cVFQRkg1cFAxV1JQdE5IMEFKdWU0YWQwSDlaenNOelhpMGZibWZqeFZsMzIwVjM4eXFHSDYteDBaQ3ZlVjJzVWZjdkhjQjdPV3h2ZGRIbk9OeVljdl8?oc=5",
      "source": "매일일보",
+     "cat": "행정"
+    }
+   ]
+  },
+  {
+   "name": "화성시",
+   "pop": 1000000,
+   "count": 91,
+   "neg": 14,
+   "ratio": 15.4,
+   "cats": {
+    "행정": {
+     "count": 23,
+     "neg": 4
+    },
+    "산업경제": {
+     "count": 20,
+     "neg": 0
+    },
+    "안전": {
+     "count": 19,
+     "neg": 6
+    },
+    "복지": {
+     "count": 11,
+     "neg": 0
+    },
+    "환경": {
+     "count": 10,
+     "neg": 4
+    },
+    "문화관광": {
+     "count": 6,
+     "neg": 0
+    },
+    "교통": {
+     "count": 2,
+     "neg": 0
+    }
+   },
+   "neg_items": [
+    {
+     "title": "경기도 화성시 방울토마토 농가서 '토마토갈색주름과실바이러스' 도내 첫 확진",
+     "date": "2026-12-09",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Bd1FqbTlFSm1mbHdWNzYwSWtadl82OTQ2LS1RLVVpQ1d3b013YVVpdnZJTC13YkNQLWFkQ2F0bEdfZUtzaWdPRUpaUExtZjNHdFVodVdISmt2dk9Hc3V0X1B5ZXBSdw?oc=5",
+     "source": "이로운넷",
+     "cat": "안전"
+    },
+    {
+     "title": "화성시 3층 주택서 화재…1명 부상",
+     "date": "2026-12-08",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyamlxWjlGQURWREozSzExY1ZoNE5SRzlQMTRQM2NkX3NqVnl4U2RrZTlhYV9HbzdRVkdrNEhtUTNKLTNFalk5a2s1WEwycFdFX3ZxZmgxMmM3NkE?oc=5",
+     "source": "KBS 뉴스",
+     "cat": "안전"
+    },
+    {
+     "title": "님비시설 반발 우려된다면서…화성시, 주민 목소리 외면",
+     "date": "2026-12-08",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45RXVIS3BKSmF5bkExN1Vaazd2VUU1Qm1UWlk1UUpjVWxSUFF4bmM4bFczZkpmTVZfYXEtc0lYcXN5WlMyeG44RmNDS0plTU5zNGd6UnF3UjRnZkhGVEUzWjJ0OFN6T1lSdWVnYlVnN0I?oc=5",
+     "source": "인천일보",
+     "cat": "행정"
+    },
+    {
+     "title": "화성시 한 3층 건물서 불…소방관 1명 진화작업 중 사다리서 낙상",
+     "date": "2026-12-08",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBfdG1KaWh1WVNnbzl6V2tqZndZNDBWbWl3RWxlZ2hHOG5kUk0xd0VJTTktRXBya2xSbG5FV1lZY1NPcFNyeV85amp3WFRPOWN3RlgwVmF0bmtoQmcxRFY4SGNoOEEtbloxbTRzQ1NvRQ?oc=5",
+     "source": "기호일보",
+     "cat": "안전"
+    },
+    {
+     "title": "경기 화성시 만세구 우정읍 3층 건물서 화재 발생",
+     "date": "2026-12-08",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YdGxoTzVpUWV3WXhEdm1saVN4SG82MnoyUGdvQWE5dFJtUHVQem96UHBnR2VuN0FlaW9nbXhZMjMxSjRKOVp0ekpBRk1sTXZHb3lYOHFtbGtLY21KOWwxcTVpYTRrdncwWHY0dEZB?oc=5",
+     "source": "국제뉴스",
+     "cat": "안전"
+    },
+    {
+     "title": "화성시의회 조정옥 의원, 도시공사 결산 불일치 추적",
+     "date": "2026-12-08",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBWVlFZQm9ydW5jejJrUWZXdmlEbVUyT0ZKMmtULThpYWI4MmJzRUxQbmNaMVFFNXpfeWNMLWhUMDhLUk96V1V4X2JqdVN0TVRnLWdEbW9hMzhhU29BU3ZkNHpYMWtkNEZYNUV1R3FIdXlOdw?oc=5",
+     "source": "스포츠동아",
+     "cat": "행정"
+    },
+    {
+     "title": "화성시 공공시설 사후관리 ‘구멍’… 안전·운영 실효성 도마",
+     "date": "2026-12-08",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TVm9kU2NfYVJFakFQTnJZQVY3eTlBbG1oaXFON0NySS1CNDlvdkZhRllkcVBmSUZrV0pDbFkyNV9GR3V2NlBoQV9keU1YeHFMU0E?oc=5",
+     "source": "경인일보",
+     "cat": "안전"
+    },
+    {
+     "title": "화성시의회 언행 논란…공무원 \"멈춰 달라\" 호소",
+     "date": "2026-12-08",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9JZ1lteTdUVDNRNWk2VXhxWVZKbC1temI4QnF2aWtxT3hKUnNNSTRUeU15NVJOR3FOdk9ZZGRIU2VWeDRKejlhR2IydXRIZjdLaXRTUVN1ZkZHTE41WkRkdXVWZ2F5SFRXUkdF?oc=5",
+     "source": "뉴스로드",
      "cat": "행정"
     }
    ]
@@ -103,59 +198,59 @@
   {
    "name": "용인시",
    "pop": 1070000,
-   "count": 88,
-   "neg": 11,
-   "ratio": 12.5,
+   "count": 83,
+   "neg": 5,
+   "ratio": 6.0,
    "cats": {
     "행정": {
-     "count": 44,
-     "neg": 3
+     "count": 32,
+     "neg": 2
     },
     "문화관광": {
      "count": 8,
      "neg": 0
     },
-    "환경": {
-     "count": 4,
-     "neg": 1
-    },
     "안전": {
-     "count": 9,
-     "neg": 6
+     "count": 10,
+     "neg": 3
     },
     "교통": {
-     "count": 8,
-     "neg": 1
-    },
-    "산업경제": {
-     "count": 5,
+     "count": 11,
      "neg": 0
     },
     "복지": {
-     "count": 10,
+     "count": 15,
+     "neg": 0
+    },
+    "환경": {
+     "count": 1,
+     "neg": 0
+    },
+    "산업경제": {
+     "count": 6,
      "neg": 0
     }
    },
    "neg_items": [
     {
-     "title": "용인 상가건물 화재, 7시간 만에 진화…인명피해 없어",
-     "date": "2026-12-08",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1b1FTTkR4YUxqWS1LSkZYSU10bTgyWWhCRjF3VFp0X3I1b1oyS2ZLSDlCRHByYUhTbFFRYXNCR1BpaktrSkZyeURfRTdjT3U2QkQ5eUE0MTc3S2_SAWBBVV95cUxQVmVsZ2cyVnNnN1dqbm82YmhhNHlwb2Z0aURoY3p4eXlyNkI0c2ZEc0Q5cTlRa0tmUjJpbXRaYktMNTc0M201RGcteVlWaW1qb2lQZ2o0U2xVNEdDZ3VINFQ?oc=5",
-     "source": "연합뉴스",
-     "cat": "안전"
-    },
-    {
-     "title": "경기 용인시 기흥구 건물서 불‥대응 1단계 발령",
-     "date": "2026-12-07",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1iSTZJTE9ERm1UenBGeU9POXFIclpVSjJzQnpHT0d6eEhsZnc0Y1oweW8zMmpXNDdzZzlYVFljd2Z5cTdxYjhRVGZOMXV4a2MzZG9RNG9WX1ZrTTV0MWZnd19DYWNjZ1htXzBoNW1kdzg0UF91TDVB0gF3QVVfeXFMUHN2VEd2Q0NEU1pKMk53ZTVPQmhpcVYzd0w3QjFWcmpYMVVwTGNqUDJ2X2VOMVZFWHJuR2pVeHdZeVpmT001WW5MWG9yTW1wSzJCSmw2MVRiNDF1MXFBQ3E0MFlXQzBVSUh6a3FLTmRVYWFpdnlmd0E?oc=5",
-     "source": "MBC 뉴스",
-     "cat": "안전"
+     "title": "[시리즈 212] 용인시, 4조4천억 원 시대의 그늘…준비 부족한 사업에 수백억 편성, 시민 혈세는 제대로 관리되고 있나",
+     "date": "2026-12-09",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kQ2RKTDBPWjM0QzZSYmxUQ2lHZ3AycEJ4dVlSZk5lUlNQSkZ3dGtLODVZTHJpeHp0R1c4REl0RXlkR05TQ1ZadWpKTjRNZU9zN09pOW9aa0ZjWmduclFDTUc0d1h0TlN00gFrQVVfeXFMTUtibFZrQWlvRFM0ZVcwR013MlBOXzA1OFJ4cHZvRm1CT044Z2dSWUtpWmY4TjU0TWRSWDYtZlNxOUg1ZzRuSElMcThldkpBaTN5d0ZZWlVmUXVZQmR1ZW1JSnRJdy0xOHZwN0k?oc=5",
+     "source": "경기남부저널",
+     "cat": "행정"
     },
     {
      "title": "용인 기흥구 2층 상가건물서 화재…한때 대응 1단계 발령",
      "date": "2026-12-07",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04Rm5iYjRlNGs2LU9zTjdGWTFZaDhuU1lUZ3R2VzVrZy0ycFR3UGpid1ZJSlh1Q2JzZndQNllrRWpNN0RHVUJXRHE4ZE9MbTdGNzZWM1ZR?oc=5",
      "source": "중앙일보",
+     "cat": "안전"
+    },
+    {
+     "title": "경기 용인시 기흥구 상가 건물서 불‥7시간 만에 진화",
+     "date": "2026-12-07",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1iSTZJTE9ERm1UenBGeU9POXFIclpVSjJzQnpHT0d6eEhsZnc0Y1oweW8zMmpXNDdzZzlYVFljd2Z5cTdxYjhRVGZOMXV4a2MzZG9RNG9WX1ZrTTV0MWZnd19DYWNjZ1htXzBoNW1kdzg0UF91TDVB0gF3QVVfeXFMUHN2VEd2Q0NEU1pKMk53ZTVPQmhpcVYzd0w3QjFWcmpYMVVwTGNqUDJ2X2VOMVZFWHJuR2pVeHdZeVpmT001WW5MWG9yTW1wSzJCSmw2MVRiNDF1MXFBQ3E0MFlXQzBVSUh6a3FLTmRVYWFpdnlmd0E?oc=5",
+     "source": "MBC 뉴스",
      "cat": "안전"
     },
     {
@@ -171,182 +266,66 @@
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HTGtzNXV1X09CdWdCbDA5bnFrSV9UcTFNcnMxX3dNWDd0WTM1RnNpTWtiZ0ZkUTFsSGRvUFNQV3k2YWViSm92QnVEN1YxT2VJQU5LLUhBR1g4UVYwSTBhN1BtZTNYd1RodTBqX1BvSzA?oc=5",
      "source": "신아일보",
      "cat": "행정"
-    },
-    {
-     "title": "[시리즈 209] 용인시 반도체 세수 8천억 원 늘어나는데 이자수입은 고작 3억6천만 원 증가…시민 혈세 자금관리 제대로 하고 있나",
-     "date": "2026-12-07",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xM28xQ3ZHUnJPNlF6akFCTl96dUl4Y0stZ25WZzE4dHNiOVpPdkRfLWloSlpQSjhpbEJIX29ROE5fcEVJc2RBQkpKVXRNTDc3MGNlcktwMW5oYUg5M2VtaUFRNVRFYzZh0gFrQVVfeXFMTUlXLUJaM0ZuZTFlX1lzSEdsZDlISllWeVphTm1rN1lfTkl4LXJWRFlGY0ZfbHRQRFh3MVpUeWRydVoxdUhSWm1mX2lkbHlraTN2ZVJFSmM2QVg5NnF1OFczXzZxY29wMDZEdjA?oc=5",
-     "source": "경기남부저널",
-     "cat": "행정"
-    },
-    {
-     "title": "용인 기흥구 2층짜리 상가건물서 불…대응 1단계 발령 진화 중",
-     "date": "2026-12-07",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TSm1EQjAwMVdVajRZRW1FQ0dEbEhMSXlydnZmYmtRLUl5NWI4OURLbng4V3NDam1GVUxxOGpJQVYwT3FVYzRoZmlUS0dnN0tLOGJGRkowNmpFODA?oc=5",
-     "source": "연합뉴스",
-     "cat": "안전"
-    },
-    {
-     "title": "[시리즈 208] 용인시 시민의 날·사이버과학축제에 5억8천만 원…함께 개최하는데 예산은 왜 늘어나나",
-     "date": "2026-12-07",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rYUg1YkZNX3NUNWlFRVA3amtjM0dhaU1qX3psa3pyYldnZjNtSl9Dd09zWG1mQ0dCbmNLc0VhLS1ObXRZNHlyRnc3MFFsZEtyZTZPMTlTWE9hZ2ZuZmxEbmJweWFTNFdD0gFrQVVfeXFMTXQxMmdqdjV5dXdCcU4wNkM5c3NsZ0pQcHhWNFRpT1U1LTNvZjUwQWYtT1pKRjhHSlZZZDI5NlJMRElFYlNVQjRiX2pmN3Z4S1pUY1d2TUFIanVFOFFwcTlCMTktanoxbGxNS00?oc=5",
-     "source": "경기남부저널",
-     "cat": "행정"
-    }
-   ]
-  },
-  {
-   "name": "화성시",
-   "pop": 1000000,
-   "count": 93,
-   "neg": 11,
-   "ratio": 11.8,
-   "cats": {
-    "산업경제": {
-     "count": 19,
-     "neg": 0
-    },
-    "행정": {
-     "count": 24,
-     "neg": 3
-    },
-    "안전": {
-     "count": 21,
-     "neg": 5
-    },
-    "복지": {
-     "count": 16,
-     "neg": 0
-    },
-    "환경": {
-     "count": 5,
-     "neg": 3
-    },
-    "문화관광": {
-     "count": 5,
-     "neg": 0
-    },
-    "교통": {
-     "count": 3,
-     "neg": 0
-    }
-   },
-   "neg_items": [
-    {
-     "title": "경기 화성시 3층 건물서 불‥소방대원 1명 다쳐",
-     "date": "2026-12-08",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9iT01UQW0yTWJ0RnFKbUxkblF3MUNkUUN0Y1picHVfd3pxMHJxMFFSYlU3OW13a3MxbUZpTnR0RTBPMW5NZkVkZWhEN2ZvUVU3ZmxNVlg4MEpBUlEwWWZFaHExLVc4dF9OSnlPa2I0YXlWaTVISW800gF3QVVfeXFMTXhZM3djS3luOWE4LXhocTdqdWRkQV9Fbjk0LXdqc3d2ZUZPWDhmcEJJYzNoSHMxckdGc2J0T0JHeGRLdTRGVkFGLUNIbGQ5UWFpSTFUUDFIVTg3aC02Mkd4aklyak5lVDFGcnZUOTR1T1pYQnotUVU?oc=5",
-     "source": "MBC 뉴스",
-     "cat": "안전"
-    },
-    {
-     "title": "화성시 3층 주택서 화재…1명 부상",
-     "date": "2026-12-08",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyamlxWjlGQURWREozSzExY1ZoNE5SRzlQMTRQM2NkX3NqVnl4U2RrZTlhYV9HbzdRVkdrNEhtUTNKLTNFalk5a2s1WEwycFdFX3ZxZmgxMmM3NkE?oc=5",
-     "source": "KBS 뉴스",
-     "cat": "안전"
-    },
-    {
-     "title": "화성시의회 조정옥 의원, 도시공사 결산 불일치 추적",
-     "date": "2026-12-08",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5TYnBXQ1pKY21PMHktc0JpNVFia281V1l3ZEdaY3VtLXN4ZTllYWVqVmkxdFFRR3E0X21pdW95QUREVDIwZUtoVktGLVdQS3pxMklCOHM5MFVzYnk2RURUU25R?oc=5",
-     "source": "경인뷰",
-     "cat": "행정"
-    },
-    {
-     "title": "경기 화성시 만세구 우정읍 3층 건물서 화재 발생",
-     "date": "2026-12-08",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YdGxoTzVpUWV3WXhEdm1saVN4SG82MnoyUGdvQWE5dFJtUHVQem96UHBnR2VuN0FlaW9nbXhZMjMxSjRKOVp0ekpBRk1sTXZHb3lYOHFtbGtLY21KOWwxcTVpYTRrdncwWHY0dEZB?oc=5",
-     "source": "국제뉴스",
-     "cat": "안전"
-    },
-    {
-     "title": "화성시 소나무재선충병 감염목 1년 새 6배 급증…재난기금 10억 투입",
-     "date": "2026-12-07",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1BUi1xRVdreUJDT0s1UHd5WHhwVk02SGVxRHU4OWhTeW1oZjhjMmJtMUpTQy1nVzU0NlRxMklUOGhLZzA1Vm9ZaWZWS1FjNnU0ZExmdDJ6S1NNUEZVakFFbzBFYm9kTTI4QmfSAW9BVV95cUxPeDR6QnFxYUFTRXlEbFFSQ2xkY0V1UWVidXUwUUFEby1GVGJfQl9naWkwb0lIN0pTNFVWVGdZUXJaSzBuVFotdjFTVHRLUDIyT0dYejRMaVgwME52M2JLMXo3SGE3NXdvRE1GWXIxMms?oc=5",
-     "source": "머니투데이",
-     "cat": "환경"
-    },
-    {
-     "title": "화성시, 소나무재선충병 감염목 6배 '쑥'…10억 긴급투입",
-     "date": "2026-12-07",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TWEFaX3pJOUNDR0xwdVp2aGV1c3pUaFgtckM2WDhmdUJIZTVHaTZWdnV2QmFHdFBZYWlDM0lhODBkZFhnaTFUTlNQRFd3ZlJrTzlXMzZUMXFqYVRhWGY4LdIBeEFVX3lxTFBJLWdnd1FUWk5TWnFjVHI0TDdNamdSY0FOc3hjZ1JWYTdWRHJzV3ZGX2IxbnQyNGdua1UxTy1jQll1YzRlVVlkOFhISnU2S1IzYXJoMU9rUWh3MF9jaGRnclZGbzJLNTZDQXpUQ3hoWTduY1UtWU9fVw?oc=5",
-     "source": "뉴시스",
-     "cat": "환경"
-    },
-    {
-     "title": "재난관리기금까지 꺼낸 화성시…2028년 재선충병 청정지역 도전",
-     "date": "2026-12-07",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTC1kcDl6VjRCZDlSMEItc01qY1Q0eWZFQkdzRVBOVGFJak01TG02N3pfUkxYSThnRjh2a2M3V2hRdUU1cWFwT3UtdUlGTV9pMjY1bW01UjFsblRIT0h1dElwekg4Rzk4RUtvaUhmUnROempEbW9QVXltSTV5NlVadmpVeDg?oc=5",
-     "source": "글로벌이코노믹",
-     "cat": "환경"
-    },
-    {
-     "title": "[속보] 화성시 동탄구 금곡동 일원 긴급 누수 복구…동탄6동 단수",
-     "date": "2026-12-07",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnd2JFcGoxN2NPWU1FNUpFSkRNQ3EwcUEwNWdLN2Vja2VGRGRXdU5Ca0RqTUFmQ1VZSWF6SS1GdktnaXVYellKZXBNeFZLMDFkS2w5akJvcGNwbm5UQi12R1VWdGVRalRSaFNfdW5n?oc=5",
-     "source": "국제뉴스",
-     "cat": "안전"
     }
    ]
   },
   {
    "name": "고양시",
    "pop": 1080000,
-   "count": 87,
+   "count": 83,
    "neg": 5,
-   "ratio": 5.7,
+   "ratio": 6.0,
    "cats": {
     "행정": {
-     "count": 27,
-     "neg": 2
+     "count": 22,
+     "neg": 1
     },
-    "복지": {
-     "count": 19,
-     "neg": 0
-    },
-    "교통": {
-     "count": 7,
+    "산업경제": {
+     "count": 12,
      "neg": 0
     },
     "문화관광": {
-     "count": 11,
+     "count": 13,
      "neg": 0
     },
     "환경": {
      "count": 7,
-     "neg": 1
+     "neg": 2
     },
-    "산업경제": {
-     "count": 7,
+    "교통": {
+     "count": 3,
      "neg": 1
     },
     "안전": {
-     "count": 9,
+     "count": 11,
      "neg": 1
+    },
+    "복지": {
+     "count": 15,
+     "neg": 0
     }
    },
    "neg_items": [
+    {
+     "title": "고양시특례의회 김학영 건설교통위원장, 고양연구원에 쓴소리…\"시장의 정책을 정당화하는 연구원이 아니라, 잘못된 정책에 경고하는 싱크탱크여야\"",
+     "date": "2026-12-09",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBFTUVFT3hsSWJJOVY2Q3FVVUNNVUM1Z1lSREhUTHBscVFIMGhMMG9pOU9Tc0YzamFNRzRPNUxYTldPQTBOTUE?oc=5",
+     "source": "www.newszoom.kr",
+     "cat": "행정"
+    },
+    {
+     "title": "김학영 고양시의회 건설교통위원장, “교통국, 협약 체결도 사후관리도 엉망”",
+     "date": "2026-12-08",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5STFFnVlhncDJIY3l5TFNkTFV0Q1ZSc1UtRUlvSGJIS25Wd2cxUXBLTWl4VkdfR1oyYWVNUDZ4d0N5d0ROQk9WR2F3ODd3RUFINGlxeUxQWjBJT3FKY2JfV19POVZ6WGpBekhjcQ?oc=5",
+     "source": "경기포커스",
+     "cat": "교통"
+    },
     {
      "title": "고양 산황동 골프장 증설, 다시 갈등 기로",
      "date": "2026-12-07",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TakltR0xZeUFkU3ZsNEtXcS1jSkVRTlVHSWEwelc1Q3VDSXVuUkhCVnM5RmJLWmp2cFQyUGNKRE03NUVvYTBJZzZMWHo0SlBtYm5LaTMyU2hpNUJtT29IbzlOcVBwM0Ew?oc=5",
      "source": "환경일보",
-     "cat": "산업경제"
-    },
-    {
-     "title": "퇴근 후 업무연락 제한…고양시의회 ‘연결되지 않을 권리’ 조례안 부결",
-     "date": "2026-12-06",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmV0FrWnpUNkdtZmRSSHRlazVCZlFlUlhhTWRTdmcxZFludE9RRmNIeUJzWk5RVHAtWHZRbnh2TlFoWnoyUTVnUEg3ejh6aktUbHlWM1czdzlwSnFubzlIY0RxS3JzS2RzdmQ4eEozVQ?oc=5",
-     "source": "중부일보",
-     "cat": "행정"
-    },
-    {
-     "title": "고양특례시, 6년 만에 2003년 심벌마크 ‘유턴’… “예산 절감” 내세웠지만 교체 비용은 비공개",
-     "date": "2026-12-06",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZHZGaW5jSEFqLWUzeWpVNWVFTFNXRmZ4VExzZ2YtQkNNUXVIOVRxUmxVWnpqNXlIT05CaXRWS0RYZHRkd3hHYThtYXlral9EMHFTMWozVWxCaHpld1N4YU5pTXpnaDRyV1YzWDlNdllEV21tNGRuc2Y1bFdjX2JDVVhlWjE?oc=5",
-     "source": "글로벌이코노믹",
-     "cat": "행정"
+     "cat": "환경"
     },
     {
      "title": "‘햇빛연금’ 공언한 고양시, 공영주차장 태양광은 뒷걸음질",
@@ -367,53 +346,60 @@
   {
    "name": "수원시",
    "pop": 1190000,
-   "count": 87,
-   "neg": 2,
-   "ratio": 2.3,
+   "count": 90,
+   "neg": 3,
+   "ratio": 3.3,
    "cats": {
-    "안전": {
-     "count": 4,
-     "neg": 1
-    },
     "교통": {
-     "count": 15,
-     "neg": 0
-    },
-    "문화관광": {
-     "count": 25,
-     "neg": 0
-    },
-    "복지": {
-     "count": 15,
-     "neg": 0
-    },
-    "행정": {
-     "count": 20,
-     "neg": 1
-    },
-    "산업경제": {
      "count": 6,
      "neg": 0
     },
+    "행정": {
+     "count": 37,
+     "neg": 2
+    },
+    "복지": {
+     "count": 17,
+     "neg": 0
+    },
+    "문화관광": {
+     "count": 17,
+     "neg": 0
+    },
+    "안전": {
+     "count": 5,
+     "neg": 1
+    },
+    "산업경제": {
+     "count": 7,
+     "neg": 0
+    },
     "환경": {
-     "count": 2,
+     "count": 1,
      "neg": 0
     }
    },
    "neg_items": [
     {
+     "title": "수원에서 고병원성 조류인플루엔자에 확진된 폐사 큰기러기 발견",
+     "date": "2026-12-09",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ZMjhIbVBpdDVxdVVOallmNEc0UzRkci1lMTRFYWx1ZC1nMWVaeE9kTVY5N0t6b0pySWgzcFdaTTYtdWdJMXEzVHZZdGpZTmtCM1JKazZsX2FQMWx2TWFVNmZrWkFTVWY2UkE?oc=5",
+     "source": "불교닷컴",
+     "cat": "안전"
+    },
+    {
      "title": "수원시, 권선지구 '병원 부지'에 의원·상가 허용…주민 모르게 용도 완화",
      "date": "2026-12-08",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0QWN6VTdQREdzbUE3NkMtaDNOOWhqd0JMQ3MzTC1RQnNuZ0pTcVloVHRvcE1qSlhpdnNyUy1IcVQ5QWxvYmF6b0o2Zmg0RjNCRTF2TkVHanBJS1kwbUF2ckh4QnM4OUVFVnd1Y25qUdIBb0FVX3lxTFB0QWN6VTdQREdzbUE3NkMtaDNOOWhqd0JMQ3MzTC1RQnNuZ0pTcVloVHRvcE1qSlhpdnNyUy1IcVQ5QWxvYmF6b0o2Zmg0RjNCRTF2TkVHanBJS1kwbUF2ckh4QnM4OUVFVnd1Y25qUQ?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sTklyZlBtZ2JiWGM4NXlQSXItZHN5R0E2MnIwODJBMElHYlhYdnNNTzMxY29vVzRLcTRGbnR0WkdHUU5HU3JDNUNmYWo5bUF4VjVPX21YV0JtaU96NkhqdlY2UVdheUg5T2xR0gFvQVVfeXFMUHRBY3pVN1BER3NtQTc2Qy1oM045aGp3QkxDczNMLVFCc25nSlNxWWhUdG9wTWpKWGl2c3JTLUhxVDlBbG9iYXpvSjZmaDRGM0JFMXZORUdqcElLWTBtQXZySHhCczg5RUVWd3VjbmpR?oc=5",
      "source": "뉴스로드",
      "cat": "행정"
     },
     {
-     "title": "“수원시 재난 대응, 약자 보호에 한계”",
-     "date": "2026-12-06",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE12MzdUS1VOYlBZeTNybkVaMHdzanVWYWZjWDA3cWRsSW4xZ1BKVzdROGl2REJsdmlDSXptUXRoem0tY19RSE5WeXdYMXNkNkppWFVrdV9TUGM4N285cUd0dTJaRnZQdWtmWi1xNkx5MA?oc=5",
-     "source": "기호일보",
-     "cat": "안전"
+     "title": "수원특례의회 환경안전위, 재난피해자 인권보장 조례안 부결",
+     "date": "2026-12-08",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1lVld6Z0dTMXRLTnI1R0VRWnRScWZtNFVEUkpoRkFLSV83X3NZWVpsbG9YZXMtTkpMTU5ka2pmdHNTOFVjZEo2Q0RTZ2JURmJ4Q281dDA5SW11UzA5T3ZlU3FsbE1NZHdTTUtXVHN2eE0?oc=5",
+     "source": "인천일보",
+     "cat": "행정"
     }
    ]
   }
