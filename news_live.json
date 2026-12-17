@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-17 10:45",
+  "updated": "2026-12-17 12:09",
   "source": "구글 뉴스 RSS",
   "method": "AI 분류",
-  "count": 13102,
+  "count": 13122,
   "items": [
     {
       "date": "2026-08-02",
@@ -181825,6 +181825,20 @@
       "source": "농민신문"
     },
     {
+      "date": "2026-12-15",
+      "cat": "행정",
+      "senti": "부정",
+      "title": "화성시,“말뿐인 동서 균형발전 그만… 특혜 아닌 권리 보장하라” 서부권 소외·군 공항 이전 정면 비판",
+      "summary": "화성시가 동서 균형발전 미흡과 서부권 소외, 군 공항 이전 등에 대해 비판하고 권리 보장을 요구한다.",
+      "kw": [
+        "동서균형",
+        "서부권",
+        "소외"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxMjgxUU0yT3BBSTRkR1R3NFNyejZIVVNjdk9nUkMtbkljbWhyV28zSk9CVlJ3RktEalhjajFqR1NEZzJVTTkzMG1Wa2c0cUdzYkdRODZJRHBsZ2xtdmlCMHVVQmpwQdIBakFVX3lxTE1UR2VIb29tQjFMZ1dyR0JCczFZejNYcW9ZVjRtNkpxeEIxSHUwZHpIY2Vrc2YyTno4M25xZ3NFZm5oVkNTcXU1bm1uZ0tIaVdGZDRwNmJmdE9oQ2U0WXpIcXNqb0lhbEdQZWc?oc=5",
+      "source": "새한일보"
+    },
+    {
       "date": "2026-12-16",
       "cat": "행정",
       "senti": "부정",
@@ -183617,6 +183631,34 @@
       "source": "한스경제"
     },
     {
+      "date": "2026-12-16",
+      "cat": "문화관광",
+      "senti": "중립",
+      "title": "동탄3동, 경기도 시간별 일기예보",
+      "summary": "동탄3동의 시간별 일기예보를 제공한다.",
+      "kw": [
+        "동탄3동",
+        "일기예보",
+        "날씨"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeFcxd1FzVW9VRl9sTzJkWWFxb0hZdnk3bjNPOXVUUk5pOUJzWlV0NHg1VGJJQkxTQ2V3Y3RKMkhhaGlpN2NCUDdUb1FYZS1HM213cGlmejdVaTVWUE1YS2l5TmVjeHVJZlY5YjltS0lWdkh2RmthWEdLLWtBWVZUWk5sWmVJY0gwa0ktNjhBVlgyenVuTUtjQVJuMENVcHZxQXpzQWpzTERkbkdGTU1v?oc=5",
+      "source": "SpaceRef"
+    },
+    {
+      "date": "2026-12-16",
+      "cat": "행정",
+      "senti": "긍정",
+      "title": "동탄 면은 2026년까지 달성해야 할 17가지 핵심 목표를 모두 성공적으로 완료하고 초과 달성했습니다.",
+      "summary": "동탄면이 2026년까지의 17가지 핵심 목표를 모두 완료하고 초과 달성했다.",
+      "kw": [
+        "동탄면",
+        "목표달성",
+        "성과"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOckpaRUZSQkJwYjctbzNKazRreW13Y2wzTDY3cEVVLW1HeTdLWDBaaGhNYTR1c2RST2UyZVBLS1QzZ20xV2l0U1Rub1hzRzdaSi1ndVRZUk8yLVBOTkJzZjBuYVdPUGFwdnFMUGhFTzI2amRXUU9HT1FWa0tSMjUyTzJTUjhKX3JnSDBjaXZTYWxvSGROMjlOWUducmg5STNzQjVtVWZB?oc=5",
+      "source": "Vietnam.vn"
+    },
+    {
       "date": "2026-12-17",
       "cat": "행정",
       "senti": "긍정",
@@ -184035,42 +184077,280 @@
       ],
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wQlFUb2tmM3dpM3lPYnFrWDNaRWhtSDI1SjJDNkdqVGhQRVhHTk91ZXcwVkwyVnpVZld2Wk5sbVJKeHJxdmV5WlYxTlhabGxQTWV3R3RETjhoUQ?oc=5",
       "source": "브릿지경제"
+    },
+    {
+      "date": "2026-12-17",
+      "cat": "교통",
+      "senti": "긍정",
+      "title": "‘공유 모빌리티 최우수 도시’에 동탄·세종·광주·부산·제주 선정",
+      "summary": "화성시 동탄이 공유 모빌리티 최우수 도시로 선정됐다.",
+      "kw": [
+        "공유모빌리티",
+        "동탄",
+        "최우수도시"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WSmhIRnByR2ZnVVlvcFNxSWtCd3VocHJfTzVQeHNDejBIQmF6SDN0UnMxR0NoZkRMaW1pcWFkNzR0M0JFbVVTVm02X2pzTUE0LUtCdkQ1bHE3M1k1dE9CMWE2Y245ZXdHcVEyctIBcEFVX3lxTFBTZU1JQkJaazVVb0xXaG9ObmJBTUNMdnVxRDMyZFZOQktFUElMUUJnX2kwTjV4dnh5QkVyZ3g0MUlmQ3pvX0VBdFVhLTFBMzhuM0Z1bVRPdzBEVndlR25KNkVXOUZmSlRuNzZ2aVNJWGc?oc=5",
+      "source": "전기신문"
+    },
+    {
+      "date": "2026-12-17",
+      "cat": "행정",
+      "senti": "긍정",
+      "title": "\"전국 평균보다 264.6점 높았다\"…화성시, 지방자치경쟁력 10년 연속 전국 1위 '대기록'",
+      "summary": "화성시가 지방자치경쟁력 조사에서 10년 연속 전국 1위를 기록했다.",
+      "kw": [
+        "지방자치경쟁력",
+        "전국1위",
+        "10년연속"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5aZjVvUVN0aE0tTnRvWFBWVF9sbl9xQi1pVzFUWUVsREhRbFQtQnRraENzajJjaDZhcEZQYUtvNVN1aU55TG1NeEluODNQT3NaNmJldVUyZkxaQQ?oc=5",
+      "source": "파이낸셜뉴스"
+    },
+    {
+      "date": "2026-12-17",
+      "cat": "산업경제",
+      "senti": "긍정",
+      "title": "‘칩세권’의 힘…롯데百 동탄점 명품 매출 20%↑",
+      "summary": "동탄의 반도체 산업 집적으로 롯데백화점 명품 매출이 증가했다.",
+      "kw": [
+        "칩세권",
+        "동탄",
+        "명품매출"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MeU5KcUdFQTFWa0d5Y3otSkhUa3NYakp4VEptd3QtUzg5WTVvUnBhbjZmQXRBd0ZtTmRNeTRkV2FOeUJxdmRjTUtaX3J5OU5vNHJWSlV3?oc=5",
+      "source": "헤럴드경제"
+    },
+    {
+      "date": "2026-12-17",
+      "cat": "행정",
+      "senti": "중립",
+      "title": "정명근 “화성시 여성기업인 애로사항 청취… 불합리한 규제 과감히 개선할 것”",
+      "summary": "정명근 시장이 여성기업인의 애로사항을 청취하고 규제 개선을 약속했다.",
+      "kw": [
+        "정명근",
+        "여성기업인",
+        "규제개선"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fcUJMd0VXWkd2ejR3ZW5DQmFrOVBsc2hnQU93VXI1UlBYOXl2WHpLVnk0emg3c3Ryb0Vjb1d0Tmd0bnJSemFqZ0xoRHU2QngyOWkyc0Y5QktLTlJnMUNBQ1pObGdMMDBVYVVB?oc=5",
+      "source": "서울뉴스통신"
+    },
+    {
+      "date": "2026-12-17",
+      "cat": "행정",
+      "senti": "긍정",
+      "title": "[위클리오늘] 화성시, 지방자치 경쟁력 10년째 전국 1위",
+      "summary": "화성시가 지방자치 경쟁력 조사에서 10년째 전국 1위를 차지했다.",
+      "kw": [
+        "지방자치경쟁력",
+        "전국1위",
+        "화성시"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5tZkRYSjJWWHpBLUFPMG92Nnd4M1dIUzd3LWRlMWlSREk2TWI4SWd2UjlLajAzd2RoaXNUS3pmQzRxY1NVQllYS05rY2Rxa0ZWS2dlTUVHVFlsNkVkQXR6bldWeHNCakN2Z19xcEtn?oc=5",
+      "source": "위클리오늘"
+    },
+    {
+      "date": "2026-12-17",
+      "cat": "복지",
+      "senti": "중립",
+      "title": "화성특례시 병점구보건소, ‘2027년 영양플러스 신규대상자 사업설명회’ 성료",
+      "summary": "화성특례시 병점구보건소가 2027년 영양플러스 신규대상자 사업설명회를 개최했다.",
+      "kw": [
+        "병점구보건소",
+        "영양플러스",
+        "사업설명회"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0waGwtZjhadHhNV1QxWE9fc1R6RGJKenpYM29zZ1BqWWVjTnEzLWxMYkJQM1FZLTVhWlRoUXBNc1VyaEdYY0ZKcmFud21MU210?oc=5",
+      "source": "뉴스미터"
+    },
+    {
+      "date": "2026-12-17",
+      "cat": "환경",
+      "senti": "부정",
+      "title": "김창겸 화성시의원, 수원생태수자원센터 이전 촉구…“화성시민 주거권·환경권 보호해야”",
+      "summary": "화성시의원이 수원생태수자원센터 이전을 촉구하며 주거·환경권 보호를 요청했다.",
+      "kw": [
+        "수원생태수자원센터",
+        "환경권",
+        "주거권"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05NTZiUVVkVkhkNEZvWWZJdXJJd3h1MUFWZ3lONWdFQWR3d3pmVW9HNmhrOXV5NDFORXJoUkJ6UVo1TV9kNGs2ODEtX1F1ZjNhRVBGdFByaWxUR3h6MzhPRmJGQVZIVms?oc=5",
+      "source": "경인신문"
+    },
+    {
+      "date": "2026-12-17",
+      "cat": "행정",
+      "senti": "긍정",
+      "title": "화성시, 도시경쟁력 10년 연속 전국 1위…인구·재정·산업 부문 선두",
+      "summary": "화성시가 도시경쟁력 10년 연속 전국 1위를 달성했다.",
+      "kw": [
+        "도시경쟁력",
+        "전국1위",
+        "10년연속"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9scU82cWltS0psOElzRW1CVFBnam5DY09zOFNpbnAzeWVzTFREWGJmYmhpLXJPcnJvQ3hjWDFsVzdwMXdrOTQtRVc0a214QlpNaVZPeWF3?oc=5",
+      "source": "뉴스1"
+    },
+    {
+      "date": "2026-12-17",
+      "cat": "복지",
+      "senti": "중립",
+      "title": "화성시 만세구보건소, 웰빙건강클리닉 참여자 접수",
+      "summary": "화성시 만세구보건소가 웰빙건강클리닉 참여자를 접수하고 있다.",
+      "kw": [
+        "만세구보건소",
+        "웰빙건강클리닉",
+        "참여자"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5LNmVxWXF1aXpJU29ZX3JzWGZNM0FkNm92MDl6LWZJbzFjLTZueTB4eEMwRjJyRnhFVXV2bVVVZmJZT3UyOWc5TE8zb1FaYzlCSFZkcmJwczRnZlBQdUJ0TkRxWlJNbU53WUE?oc=5",
+      "source": "경기도민일보 미디어"
+    },
+    {
+      "date": "2026-12-17",
+      "cat": "안전",
+      "senti": "중립",
+      "title": "김진후 경기도의원, 화성시 상습침수구간 현장점검 …“도로 유지관리, 안전과 직결된 문제”",
+      "summary": "경기도의원이 화성시 상습침수구간을 현장점검하며 도로 유지관리의 중요성을 지적했다.",
+      "kw": [
+        "상습침수",
+        "도로유지관리",
+        "안전"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zNFpabVpHczhxYV9WZ2ozMFdvY0VMa3lwcnE5WTNtd21aS0dIZlBNTkdFOUJXSFB1b3Zha0g4bkFwN0ZSR1U3Tk56MVdRMjJyTFdxc1JqNDFnRFFyWHpuSDg0YjhrNWRvRm42RVRB?oc=5",
+      "source": "서프라이즈뉴스"
+    },
+    {
+      "date": "2026-12-17",
+      "cat": "행정",
+      "senti": "긍정",
+      "title": "화성시, 지방자치종합경쟁력 10년 연속 전국 1위 달성",
+      "summary": "화성시가 지방자치종합경쟁력에서 10년 연속 전국 1위를 달성했다.",
+      "kw": [
+        "지방자치종합경쟁력",
+        "전국1위",
+        "10년연속"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1lTzcyd0d3bnRmb2d6WjNyaTdOR2xQWndNX1FBb0RfOTVlX251NHBSREJ1ZHlQOTVkekVUN0RDOHptRUMtRnVIN0ZoSVdYOWFCRTFLbjdtb1ZQQ0NteFktT3Bn?oc=5",
+      "source": "경기뉴스광장"
+    },
+    {
+      "date": "2026-12-17",
+      "cat": "복지",
+      "senti": "중립",
+      "title": "화성시 병점구보건소, ‘영양플러스 사업설명회’ 성료",
+      "summary": "화성시 병점구보건소가 영양플러스 사업설명회를 성료했다.",
+      "kw": [
+        "병점구보건소",
+        "영양플러스",
+        "사업설명회"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBIbFNtb2hESVdYMkxKWVd5bHVNV21MaGxVdlNTbmlVeEgtNnlhMklMX3E0Q29LeFhnd3VYMmdBaDFlbjZQN2NCdjZFWkw3dl9GcHp6aVAxS1NuZy1rOHBsV1J3?oc=5",
+      "source": "경기뉴스광장"
+    },
+    {
+      "date": "2026-12-17",
+      "cat": "산업경제",
+      "senti": "긍정",
+      "title": "강남 주춤한 사이 성북·동탄 급등…수도권 집값 ‘북고남저’",
+      "summary": "강남이 약세를 보이는 사이 성북과 동탄의 집값이 급등하며 수도권 부동산 시장이 변화하고 있다.",
+      "kw": [
+        "동탄",
+        "부동산",
+        "집값"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4xNWhweEkyX0xtSGEyWnUxUmdCdTRGTXNlM0ZpY05oeU5kUnJCbG95cDB3dWJlTTBvTi1GUmlxTkV5RTJSSjJrSzlHcw?oc=5",
+      "source": "재경일보"
+    },
+    {
+      "date": "2026-12-17",
+      "cat": "행정",
+      "senti": "긍정",
+      "title": "정명근 화성시장, 평가 기준 바뀌어도 화성이 1위...지방자치경쟁력 10년째 정상",
+      "summary": "정명근 화성시장이 지방자치경쟁력 평가에서 10년 연속 1위를 달성했다.",
+      "kw": [
+        "정명근",
+        "화성시장",
+        "경쟁력"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE04YnRYMFZKV041aS02SWhzcnVJODk3NjhXY1diVlpKZW83UFg3S1JELW9UYUF1RnQ3amhTbnZtNkVXSFdZZURJMDNjbVBaUlRBVzdiekRkNUdJUdIBWEFVX3lxTE5SNE1uUzVHRGQ1NThtZkF4ZjBoNlhvTVZmZEVQVEREMXBKTk10YXFHWkNfNU5EZm12VEFraUU4XzhVeDUzZEZmS3RUNVAxMzJza195NU1YWTc?oc=5",
+      "source": "아주경제"
+    },
+    {
+      "date": "2026-12-17",
+      "cat": "안전",
+      "senti": "중립",
+      "title": "화성 봉담읍에 새 경찰서…문 열면 시내 경찰서 3곳으로",
+      "summary": "화성 봉담읍에 새 경찰서가 개설되어 시내 경찰서가 3곳으로 늘어난다.",
+      "kw": [
+        "봉담읍",
+        "경찰서",
+        "안전"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FMVBIUzN2c3dOYUpkOWZJSENLV3RUaXoxNm1oT2JoQ1lwNHZFZjJNZ3NXTTVqamUxUjVBSXNtcmV3OVRKVW4yWmpWa2xTMGFSdUc1OTA1RnRoVWM?oc=5",
+      "source": "한국소통투데이"
+    },
+    {
+      "date": "2026-12-17",
+      "cat": "안전",
+      "senti": "긍정",
+      "title": "화성특례시,'(가칭)화성중부경찰서' 신축 부지 효행구 봉담읍 확정",
+      "summary": "화성중부경찰서 신축 부지가 봉담읍으로 최종 확정되었다.",
+      "kw": [
+        "화성중부경찰서",
+        "봉담읍",
+        "부지"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE55blp5VnVSNjEybzdrRnA2Y214T0tIbXNISC1Ic19DTWEtOExSM2NDOUh2N211OGVCd3BIanlqWGluY2JOaFNSai1GSzFUWnQ2bkRxME9TeDMzMGZsRGNQekswSjE1WGZTWk5XWUE5ZUZGQQ?oc=5",
+      "source": "중앙이코노미뉴스"
+    },
+    {
+      "date": "2026-12-17",
+      "cat": "안전",
+      "senti": "긍정",
+      "title": "정명근 화성시장, 화성중부경찰서 봉담읍 부지 확정…시민 안전망 강화",
+      "summary": "정명근 화성시장이 화성중부경찰서 봉담읍 부지 확정으로 시민 안전망 강화를 추진한다.",
+      "kw": [
+        "정명근",
+        "경찰서",
+        "안전망"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9EVFJ4THFRbTYwdm1RVG9TLW9ET2prQWE2VWVLUjUtNEJQTjU2VlBLVGpxS2JfYTVFN2hGZHdiZkhjcC10WHYwZnZ0V1J3U1pwTldncTlMQ3ZILU0tSGd1OEExcGsyZ3hOa1RabjBULWxxTV9iZWZWRUdRVkc?oc=5",
+      "source": "비욘드포스트"
     }
   ],
   "dropped": {
-    "count": 82,
+    "count": 86,
     "reason": "제목에 화성시 단서가 없거나 동음이의어로 판단",
     "samples": [
+      "수원특례시, 준공 40년 이상 노후 소규모 공동주택 안전점검 추진",
       "남양유업 경주공장, 베스트 집유장 선정…농식품부 장관상 수상",
-      "경기도의회 남종섭 의장, 16일 경기도마을버스운송사업조합 정기총회 참석",
-      "남양유업 경주공장, 베스트 집유장 우수상…첫 수상",
-      "경기도의회 농정해양위원회, 행정사무감사 우수위원 감사패 수여",
-      "남양유업, 전국 5개 집유장 모두 수상.. 원유 품질관리 역량 입증",
+      "남양유업, 경주·천안공장 ‘베스트 집유장’ 선정···원유 품질관리 성과",
       "송옥주 의원, 행안부 특별교부세 21억 원 확정!",
+      "수원특례시, 드림스타트 사업 공유·가족 화합의 장 '드림 온(ON), 함께 고(GO)!' 개최",
+      "남양유업, 전국 5개 집유장 모두 수상.. 원유 품질관리 역량 입증",
+      "경기도의회 남종섭 의장, 16일 경기도마을버스운송사업조합 정기총회 참석",
+      "남양유업 경주공장, 첫 ‘베스트 집유장’ 선정…천안공장도 수상",
+      "식약처·거래소 등 처분도 모자라 ‥ 대웅제약, 이번에도 `藥 폐기 절차`",
+      "경기도의회 농정해양위원회, 행정사무감사 우수위원 감사패 수여",
+      "남양유업 경주공장, 베스트 집유장 우수상…첫 수상",
       "정석원 경기도의원, 경기도 군유휴지 민·관·군 협의회 위원장 선출",
       "남양유업 경주공장, 베스트 집유장 '농식품부 장관상' 수상",
-      "경기도의회 최명진 의원, 경기도 지역교육협력 중앙협의회 위원장 선출",
-      "남양유업, 전국 5개 집유장 모두 품질 경쟁력 입증...올해 경주·천안공장 수상",
       "장흥군, 2026년 전남광주 농촌진흥사업 우수기관 선정",
-      "경기도교육연구원, 연구·현장·소통으로 2027 경기 기초학력 청사진 그렸다.",
+      "경기도의회 최명진 의원, 경기도 지역교육협력 중앙협의회 위원장 선출",
       "남양유업 경주∙천안공장, 집유장 평가서 농림축산식품부 장관상 수상",
       "아산시 청년 연합수련회 ‘복음적 공동체’ 개최… 청년들에게 교회 공동체의 소망 전한다",
-      "경기도의회 금종례 의원, ‘경기 해양치유산업’ 첫 항해 시작...정책연구 착수",
-      "경기 남부·충남 북부 5개 지자체·정치권, GTX-C 남부 연장 조기 추진·국비 지원 촉구",
-      "장흥군, '전남광주 농촌진흥사업 종합 우수기관상'... 현장 밀착 지원 입증",
-      "경기도교육청, ‘2026년 학생맞춤통합지원 콘퍼런스’ 개최",
-      "남양유업, 원유 단계부터 품질관리…경주∙천안공장 베스트 집유장 수상",
-      "경기도의회 김회철 의원, ‘현장의정활동 운영 및 지원 조례 전부개정조례안’ 상임위 통과"
+      "경기도교육연구원, 연구·현장·소통으로 2027 경기 기초학력 청사진 그렸다.",
+      "남양유업, 전국 5개 집유장 모두 품질 경쟁력 입증...올해 경주·천안공장 수상",
+      "장흥군, '전남광주 농촌진흥사업 종합 우수기관상'... 현장 밀착 지원 입증"
     ]
   },
   "briefs": {
-    "all": "전체 기간 [[w]]부정 928건(7%)[[/w]] 중 행정이 408건으로 절반 이상을 차지하고 있으며, 2위 안전 290건과의 격차가 큽니다. [[b]]2026-11-04일에 41건이 집중[[/b]]되었으므로 해당 날짜의 행정 관련 보도를 먼저 검토할 필요가 있습니다.",
-    "7": "최근 7일간 [[w]]부정 17건(3%)[[/w]]으로 전체 기간 대비 현저히 낮은 수준이며, 행정 9건에 안전 4건으로 분산되어 있습니다. [[b]]12월 16일에 7건이 몰렸으나 일일 기준으로는 소규모[[/b]]이므로 큰 추이 변화는 없는 상태입니다.",
-    "30": "최근 30일 [[w]]부정 176건(6%)[[/w]]은 행정 82건, 안전 48건, 환경 16건으로 세 분야에 걸쳐 있습니다. [[b]]행정 분야에 편중된 경향이 뚜렷[[/b]]하므로, 11월 25일의 행정 관련 보도 17건을 중심으로 패턴을 파악하면 도움이 될 것 같습니다."
+    "all": "전체 기간 [[w]]부정 930건(7%)[[/w]] 중 행정 분야가 409건으로 압도적이며, 안전 290건이 뒤를 따릅니다. [[b]]2026-11-04일에 41건이 집중[[/b]]되어 해당 날짜의 보도 내용을 우선 검토할 필요가 있습니다.",
+    "7": "최근 7일간 [[w]]부정 19건(3%)[[/w]]으로 낮은 수준이나, 행정 분야에 10건이 집중되어 있습니다. [[b]]2026-12-16일 7건의 부정 보도[[/b]]가 가장 많았으니 해당 이슈를 먼저 확인하시기 바랍니다.",
+    "30": "지난 30일간 행정 83건, 안전 48건으로 두 분야에 [[b]]부정 보도가 편중[[/b]]되었으며, 환경 분야도 17건 발생했습니다. [[w]]부정 178건(6%)[[/w]] 중 행정이 차지하는 비중이 큰 만큼 행정 이슈 관련 보도부터 점검하시기 바랍니다."
   },
-  "briefs_updated": "2026-12-17 10:45",
+  "briefs_updated": "2026-12-17 12:09",
   "issues": {
-    "updated": "2026-12-17 10:45",
+    "updated": "2026-12-17 12:09",
     "items": [
       {
         "label": "\"행정은 속도다.\" 외친 화성특례시, 재선충병 방제 이면의 민낯 ②구멍 뚫린 '29개 리 방제 벨트'와 반출 금지구역의 엇박자",
@@ -184186,8 +184466,21 @@
     ]
   },
   "today": {
-    "updated": "2026-12-17 10:45",
+    "updated": "2026-12-17 12:09",
     "items": [
+      {
+        "label": "김창겸 화성시의원, 수원생태수자원센터 이전 촉구…“화성시민 주거권·환경권 보호해야”",
+        "count": 1,
+        "sources": 1,
+        "first": "2026-12-17",
+        "last": "2026-12-17",
+        "cat": "환경",
+        "titles": [
+          "김창겸 화성시의원, 수원생태수자원센터 이전 촉구…“화성시민 주거권·환경권 보호해야”"
+        ],
+        "score": 60,
+        "state": "신규"
+      },
       {
         "label": "[행감] 출범 첫해 화성시 4개 구청, ‘관외 업체 수의계약 쏠림’에 ‘불공정 청사 계약’ 도마 위",
         "count": 1,
@@ -184210,19 +184503,6 @@
         "cat": "행정",
         "titles": [
           "[WHY]화성시,3,000억 묶어두고 이자율은 1%대 ‘뒷걸음’… 화성시·농협 시금고 ‘주먹구구’ 운용 도마 위"
-        ],
-        "score": 53,
-        "state": "신규"
-      },
-      {
-        "label": "화성시, 똑버스 정산 문서 \"영업비밀\" 비공개… 경기도는 같은 사업 정산서 공개",
-        "count": 1,
-        "sources": 1,
-        "first": "2026-12-16",
-        "last": "2026-12-16",
-        "cat": "행정",
-        "titles": [
-          "화성시, 똑버스 정산 문서 \"영업비밀\" 비공개… 경기도는 같은 사업 정산서 공개"
         ],
         "score": 53,
         "state": "신규"
@@ -184252,19 +184532,19 @@
     "note": "팀원 다섯 명이 기사 100건을 나눠 검수한 결과. 겹친 구간에서 한 사람이라도 「틀림」이라 했으면 틀린 것으로 셌다. 너그럽게 세면 분야 95%·긍부정 87%가 된다."
   },
   "keyword_notes": {
-    "updated": "2026-12-17 10:45",
+    "updated": "2026-12-17 12:09",
     "window": "최근 30일",
     "items": {
-      "동탄": "181건의 높은 보도량 중 97건이 긍정이지만, [[w]]부정 기사 15건[[/w]]에서 주차 문제, 보유세 부담, 산업유산 정리 등 주민 불만이 제기되고 있어 주의 깊은 모니터링이 필요합니다.",
-      "광역버스": "[[b]]부정 기사 0건으로 긍정도 67건[[/b]]에 달하는 등 교통 분야 보도가 매우 우호적이므로, 이러한 긍정적 평가를 유지하기 위한 서비스 품질 관리에 집중하면 됩니다.",
-      "복지": "63건 중 [[b]]부정 기사가 없고 긍정이 57건[[/b]]으로, 화성시의 복지 정책이 언론과 시민으로부터 일관되게 호평받고 있음을 보여줍니다.",
-      "AI": "62건 모두 행정·기술 분야 긍정 보도로 구성되어 있으며, [[b]]부정 기사 0건[[/b]]인 점에서 AI 도입 정책의 선도적 이미지가 잘 형성되어 있습니다.",
-      "화성시": "62건 중 일반적 행정 보도가 주를 이루지만, [[w]]부정 기사 2건에서 언론 관계 미흡과 총기 행정 문제가 지적[[/w]]되고 있으므로 대외 소통 강화가 요구됩니다.",
-      "동탄트램": "[[w]]57건 중 부정이 9건으로 비중이 높은[[/w]] 가운데 경기도와의 협력 미흡, 사업 지연이 반복 보도되고 있어 진행 상황 투명성 공개가 시급합니다.",
-      "의회": "47건의 보도 중 [[w]]부정이 3건[[/w]]인데, 의원 월정수당 개정, 인사 무산, 언행 논란 등 거버넌스 투명성 관련 비판이 집중되고 있습니다.",
-      "나눔": "[[b]]42건 전수가 긍정 보도이며 부정 기사가 없는[[/b]] 유일한 키워드로, 화성시의 나눔 문화와 복지 활동이 가장 호의적으로 평가받고 있습니다.",
-      "병점": "36건 중 긍정이 15건에 그치며, [[w]]부정 기사에서 주택 개발 지역의 소음·악취 문제[[/w]]가 지적되고 있어 환경 민원 대응이 필요합니다.",
-      "교육": "36건 중 부정 보도가 없고 주로 문화관광 분야와 연계된 긍정 보도가 주를 이루고 있으므로, 교육 정책의 대외 평가가 안정적입니다."
+      "동탄": "184건의 높은 기사량 중 [[b]]긍정 100건(54%)[[/b]]으로 주요 뉴스원이지만, [[w]]부정 15건[[/w]]에서 주차·세금·산업유산 문제가 반복 지적되고 있어 주의가 필요합니다.",
+      "광역버스": "[[b]]부정 기사 0건, 긍정 67건(99%)[[/b]]으로 교통 분야의 가장 긍정적 평가를 받고 있는 주제입니다.",
+      "복지": "63건 중 [[b]]긍정 57건(90%)[[/b]]으로 시민 호응도가 높으며, 부정 기사가 없어 복지 정책이 긍정적으로 보도되고 있습니다.",
+      "화성시": "일반명사로 가장 광범위하게 다뤄지는 주제이지만 [[w]]부정 2건[[/w]]에서 언론 관계 및 행정 신뢰 문제가 거론되고 있습니다.",
+      "AI": "62건 모두 행정·산업 분야에서 [[b]]긍정 56건(90%)[[/b]]으로 높은 호응을 보이며, 부정 보도가 전무한 미래 성장 키워드입니다.",
+      "동탄트램": "교통 인프라 주제이나 [[w]]부정 9건(16%)[[/w]]에서 지연·예산 증가 문제가 집중되고 있어 사업 진행 상황 설명에 역점을 두어야 합니다.",
+      "의회": "47건 중 [[w]]부정 3건(6%)[[/w]]이 정책 결정 과정의 투명성과 인사 논란을 다루고 있어 의회 운영의 신뢰도 제고가 필요합니다.",
+      "나눔": "[[b]]42건 전부 긍정(100%)[[/b]]으로 복지 분야의 가장 이상적인 여론 구조를 보이고 있습니다.",
+      "병점": "개발 사업 관련 36건 중 [[w]]부정 1건[[/w]]에서 소음·악취 민원이 제기되고 있어 주거 환경 개선 커뮤니케이션이 중요합니다.",
+      "교육": "36건이 주로 문화관광 분야와 연계되어 보도되고 있으며, [[b]]부정 기사 0건[[/b]]으로 순조로운 여론 형성 중입니다."
     }
   }
 }
