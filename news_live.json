@@ -1,8 +1,8 @@
 {
-  "updated": "2027-01-01 10:52",
+  "updated": "2027-01-01 12:42",
   "source": "구글 뉴스 RSS",
   "method": "AI 분류",
-  "count": 14702,
+  "count": 14729,
   "items": [
     {
       "date": "2026-08-02",
@@ -205051,6 +205051,20 @@
       "source": "서울신문"
     },
     {
+      "date": "2026-12-30",
+      "cat": "산업경제",
+      "senti": "중립",
+      "title": "동탄 대단지, 삼전·하닉 임직원 공동구매 시 축하금…고분양가 벽 넘을까",
+      "summary": "동탄 대단지, 삼전·하닉 임직원 공동구매 시 축하금 지원",
+      "kw": [
+        "동탄",
+        "대단지",
+        "공동구매"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE03VkxXVE84YmxJWW9Xdkt6d1hlVmgtb200bHExUXZKb0JyV25KVmRNMzlyMDdXQnJSQ3BkODBXUzhSYTF4RHhKeFl0NENPU2t6SjlSMVJ3eVZVNEhUcFhRbnVDcUE?oc=5",
+      "source": "Dosya Haber"
+    },
+    {
       "date": "2026-12-31",
       "cat": "복지",
       "senti": "중립",
@@ -206143,6 +206157,286 @@
       "source": "경기탑뉴스"
     },
     {
+      "date": "2026-12-31",
+      "cat": "산업경제",
+      "senti": "중립",
+      "title": "“동탄아파트 공구하면 축하금 쏩니다”…삼전닉스 직원용 이벤트 뭐길래",
+      "summary": "삼전닉스가 동탄아파트 공구 구매 시 직원 대상 축하금 이벤트를 진행한다.",
+      "kw": [
+        "동탄아파트",
+        "삼전닉스",
+        "이벤트"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFByQzA2d2RQckRtbXhNODJycGIxcVhWYzBjV040b1NJWERFQVFTZDV3QmdTLW5lcmFLMzh4WDM1RWxnNDF6TXZ0dndrZUtvYXZOS3M0dER6Z0w?oc=5",
+      "source": "매일경제"
+    },
+    {
+      "date": "2026-12-31",
+      "cat": "행정",
+      "senti": "중립",
+      "title": "동탄역 롯데캐슬 실검 1위…\"동탄이 공공기관 이전과 무슨 관계길래\"",
+      "summary": "동탄역 롯데캐슬이 실검 1위에 올랐으며 공공기관 이전과의 연관성을 질문한다.",
+      "kw": [
+        "동탄역",
+        "롯데캐슬",
+        "공공기관"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MamdjN29USEw5RUhOamlINEtXT2hQV0U2bnNQUVBzRV9zcXhtcHNjNnMta3NieW42eUVkSTJLTGk5eGJ6Skpyc1J6OWF1aGpMd1hXdHlMWW1RSjBGRjJvTXZ5WTROR0dTS3RQS0Y4cVlUMWh6bXo3eGZOYTYwMFXSAXNBVV95cUxQeVJGbzFOQ3hLYkNOaTBQbzI1ZFVYMFg5UE1PbkNIbENuX05mTG84LWh1UUdBcFktOEtSRnBZbExYQnhNcUxDb3VPRjhfdGNhVjRvS2JScVJobmUySkREanE2a2M4OGdXVXZrR1RCQ29PNjI0?oc=5",
+      "source": "땅집고"
+    },
+    {
+      "date": "2026-12-31",
+      "cat": "교통",
+      "senti": "긍정",
+      "title": "화성특례시의회 김상균 의원, “동탄 신리IC 교통 개선 기대…주민과의 약속 또 하나의 결실”",
+      "summary": "화성시의원이 동탄 신리IC 교통 개선이 기대된다고 밝혔다.",
+      "kw": [
+        "동탄",
+        "신리IC",
+        "교통"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qUVB2MjZpanNYU1hxcFJmOWFOOVdpOEM2bGNHeFdYSmdTc3pvbFpNWnNYNmlOY3lhQ2tDZl9kQks0dUxMN0s2OU9vOVk0NERSZ1hsaUhHUkNxVzZVTkZhMTFvR09nV1hzTzRJ?oc=5",
+      "source": "투데이경제"
+    },
+    {
+      "date": "2026-12-31",
+      "cat": "산업경제",
+      "senti": "부정",
+      "title": "동탄·기흥 규제 이후 아파트 거래 급감…용인 처인구는 증가세",
+      "summary": "동탄·기흥 규제 이후 아파트 거래가 급감하고 용인 처인구는 증가세다.",
+      "kw": [
+        "동탄",
+        "규제",
+        "거래"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5MNjYtR2JTbk9yQUVEeE1ycDlCb0xfTTgtUG9OOUdIbWJNVGp6dWlPdGFUSGV1MWVKcmQ3VHp5dW1Ob3RnM3NMeEZVMXRHOERkX3RaM0NPWmdxN29qUUtLTXZ2b3dxQzhzblptVWlPQXR5eUltd2Rkc2JB?oc=5",
+      "source": "로이슈"
+    },
+    {
+      "date": "2026-12-31",
+      "cat": "산업경제",
+      "senti": "중립",
+      "title": "동탄·기흥 규제에 반도체 벨트 판도 변화⋯용인 처인구 ‘들썩’",
+      "summary": "동탄·기흥 규제로 인한 반도체 벨트 판도 변화로 용인 처인구에 수요가 집중된다.",
+      "kw": [
+        "규제",
+        "반도체",
+        "용인"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mdGVCRlhMbnpPS1ZlT3MwTXYyNGdzUW9Ea2VRb2R3M1NFbEZrcjZIOHR0SkhnZ2FrWEVmdFNsaDZUQjBzYVYwTTI1SEoxbkk5YmgtWQ?oc=5",
+      "source": "이투데이"
+    },
+    {
+      "date": "2026-12-31",
+      "cat": "교통",
+      "senti": "부정",
+      "title": "집 앞 정류장을 두고, 버스 타러 거슬러 가는 사람들, 주말 증차에도 반복되는 동탄 광역버스 승차난... 철도 이용도 쉽지 않아",
+      "summary": "동탄 광역버스 승차난이 주말 증차에도 반복되며 철도 이용도 어렵다.",
+      "kw": [
+        "동탄",
+        "광역버스",
+        "승차난"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE01eHlJUFlJN2M0amNHTGFVZUszOEhpYVNBc2hEOWJOdUdvTkl2SGcydElkNFJvcHhWOTFpM190RDFXc24xaE85Y2ZlbFdoLXRLLVBmX1d3TGxIY24tc3NPOGFDdFpTYmFLaTRZTGpR0gFyQVVfeXFMTWVXTjJJRzcwMTRvZjJ6bjFnUk9vekYzdjBybFYwMXJoTnZuNTBabW13UmljNFVlMWpkT3ZwRHhBSjlkZk1JM3ZkdzRxdGNLeHhCTmpDSTF1c2ZjMVUxQWVNbnJvSVluQTkzT2ZUUDdTUjVB?oc=5",
+      "source": "스토리오브서울"
+    },
+    {
+      "date": "2026-12-31",
+      "cat": "산업경제",
+      "senti": "중립",
+      "title": "규제에 묶인 동탄·기흥 숨 고를 때… 반도체 벨트 수요, 비규제 처인구로 몰린다",
+      "summary": "규제로 막힌 동탄·기흥의 반도체 벨트 수요가 비규제 용인 처인구로 이동한다.",
+      "kw": [
+        "규제",
+        "반도체",
+        "처인구"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5NEFraVo1MnpFb1hHZlR1R1JFY3lHRDBMSFVzWUxqS1B3Y201WC1TSG1WWHR6UTl5RmhkTkU0dkdsNG1MaFR5dG9VVzJZWm9TZ2pXb1ZvVFc3c01fTzgzOXl5Ym5jeGE30gFsQVVfeXFMTm5FaXQ0RzJnejJkSUNWMDBZM1dSRFFBdTZYcEZXUk4yQ3RHeU1JczVOUFBoS0JVOEJ2WHdxQTViZjZHQW45R0tNVGJaWUdydzlSUmlqQkR5R29Fd01CaktEVzU1QWpNaWM0dUx4?oc=5",
+      "source": "리얼캐스트"
+    },
+    {
+      "date": "2026-12-31",
+      "cat": "산업경제",
+      "senti": "긍정",
+      "title": "올해 집값 상승률 1위 '동탄'…연말에도 신고가 행진",
+      "summary": "동탄이 올해 집값 상승률 1위를 기록하며 연말에도 신고가 행진을 이어간다.",
+      "kw": [
+        "동탄",
+        "집값",
+        "신고가"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1NZWlidjJiTXE5ODZMMXdHZlFGWVp1a3ZWTk44Tld0Tm5SX1JoM3pKRy1qazlPYzNvam4xa29Vc3A4UW1Pa3ViRUZhXzZLQzd1MmRsUG42V1pnRGppeDhnTdIBeEFVX3lxTE5KbzJDZGl1a0Y0OW5zNlpyRTZnWEpvaXdvaWNqbDV1VUJRd1FWNkMzdzlGRWhLNFdLeFgxRGc4NWtaRFJXbWctV24xZUdveFVLOUhlcXd5RWF1VF9qYklRU2xMcEpfZ3FXdW5DQlV3Q2t3Um1IX0JhMw?oc=5",
+      "source": "뉴시스"
+    },
+    {
+      "date": "2026-12-31",
+      "cat": "산업경제",
+      "senti": "중립",
+      "title": "동탄·기흥 규제에 거래 위축…용인 처인구는 매수세 이어져",
+      "summary": "동탄·기흥 규제로 거래가 위축되고 용인 처인구는 매수세가 계속된다.",
+      "kw": [
+        "동탄",
+        "규제",
+        "거래"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wTHdPV0N0N044cDAtOUxWcWVtQTZ5RkZJd1FZMy1IQTlFR2VmR1RsNlg0cWtiSXJ3TUxQT3M0VkZZcl93Uko4Rjg1aXFvN0I4bVlSLU5rUWRIQlNaMkFZa09fLV9henFvSUHSAW5BVV95cUxONjRPcDdTeWJ6MGZkZUxwbmYzSkdUNlN3ZkdWQi1uc1ZJQUlnQllmQ0tUTDVpNks0ZWxQd2JqOEtaMlg1aW94QllUMk1PUG10SUpoZndVckFkck5vLUVGS085VmdqcWFYbnM4VjRlQQ?oc=5",
+      "source": "지피코리아"
+    },
+    {
+      "date": "2026-12-31",
+      "cat": "산업경제",
+      "senti": "부정",
+      "title": "3분기 아파트 거래, 용인 처인구 9.4% 늘고 기흥 53.6%·동탄 73.3% 줄어",
+      "summary": "3분기 아파트 거래에서 기흥·동탄이 급감하고 용인 처인구만 증가했다.",
+      "kw": [
+        "동탄",
+        "기흥",
+        "거래"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAxMkF3UmhyNk5JbzhoX2lEUi1LS0xWVUFxazhFeUt2UmR2MS1aQ0x6ZmFfOHBNbnEyRVVQdEtZZjdUaW5JU3NuZlQ3OFU5NWIyQ01lYzlua1hDZXd6ZDlPYTJyRmNyMWhYZ21feXY5NEJmeWo0OWZ6RlBvQjU?oc=5",
+      "source": "비욘드포스트"
+    },
+    {
+      "date": "2026-12-31",
+      "cat": "교통",
+      "senti": "긍정",
+      "title": "김상균 화성특례시의회 도시건설위원장, 신리IC 연결도로 교통 개선 기대",
+      "summary": "김상균 위원장, 신리IC 연결도로 교통 개선 기대",
+      "kw": [
+        "신리IC",
+        "연결도로",
+        "교통개선"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TdC1QcGZPZXlObkdZZWwzdmEtMWxRSmQxeUhQNmY5ZnRWRW5TRVRDMk1pNHVmTmNDTUxiRmlrc254NWNIR1o5alNNc3NNUGIxdXJuZGN5VVdVMmlPTkkyTXVIWVQ?oc=5",
+      "source": "매일일보"
+    },
+    {
+      "date": "2026-12-31",
+      "cat": "산업경제",
+      "senti": "긍정",
+      "title": "서울 집값 5주째 내리막…작년 송파 뛰어넘은 동탄, 올해 25%↑",
+      "summary": "동탄 부동산 가격 전년 송파를 뛰어넘고 올해 25% 상승",
+      "kw": [
+        "동탄",
+        "집값",
+        "부동산"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55X2ZBcE9INEpybkY2UTcwR1NJLWE4R01TVTFaNTU5T25zWkdBV0JGS2V1UmYwc3ZMSWNacnVSWWRMUWxpdVJabEY1LVdfOWh1WDJNUWJweDJ1UQ?oc=5",
+      "source": "파이낸셜뉴스"
+    },
+    {
+      "date": "2026-12-31",
+      "cat": "교통",
+      "senti": "긍정",
+      "title": "김상균 화성특례시의회 도시건설위원장 \"주민과의 약속, 결과로\"… 신리IC~동탄 연결도로 내년 3월 착공",
+      "summary": "신리IC~동탄 연결도로 내년 3월 착공 예정",
+      "kw": [
+        "신리IC",
+        "동탄",
+        "착공"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RWUxhRlBSV1UzNXBQTUJaWHpSaXI1VzI5ekNjbmpsNEZoQVI0N2d5UnRkbWo2Y2xneXV5ZXQ1VlAxaDZ3bTRWQVE3Z0wySWoyZ3JyM2RFNkRYNGx2TU9abA?oc=5",
+      "source": "비전21뉴스"
+    },
+    {
+      "date": "2026-12-31",
+      "cat": "문화관광",
+      "senti": "긍정",
+      "title": "[유노유농] 새로운 1년 준비하는 동탄 베네핏 \"더 많은 경험과 기회 제공하는 2027년 만들겠다\"",
+      "summary": "동탄 베네핏, 2027년 더 많은 경험과 기회 제공 계획",
+      "kw": [
+        "동탄베네핏",
+        "경험",
+        "기회"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ud2N2T2V0SElsc2RjNWg1Vl9LcXNubzd3b24tWlNtbUJfNnVST1dMZTExSmhCVFphbEVPWEc1UldsamgtNXBqdnN0bW50Yms1QlJTYm0tZzAwdkJWUm0zQUFwUG8wZC1VNXc?oc=5",
+      "source": "루키"
+    },
+    {
+      "date": "2026-12-31",
+      "cat": "산업경제",
+      "senti": "중립",
+      "title": "로고스멘토학원, ‘동탄·수지관’ 신설...예비고3 대상 정규반 개강",
+      "summary": "로고스멘토학원, 동탄·수지관 신설 및 예비고3 정규반 개강",
+      "kw": [
+        "로고스멘토학원",
+        "동탄",
+        "수지"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA1Q1FSUUdNYWYteTNWazc1Nlc3eFdIVUllaGRvSEkzMk5mTll6SG5HVFF1ZkF1SUlOU1lleWlFaUFfWmYyLXN2WHpjRjd6bDhCMjdJeTNzWFFxSG9La2h6aU5qMzluN2twRGNz0gFvQVVfeXFMTUhUZnNlY1R3cmpKWnN6OGQ3aUFyZ3BiMDM2VDFHd21BVUU1V0paNmE0Y1JScVNzemtRZnB0cTVBaVVHY3JyZlNXMTAyMmRSMGViaEhMWm1IdzFwNGVUdWpMVjdMcWlhVG5SbVRhQmkw?oc=5",
+      "source": "더퍼블릭"
+    },
+    {
+      "date": "2026-12-31",
+      "cat": "문화관광",
+      "senti": "중립",
+      "title": "갤러리티 동탄점, 초원 개인전 ‘Apple of My Eye’ 개최",
+      "summary": "갤러리티 동탄점, 초원 개인전 개최",
+      "kw": [
+        "갤러리티",
+        "동탄",
+        "개인전"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9nTEVwcFhINXp2X2k5eEtmM0lUNDBjOUJkXzNQckprbndJWExMcVBRTi1VVmlMS3h0dHpwNmFTM0k3X3lvekRwUUtJa1VwTTdHSWpQc2xFZnhJc3lMeE83OGozT0hseWg3?oc=5",
+      "source": "공감신문"
+    },
+    {
+      "date": "2026-12-31",
+      "cat": "행정",
+      "senti": "긍정",
+      "title": "화성특례시, 자체 6급 핵심인재과정 첫해 마무리…50명 배출",
+      "summary": "화성특례시, 자체 6급 핵심인재과정 첫해 50명 배출",
+      "kw": [
+        "핵심인재과정",
+        "인재양성",
+        "50명"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rM09qN09HUGd0eWNrMTQ2YkQ5aVV6RVhEWlhJWXhvejEyTElFaWlJcVY1VFFXaGFuVDNBYWh4di1CV05RV1FvQ0R2UkpQNzBodmxoN3d3djBOcGQxdTc2djA4NUtXREZEdl9zRnl3?oc=5",
+      "source": "국제뉴스"
+    },
+    {
+      "date": "2026-12-31",
+      "cat": "안전",
+      "senti": "긍정",
+      "title": "화성특례시 시민감리단, 올해 건설현장 개선 251건…내년 안전관리 강화",
+      "summary": "화성특례시 시민감리단, 올해 건설현장 251건 개선",
+      "kw": [
+        "시민감리단",
+        "건설현장",
+        "안전관리"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5McE1XOFoxOTlOb05XUWJuRU1WR2pjT2pDcGhhLUJYTDZmVUtBQUJBQnczS1BCNG02MnhxRmFvMUo1cVJjT2E1U082R05kMlBuQk43YVdjLWRBRXFDNjZzd3B6dkw3UzRwM1JB?oc=5",
+      "source": "프레시안"
+    },
+    {
+      "date": "2026-12-31",
+      "cat": "복지",
+      "senti": "긍정",
+      "title": "코레일 동탄역 동여울봉사단, 새강지역아동센터에 사랑의 후원물품 전달",
+      "summary": "코레일 동탄역 봉사단, 새강지역아동센터에 후원물품 전달",
+      "kw": [
+        "동탄역",
+        "지역아동센터",
+        "후원"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10V1FmTkI4YlpXVFktdUc5ZWVSb3phWFEwVmwzOTRkM1lBQktNalpFQ1g2QjBfanVaTGVIYkQ0MHk2SXFjMnduRUJfMVFOMmdVNDdRdVZR?oc=5",
+      "source": "대한청년일보"
+    },
+    {
+      "date": "2026-12-31",
+      "cat": "행정",
+      "senti": "긍정",
+      "title": "화성특례시, 자체 6급 핵심인재과정 첫해 50명 수료",
+      "summary": "화성특례시, 자체 6급 핵심인재과정 첫해 50명 수료",
+      "kw": [
+        "핵심인재과정",
+        "교육",
+        "50명"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE15Wm03bzNfd0JqZW5LZmpMVktINFdzNjdfWmZ4aWVjVUFVN1piZ24tTG1NUWI0a2NqNTFSYjNsX3BfeEplb29JT0EtSHcwS3VadjRGeUFQOWlfaHd5SHBJb0FOSmlyaVhzTnExbFp2aERLQdIBbEFVX3lxTE5VLUUybGUzZmFsVzNBbjRFZEtKR21KRFA5aEV6VTVMNVZ4T0RBbUNWekpiS0o5RmZwSXkzVXhoOWFNdWtNU1dqVHJYZTM3eDhadDFNOENWUnB6Y1BFYzRsQUtNTVZPeDl3Ym92Yg?oc=5",
+      "source": "시민일보"
+    },
+    {
       "date": "2027-01-01",
       "cat": "행정",
       "senti": "긍정",
@@ -206435,42 +206729,126 @@
       ],
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5vcVRsNmwwYVdnR0UzbG04SndVaU1fTGQ0NUR0bjhudmtFSVdUY2VqVDRRRGh1UFdYWFJ0cHZmY0Y2RThySzg5VmlYLTA5aVV4bHl0aG1kLVBDNnFKWFBETFBLbw?oc=5",
       "source": "뉴스팍"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "산업경제",
+      "senti": "중립",
+      "title": "'반도체 잭팟' 화성 6조·평택 4조…반도체 세수 잔치, 시민의 삶도 달라질까",
+      "summary": "화성시 반도체 산업 세수가 6조원에 달하며 시민 삶의 변화를 기대한다.",
+      "kw": [
+        "반도체",
+        "세수",
+        "화성"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YWjBLZmpnWFIwMXZKQ1BuME5yNzBBbDlMLXdjWWdrX21iVXZRZ1Q3T2lHSWhLREo1MFdJOU9CNnJEalhna3lIYWV0Q2lPRk85WFNFNHozc2ZvbDVhbVo3a1NIdHZjQlZWNmc?oc=5",
+      "source": "OBC 뉴스"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "산업경제",
+      "senti": "중립",
+      "title": "하나자산신탁 리츠, '케이카 오산동탄 직영센터' 매각 착수",
+      "summary": "하나자산신탁 리츠가 케이카 오산동탄 직영센터 매각을 추진한다.",
+      "kw": [
+        "리츠",
+        "오산동탄",
+        "매각"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYWdodndjSXJOb3dVYS1DMHk4WEUyblNfR0xIMGs4dC1WRE10QkJ1LWFOWDMwVDd0ZmtQQkNXMkttQzI5bjB4OWJVSTd3SEhrOWJQdXR4VjNiQ3B3QTNBNWNrVnNPTHhSeVkwT2gzTlh1ZTk5amFaUFlpMHJRcEtPZ2JwOE5sSC1hUjBkUXgwbjFCenA0enBlYk1fSQ?oc=5",
+      "source": "딜북뉴스"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "행정",
+      "senti": "중립",
+      "title": "정명근 화성시장 \"108만 시민 모두에게 건강과 행복이 함께하길\"",
+      "summary": "화성시장이 108만 시민의 건강과 행복을 기원하는 인사말을 발표했다.",
+      "kw": [
+        "화성시장",
+        "정명근",
+        "시민"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XYXBCaUFEQkI5RUlnNWZOVFhiTnZZZXVZWFNTdmYzMWItd08wajdxbFVtWlk0bDJjcWp2SzkxZVI2V2g3c25odlpEekdBVklvYVFORjBHdGRMZw?oc=5",
+      "source": "아주경제"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "행정",
+      "senti": "긍정",
+      "title": "정명근 화성시장, 사상 첫 예산 6조원 시대...울산시 넘어 전국 기초지자체 1위",
+      "summary": "정명근 시장, 사상 첫 예산 6조원 시대 선언",
+      "kw": [
+        "예산6조원",
+        "기초지자체",
+        "정명근"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByc0k4NzNYTjJSVk1Xbk9XWVpLcE4wclQwVTlmRkE3ZU5NZGM4dzh1OGlBZDVTQS1xUzBLS3RVWXRiVlFzOGZWa3B0NmJkVmZ6a3U2dENLeHQzdw?oc=5",
+      "source": "아주경제"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "행정",
+      "senti": "긍정",
+      "title": "본예산 6조 시대 연 화성...정명근 시장...\"시민 행복과 도시 품격도 6조 도시 만들 것\"",
+      "summary": "정명근 시장, 본예산 6조 시대 화성의 시민 행복과 도시 품격 강화 약속",
+      "kw": [
+        "본예산6조",
+        "시민행복",
+        "도시품격"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5KamtUekNKdld1ZFFSYWxnTjdNQlhxVnpERk9VM0RQT0dvS0d4YVRFTURpejFFcnkyNjludy1EYjNhU0ZiOEl2b1RPTFRuR1REWm1BblVlOWRCZmFmR1lrQmE1a1RWWmJlM202LXJR?oc=5",
+      "source": "투어코리아"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "문화관광",
+      "senti": "긍정",
+      "title": "화성특례시, ‘2026 송년제야행사’ 개최…108만 시민 화합과 희망 기원",
+      "summary": "화성특례시, 2026 송년제야행사 개최로 108만 시민 화합과 희망 기원",
+      "kw": [
+        "송년제야행사",
+        "시민화합",
+        "문화행사"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tYjRPZFRWWGNER3F6UVFYaUVWbnNiU082cldyMGlmcGkxVEpHc2MtdnNuQVA2c2ZVdkc0NHRvcFBXQnoyR1BGZFdxaGo4STU2MlM4Q2lmVG02REEwUjlKSi15UUozcXVjSXJaUTF4clTSAXRBVV95cUxPdmNmTjdJaElfeXU2cU81QnNXQjE0aW55VXdMQW5KZHctOENQUENYcmZ4clNJY2tOaGFSM3hSRmtUVUtrTVFnRlkxSUFld0FEWEtVbkhyNWNvLW1PUUJZT1Z3dU5YUHFKcTJEeUVCXzBVVmp6OA?oc=5",
+      "source": "이뉴스투데이"
     }
   ],
   "dropped": {
-    "count": 75,
+    "count": 77,
     "reason": "제목에 화성시 단서가 없거나 동음이의어로 판단",
     "samples": [
+      "포토뉴스",
       "남양주시, 시민 제안으로 만든 양 캐릭터 '남양이' 공개",
       "[신년사] 한국의약품유통협회 박호영 회장",
+      "남양주시, 시민 직통문자 제안 반영한 양의 해 캐릭터 '남양이' 공개",
       "남양주시, 시민 제안으로 탄생한 양의 해 캐릭터 ‘남양이’ 공개",
       "서울 아파트값 5주째 하락…전세, 99주만에 상승행진 종료(종합)",
-      "남양주시, 시민 직통문자 제안 반영한 양의 해 캐릭터 '남양이' 공개",
-      "남양주시, 시민 제안으로 양 캐릭터 ‘남양이’ 제작",
-      "KB부동산 \"서울 아파트값 3주째 하락…경기도 상승폭 둔화\"",
-      "[신년사] 대한약학회 이화정 회장",
-      "성남시, 경기남부광역철도 등 4개 철도사업 국가계획 반영…철도기금 4000억 추진",
-      "[경기소식] 남양주시, 시민 제안으로 양의 해 캐릭터 '남양이' 등",
-      "[신년사] 한국글로벌의약산업협회 이영신 부회장",
       "남양주시, 내년 시즌형 캐릭터 '남양이' 제작",
+      "성남시, 경기남부광역철도 등 4개 철도사업 국가계획 반영…철도기금 4000억 추진",
+      "남양주시, 시민 제안으로 양 캐릭터 ‘남양이’ 제작",
+      "\"16억 갭이 2억 됐다\" 난리 난 집주인...1년 만에 뒤집힌 집값",
+      "KB부동산 \"서울 아파트값 3주째 하락…경기도 상승폭 둔화\"",
+      "[신년사] 한국글로벌의약산업협회 이영신 부회장",
+      "[경기소식] 남양주시, 시민 제안으로 양의 해 캐릭터 '남양이' 등",
       "민간 통계도 서울 아파트값 3주째 하락…전셋값은 상승 추세",
-      "남양주시, 시민 문자로 탄생한 캐릭터 남양이 공개 > 뉴스",
-      "이연진 소방장, 소방안전강사 경연 1위",
+      "[신년사] 대한약학회 이화정 회장",
       "시민의 문자 한 통이 만든 ‘남양이’... 남양주시 소통 행정 눈길",
-      "농협은행 전남광주본부 출범…임철현 초대 본부장 취임",
-      "남양주시, 크크·낙낙과 함께할 새해 친구 '남양이' 탄생",
+      "남양주시, 시민 문자로 탄생한 캐릭터 남양이 공개 > 뉴스",
       "[신년사] 한국신약개발연구조합 김정진 이사장",
-      "문자 한 통이 ‘양’ 캐릭터로…남양주시, ‘남양이’ 탄생"
+      "남양주시, 양의 해 시즌형 캐릭터 ‘남양이’ 제작·공개 … 시민의 문자 한 통에서 탄생",
+      "CDMO 규제지원법 오늘 시행…수출제조업·원료인증 도입"
     ]
   },
   "briefs": {
-    "all": "전체 기간 [[w]]부정기사 1,011건(6%)[[/w]] 중 행정이 436건으로 압도적이며, 안전 322건과의 격차가 크다. [[b]]2026-11-04일에 41건이 집중[[/b]]되어 해당 날짜 보도를 우선 검토할 필요가 있다.",
-    "7": "최근 7일 [[w]]부정기사 20건(4%)[[/w]]은 안전 분야 14건이 대부분이고 행정 5건에 그쳐, 통상적인 부정 보도 패턴과 다르다. [[b]]2026-12-27일 9건 중 7건이 안전 관련[[/b]]이므로 해당 사건을 집중 모니터링하기 바란다.",
-    "30": "최근 30일 [[w]]부정기사 161건(5%)[[/w]] 중 행정과 안전이 각각 57건, 56건으로 거의 비슷한 수준이다. [[b]]2026-12-08일에 21건으로 최다[[/b]]였으나 안전(10건)과 행정(미상)에 분산되어 있으니 두 분야 모두 확인이 필요하다."
+    "all": "전체 기간 [[w]]부정기사 1,014건(6%)[[/w]] 중 행정이 436건으로 압도적이며, 안전 322건과의 격차가 크게 벌어져 있습니다. [[b]]2026-11-04일에 41건이 집중[[/b]]되었으므로 해당 날짜의 행정 관련 보도(39건)를 우선 검토하시기 바랍니다.",
+    "7": "최근 7일간 [[w]]부정기사 23건(4%)[[/w]]으로 전체 기간 대비 비율이 낮지만, 안전 분야(14건)가 행정(5건)을 크게 앞서고 있어 [[b]]평소와 부정 보도의 구성이 달라졌습니다.[[/b]] 2026-12-27일 안전 관련 보도 7건을 먼저 확인하시기 바랍니다.",
+    "30": "최근 30일 [[w]]부정기사 164건(5%)[[/w]] 중 행정과 안전이 각각 57건, 56건으로 거의 동등하게 나타났으며, 환경까지 18건 포함되어 [[b]]부정 보도가 여러 분야에 분산[[/b]]된 상황입니다. 2026-12-08일의 안전 관련 보도 10건부터 점검하시기 바랍니다."
   },
-  "briefs_updated": "2027-01-01 10:51",
+  "briefs_updated": "2027-01-01 12:42",
   "issues": {
-    "updated": "2027-01-01 10:51",
+    "updated": "2027-01-01 12:42",
     "items": [
       {
         "label": "화성서 눈길 미끄러진 차량 가압장 충돌…107가구 단수",
@@ -206544,7 +206922,7 @@
     ]
   },
   "today": {
-    "updated": "2027-01-01 10:52",
+    "updated": "2027-01-01 12:42",
     "items": [
       {
         "label": "화성서 눈길 미끄러진 차량 가압장 충돌…107가구 단수",
@@ -206615,19 +206993,19 @@
     "note": "팀원 다섯 명이 기사 100건을 나눠 검수한 결과. 겹친 구간에서 한 사람이라도 「틀림」이라 했으면 틀린 것으로 셌다. 너그럽게 세면 분야 95%·긍부정 87%가 된다."
   },
   "keyword_notes": {
-    "updated": "2027-01-01 10:52",
+    "updated": "2027-01-01 12:42",
     "window": "최근 30일",
     "items": {
-      "동탄": "208건의 높은 기사량 중 [[b]]긍정 105건(50.5%)[[/b]]으로 우호적 보도가 주도적이나, [[w]]부정 16건[[/w]]에서 미등기 거래 및 부동산 투기 우려가 반복 지적되고 있어 투명성 강화가 필요합니다.",
-      "복지": "74건 모두 긍정적 보도로([[b]]긍정 63건[[/b]], 부정 0건), 화성시의 복지 정책이 언론에서 일관되게 호평받고 있는 상황입니다.",
-      "화성시": "일반 행정 관련 63건 보도 중 [[w]]부정 3건[[/w]]이 청렴도 추락, 주먹구구 행정 등 시정 운영의 신뢰성을 문제 삼고 있어 행정 투명성 개선이 시급합니다.",
-      "의회": "60건 기사 중 [[w]]부정 4건[[/w]]이 인사청문 검증 부실, 예산 삭감률 저조 등 의회의 견제 기능 미흡을 지적하고 있어 의정 활동 개선이 요구됩니다.",
-      "나눔": "57건 전수가 긍정 기사로([[b]]부정 0건[[/b]]), 화성시의 나눔 및 사회공헌 활동이 주민과 언론으로부터 일관된 지지를 받고 있습니다.",
-      "동탄트램": "55건 중 [[b]]긍정 26건[[/b]]에도 불구하고 [[w]]부정 5건[[/w]]에서 도비 부담 제도의 불형평과 운영 채산성 우려가 제기되어 사업 타당성 설명이 필요합니다.",
-      "예산": "53건 기사에서 [[b]]긍정 33건[[/b]]으로 우호적이나, [[w]]부정 5건[[/w]]이 노면청소차 효율성, 도로사업 지연 등 예산 집행의 실효성을 비판하고 있습니다.",
-      "AI": "51건 중 [[b]]긍정 44건(86.3%)[[/b]]으로 AI 산업 육성에 대한 언론의 강한 호응을 얻고 있으며 부정 기사가 전무합니다.",
-      "화성특례시": "43건 기사 중 [[b]]긍정 28건[[/b]]으로 특례시 지정의 긍정적 평가가 우세하지만, [[w]]부정 1건[[/w]]이 특례시 내 지역격차 심화를 우려하고 있습니다.",
-      "교통": "42건 중 [[b]]긍정 21건[[/b]]으로 교통 정책 보도가 비교적 우호적이나, [[w]]부정 2건[[/w]]에서 도로 단절 장기화와 GTX-A 운영 불균형이 지적되고 있습니다."
+      "동탄": "219건의 높은 기사량 중 긍정 기사가 109건으로 절반을 차지하나, [[w]]부정 기사 19건[[/w]]에서 미등기 거래와 관련된 부동산 투명성 문제가 반복 지적되고 있어 주의가 필요합니다.",
+      "복지": "74건 모두 긍정적 맥락에서 보도되며 [[b]]부정 기사가 0건[[/b]]으로, 화성시의 복지 정책이 언론에서 긍정적으로 평가받고 있습니다.",
+      "화성시": "일반 행정 관련 기사 40건 중 [[w]]부정 기사 3건[[/w]]이 청렴도 추락, 계약 관행, 총기 행정 등을 비판하고 있어 투명성과 청렴 행정 강화가 시급해 보입니다.",
+      "의회": "60건의 기사 중 긍정 기사는 16건에 불과하며, [[w]]부정 기사 4건[[/w]]에서 인사청문 형식화, 예결위 심사 미흡 등 의회 기능 문제가 집중 비판되고 있습니다.",
+      "나눔": "57건이 모두 긍정 기사로 집계되어 [[b]]부정 기사 0건[[/b]]을 기록하며, 나눔 관련 시정 활동이 일관되게 호평받고 있습니다.",
+      "동탄트램": "55건 중 26건이 긍정이나 [[w]]부정 기사 5건[[/w]]에서 도비 지원 부재, 채산성 우려 등 재정 투명성과 사업 타당성에 대한 의문이 제기되고 있습니다.",
+      "예산": "53건 중 33건이 긍정이지만, [[w]]부정 기사 5건[[/w]]에서 노면청소차 운영 효율성, 수의계약 투명성, 도로사업 지연 등 예산 집행의 효율성 문제가 지적되고 있습니다.",
+      "AI": "51건 거의 대부분(44건)이 긍정적으로 보도되며 [[b]]부정 기사가 없어[[/b]], 화성시의 AI 산업 추진이 언론의 주목을 받고 있습니다.",
+      "교통": "43건 중 22건이 긍정이나, [[w]]부정 기사 2건[[/w]]에서 도로 차단 장기화와 GTX-A 차량 불균형 등 교통 인프라 편차 문제가 언급되고 있습니다.",
+      "화성특례시": "43건 중 28건이 긍정적 맥락이지만, [[w]]부정 기사 1건[[/w]]에서 특례시 승격 이후 지역격차 심화 우려가 제기되어 균형 발전 정책이 필요해 보입니다."
     }
   }
 }
