@@ -1,8 +1,8 @@
 {
-  "updated": "2027-01-01 12:42",
+  "updated": "2027-01-02 10:56",
   "source": "구글 뉴스 RSS",
   "method": "AI 분류",
-  "count": 14729,
+  "count": 14796,
   "items": [
     {
       "date": "2026-08-02",
@@ -206437,6 +206437,132 @@
       "source": "시민일보"
     },
     {
+      "date": "2026-12-31",
+      "cat": "산업경제",
+      "senti": "긍정",
+      "title": "화성특례시,도심 유휴부지에 주택 1만여 세대 추가 공급",
+      "summary": "화성특례시가 도심 유휴부지에 주택 1만여 세대를 추가 공급한다.",
+      "kw": [
+        "주택공급",
+        "유휴부지",
+        "1만세대"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGV1FpTkU4TlRjaldYTDJxNzVtNDNSZno5SDFNY1hKNTNBTFpHWl9WX0c3S3g5OGU2Zk1SUkZYUVhKV3RseHVCMlQ3NURDalQ0cWZiQ05iMi13QnF4bm1DSzBSQzkwU3BW?oc=5",
+      "source": "환경일보"
+    },
+    {
+      "date": "2026-12-31",
+      "cat": "안전",
+      "senti": "중립",
+      "title": "화성특례시, 98개 부서와 공중이용시설·공공시설물 511곳 안전보건 의무이행 점검",
+      "summary": "화성특례시가 98개 부서와 511곳 시설물에 대한 안전보건 점검을 실시했다.",
+      "kw": [
+        "안전점검",
+        "공공시설",
+        "보건"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1fOXBrSUdCa1BBYXBXQWdZb1NQTnNqS2l2MWttdVRyTG4wM2dodU9JSDM0M2dLWllxckV5QzJLWkI4dW5maGQyckRyU05wVmYy?oc=5",
+      "source": "뉴스미터"
+    },
+    {
+      "date": "2026-12-31",
+      "cat": "산업경제",
+      "senti": "부정",
+      "title": "동탄·기흥 규제에 반도체 벨트 판도",
+      "summary": "동탄과 기흥 지역 규제로 인해 반도체 벨트의 산업 판도가 변화하고 있다.",
+      "kw": [
+        "규제",
+        "반도체",
+        "산업판도"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSejM4OEhvaThmQXBiTHBucnpjTzdHOHhxTjdUVlNxOVc0MTNGNWVuSVh4Z3JFcGdiclp0SG5wMlN5WlYxcjEzM3ZrMFp5SHpNSmFZRGswdWRzXzZjUHVGNU9hWmhpVm1p?oc=5",
+      "source": "이투데이"
+    },
+    {
+      "date": "2026-12-31",
+      "cat": "행정",
+      "senti": "중립",
+      "title": "[2026년 송년사] 정명근 화성특례시장 송년사",
+      "summary": "정명근 시장, 2026년 송년사 발표",
+      "kw": [
+        "시장송년사",
+        "신년행정",
+        "시정방침"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KVlYzeWw1MzFrV1JjVktXUnNZM0tVRjVwT1QzSUhIMG5LMjAxWlo2TVBmSGpUOWthYktfblZDZ0thS18wcVlNdzd1MkhhWjBKTTVLS2M0UGFCZzJKVnF5WA?oc=5",
+      "source": "경기경제신문"
+    },
+    {
+      "date": "2026-12-31",
+      "cat": "행정",
+      "senti": "중립",
+      "title": "정명근 화성특례시장 2026년 병오년(丙午年) 송 년 사",
+      "summary": "정명근 시장, 2026년 병오년 송년사 발표",
+      "kw": [
+        "시장송년사",
+        "신년행정",
+        "시정방침"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jRWc2Q3U3Skd2aGZoQUs2R2FGdmdJR002THptaFFxRXFOY2xVWW5OTTR6bGNBU2pvNkxwVWhJanV6Y09vclBLU1o1RGVqWWhQVnBjMGQwWElqMVV2SU1rbnA5S3NYTHox?oc=5",
+      "source": "경기중앙신문"
+    },
+    {
+      "date": "2026-12-31",
+      "cat": "행정",
+      "senti": "중립",
+      "title": "[기고] 2026년 화성시 지방선거에 대한 소고",
+      "summary": "2026년 화성시 지방선거에 대한 기고문",
+      "kw": [
+        "지방선거",
+        "정치분석",
+        "선거정책"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9UWjVOaWgyY2oyenZCUldZYzlzZE5wOUhzWS1ZdVBtVWQ5ZExZZ1BUclRJVHlXeEViNlZNVUo2cnFJQVlPVk9DRE5DM3M4V2hDTHo4em03WFU0SnRrVkFNTFNn?oc=5",
+      "source": "미담플러스"
+    },
+    {
+      "date": "2026-12-31",
+      "cat": "행정",
+      "senti": "중립",
+      "title": "[2026년 송년사] 이계철 화성특례시의회 의장 송년사",
+      "summary": "이계철 화성특례시의회 의장이 2026년 송년사를 발표했다.",
+      "kw": [
+        "의장",
+        "송년사",
+        "의회"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xelBZTGphWkIxMnEtc3RHMGpfMUpqdDh5QVhHbzcwak1aWmRVYkUxeGdOUXpFU2xmNi1FaUEtanIwNi1FSU44Y3VxTHg2Sk9HQXpBdE5jdkd1aDkzQ0NHZTFJbU5TaWJx0gFsQVVfeXFMTTBWajhVNnBNTFJWQ0NkOVhqa3c4M3ZzeFFydDRiQ0JibUdmV05sWEdiUW5FM2dBMnk2aUpocTZnSFFqYUU3Q004MTlSanoxWHI1ZTFQMEVfZHo5UHVuQWl1VTF3STh4bE03OFhn?oc=5",
+      "source": "시사팩트"
+    },
+    {
+      "date": "2026-12-31",
+      "cat": "문화관광",
+      "senti": "중립",
+      "title": "화성특례시의회, 체육인 송년의 밤, 체육상 시상식 참석",
+      "summary": "화성특례시의회가 체육인 송년의 밤 행사에서 체육상 시상식을 개최했다.",
+      "kw": [
+        "의회",
+        "체육상",
+        "송년행사"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xOG5IYkxhQWtEY2hlVHUtbUMtRW1rdGVsbmh5Wm44R0dkUzRmTmY3TDZsRVdtS25EaXFRUkpGQnIxQ0F0QTN5czhRWUtRb2tkVGVmOHh3ZGt1c3Y4NjBxbmRUbUhURVdi?oc=5",
+      "source": "광교신문"
+    },
+    {
+      "date": "2026-12-31",
+      "cat": "행정",
+      "senti": "긍정",
+      "title": "권칠승 의원, 올해 하반기 화성병 특별조정교부금·특별교부세 61억 원 확보",
+      "summary": "권칠승 의원이 화성시를 위해 하반기 특별조정교부금과 특별교부세 61억 원을 확보했다.",
+      "kw": [
+        "특별교부금",
+        "예산확보",
+        "화성시"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXZThhcnQxb2p6WGhRNHJpX2JZaTMzZnktUEN0ZDh1Smc3V1JZckVraHJVbjQxZGlFTFFvS0lRbzBoVnY1b1E5a0l0N2xTVFNlX19rcVhyZ0o4SlkzTjRkNUJn?oc=5",
+      "source": "누리일보"
+    },
+    {
       "date": "2027-01-01",
       "cat": "행정",
       "senti": "긍정",
@@ -206813,42 +206939,854 @@
       ],
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tYjRPZFRWWGNER3F6UVFYaUVWbnNiU082cldyMGlmcGkxVEpHc2MtdnNuQVA2c2ZVdkc0NHRvcFBXQnoyR1BGZFdxaGo4STU2MlM4Q2lmVG02REEwUjlKSi15UUozcXVjSXJaUTF4clTSAXRBVV95cUxPdmNmTjdJaElfeXU2cU81QnNXQjE0aW55VXdMQW5KZHctOENQUENYcmZ4clNJY2tOaGFSM3hSRmtUVUtrTVFnRlkxSUFld0FEWEtVbkhyNWNvLW1PUUJZT1Z3dU5YUHFKcTJEeUVCXzBVVmp6OA?oc=5",
       "source": "이뉴스투데이"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "행정",
+      "senti": "긍정",
+      "title": "[신년사]이계철 화성시의회 의장, '시민 중심' 책임 의정 실현",
+      "summary": "이계철 의장, 신년사에서 시민 중심의 책임 의정 실현 강조",
+      "kw": [
+        "신년사",
+        "의장",
+        "시민중심"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1zc3JENEdMNnY4M2NpaGxRMmNfLWR3b0YtdVVNSDM5RXZzNVozRkk1UE1vNnp3VVBTb3RhSXZUbmJfQktmOTdXVWxiRzVUUQ?oc=5",
+      "source": "전자신문"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "산업경제",
+      "senti": "중립",
+      "title": "규제지역 동탄·기흥 거래절벽에 처인구 풍선효과…반도체 배후 주거지 부상",
+      "summary": "규제지역 동탄·기흥 거래 절벽 속 처인구로 수요 이동",
+      "kw": [
+        "규제지역",
+        "거래",
+        "처인구"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1YZVMxWi1Tdzkxd21DZW55VmZkS2liNGRDTEs1ZVJXcUFvTHR4VTExQ2dZR2hsQTE3NG5HMXhSLWx5Z1E0N0dSRUZmTUNjcFh4cGfSAVNBVV95cUxNaGdxQ3lCTk14cFVKaWduMXBFSzJ6TGpBQ2pFMDN4RUdwNnZpSmFLaEpKY05za3dpZzZ6N0EzMGVUVU9RcDJ2VWRWQkpLZUlST1RSWQ?oc=5",
+      "source": "서울경제"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "행정",
+      "senti": "긍정",
+      "title": "정명근 화성특례시장, 시민·기업 체감형 규제혁신 발굴한 우수공무원 격려 > 뉴스",
+      "summary": "정명근 시장, 규제혁신에 기여한 공무원 격려",
+      "kw": [
+        "규제혁신",
+        "공무원",
+        "시장"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBRNUhiSDgySFlDdUJDbk9idUNZdGFZb0ZzLXAyUzB0czFERFZtcnAzc05aV0tqQXlwbnlpcXNzOE9iYTRQX24xbzdybw?oc=5",
+      "source": "더코리아"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "교통",
+      "senti": "중립",
+      "title": "ISSUE｜어천역 KTX 상반기 운행 목표…신안산선 향남 연장은 사업비 889억 차이",
+      "summary": "어천역 KTX 상반기 운행 목표, 신안산선 향남 연장 사업비 차이 발생",
+      "kw": [
+        "KTX",
+        "신안산선",
+        "향남"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mcU8wcEN0X1VMTldmcWFzUFh4ZjNTUnp6bXNFb2l2U0dTdS1GQ2R4b3kzR09neUZDcUdBOVJyUjFDaDU5enZJN3prZWtPY05pLTBSUDdfLTJwV2FiVTEzYXN3RndSY1JYV1E?oc=5",
+      "source": "OBC 뉴스"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "행정",
+      "senti": "긍정",
+      "title": "이계철 화성시의장 \"도시 성장 결실, 시민 일상으로\"",
+      "summary": "이계철 의장, 도시 성장의 결실이 시민 일상으로 이어진다고 밝혀",
+      "kw": [
+        "도시성장",
+        "의장",
+        "시민"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBvcnhmN3RudE1qQnJwd2xVRUMzLUZpOWZMMk04SkJ3Y2c0b3ZUZ3VaQVVVVmR4ZmcwMmVaTERZTjhwSkJIcmg0MHlUNklkNkExaUc2dDhzVEQ4QVNsM3RSbWlMX2pacmlJYTZVcTkxcEc1b3hreVFhbdIBeEFVX3lxTFBvcnhmN3RudE1qQnJwd2xVRUMzLUZpOWZMMk04SkJ3Y2c0b3ZUZ3VaQVVVVmR4ZmcwMmVaTERZTjhwSkJIcmg0MHlUNklkNkExaUc2dDhzVEQ4QVNsM3RSbWlMX2pacmlJYTZVcTkxcEc1b3hreVFhbQ?oc=5",
+      "source": "뉴시스"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "문화관광",
+      "senti": "긍정",
+      "title": "화성특례시, 어린이의 시선으로 마을을 담다... ‘화성형 우리동네 교과서’ 완성 > 뉴스",
+      "summary": "화성시, 어린이 시선의 우리동네 교과서 제작 완료",
+      "kw": [
+        "교과서",
+        "어린이",
+        "마을"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAxajVMQ0JGc25pMzVpYTJQQjNfYmRUNnhkckRtY1pWQlpFSEtSbXFOV1hsU1hEUWxmWng0ckdFN0tqM3c2cEhjUU9wRQ?oc=5",
+      "source": "더코리아"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "산업경제",
+      "senti": "긍정",
+      "title": "반도체 특수 업은 화성특례시, 울산광역시 1년 예산 제쳤다",
+      "summary": "화성시 반도체 산업 특수로 연간 예산이 울산광역시를 초과",
+      "kw": [
+        "반도체",
+        "산업",
+        "예산"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOX3ItaDNtMjFnbFRRRDBTTDlZbjkwQTc3QUViYlpoeWRlQ3gtbTBWSzQ2S25aWlYwaU1DX05HaGdmTnY5aVYtTmgxRHAyOHlhMmc4anpHYUJDeUVRbENUZ0lZbkNwTGVtRFlWSHZoVHQyRUtGMi03b1RYbHVfX210Zg?oc=5",
+      "source": "이데일리"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "교통",
+      "senti": "부정",
+      "title": "탐사①｜동탄트램 6번 유찰에 공사비 818억 증가…빠듯한 2031년 개통",
+      "summary": "동탄트램 6회 유찰으로 공사비 818억 증가, 2031년 개통 일정 우려",
+      "kw": [
+        "동탄트램",
+        "유찰",
+        "개통"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Zdk15MVdaQTNneV9MUEFRQkRWRjBpVjFyUXd6MXVKNUdxdlJ3THo5SmY3QVNER0dkWi14SlNhNnZ2cGwwNlFLdXVnMXF4SHlZaDYweXRBbUdSdDd1aHNSekVvRC1sbVNVVGc?oc=5",
+      "source": "OBC 뉴스"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "교통",
+      "senti": "중립",
+      "title": "정명근 화성특례시장 \"6조 예산, 시민의 발 되는 교통망에\"… 동탄트램 592억·신안산선 향남 223억",
+      "summary": "정명근 시장, 6조 예산으로 교통 인프라 확충 계획 발표",
+      "kw": [
+        "예산",
+        "교통",
+        "동탄트램"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE90UE0xR3AyMUd5SkFMSnZMcGtZOEd5MDliYXBuTTlTNk05Ynd2Ynd1M0xzcmhoYkZmdHhjakpmZXpNMkJPT0pOSkNxRUtXdEJxRTZRWlJ0TFhicHlGVWV5bTRsMA?oc=5",
+      "source": "비전21뉴스"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "문화관광",
+      "senti": "긍정",
+      "title": "화성 봉담고, 스마트폰 내려놓고 꿈과 끼를 펼치다",
+      "summary": "화성 봉담고, 스마트폰 내려놓고 학생 꿈과 끼 발휘 프로그램 운영",
+      "kw": [
+        "봉담고",
+        "학생",
+        "꿈"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE56WUVVaWwwMmJlVmlJejBwOEZ1T3pTZUFJSHpsOGFZeHgxUjVMaEVJaFgtT1ZUYkY2Q2xGR1NyNVFKVnc1OTRSdlFKbjJ2VEpOOUZ4aXFfSUFWOUhRdEl6QmFRMnlXLVY5ZGMwdmVId9IBckFVX3lxTE1rTmNmb1V1YTRWa016NHI2Y2xHcVpXeEdtU1J1UGxFckxKLU12VjNpWnpFaVNRaVIwSnVMVy1FOTNLN01UOGNZLTIteXdneVAySk1ISjJRZU9TN1VxOFI4STRmeGk1cmtaaDVhQUJ2dG1qZw?oc=5",
+      "source": "뉴스 따옴"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "행정",
+      "senti": "긍정",
+      "title": "화성특례시, ‘예산 6조원 시대’ 개막…광역시 울산보다 많아",
+      "summary": "화성특례시가 예산 6조원 시대를 맞이하며 광역시 울산보다 많은 재정규모를 확보했다.",
+      "kw": [
+        "예산",
+        "6조원",
+        "화성특례시"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KTHN0OU8xWjh0WjV3aXlGVFJNTDNJWTQyMFNLN3NUTklraXo5TlFWUDFDNThoUmtibzZZVVdjRVlyYmFpWUhWYktGVnRZeEE5QXdnTko5N3NyMzkycDlpQkE2ZWM4cHZoaWc?oc=5",
+      "source": "서울Pn"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "교통",
+      "senti": "중립",
+      "title": "화성, 어천역 KTX 상반기 개통 목표…향남 연장 사업비는 왜 889억 늘었나",
+      "summary": "어천역 KTX가 상반기 개통을 목표로 하고 있으며 향남 연장 사업비가 증액됐다.",
+      "kw": [
+        "어천역",
+        "KTX",
+        "향남연장"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE43NURIS2k1b21IZHI1RlNadWxfUURsNFRwWWxpczA5M3V3OXVsOEV2eDc1MDhxREpfTEhLanJPM2NKdXNMSFhuNkRNdUZVQjQ2SDJBOGhuVG1kaHlramFwNEVaU19KZHBLVHc?oc=5",
+      "source": "OBC 뉴스"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "교통",
+      "senti": "부정",
+      "title": "탐사③｜트램 8월 착공 약속한 화성시…본예산에 본선 공사비 없다",
+      "summary": "화성시가 8월 트램 착공을 약속했으나 본예산에 본선 공사비가 편성되지 않았다.",
+      "kw": [
+        "트램",
+        "착공",
+        "본예산"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzZU1HUS1MLUI4czZmbVhGNHh2XzMwam56UVFoemhFRHNVYkIzcHNKbjVqWDhtaWFLbWZGWGczU1dnTGd3TXF5Y1Noa3JMWHo3V2dDTUZhTXBJWVJoMVJ2cTBuSlp2Ni1s?oc=5",
+      "source": "OBC 뉴스"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "행정",
+      "senti": "중립",
+      "title": "[신년사] 이계철 화성시의장, “성장 넘어 시민 일상 바꾸는 의정”",
+      "summary": "이계철 화성시의장이 신년사에서 시민 일상을 바꾸는 의정을 강조했다.",
+      "kw": [
+        "신년사",
+        "의정",
+        "시민"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rSTZqUk1tNm9MNUIzQ1d4TGVxLVhtR1VlWFJNYUJKS1NfU3ZDa0tSbmVYS3QyNEVhdllxbS15aEo0a0sxb3pfOFkwY2FWTTRNN0t5N2lpWXlmMW1FVjUybElqM1FyTVJmLWpz0gFvQVVfeXFMTlVCME5lV242aGwtUmZGS3pCenRuRUVCclB0TkpoYXRtZ3ZSRG1NVVZNUE42SGJZVGl6dzJ5dTJ6VktZRjNEUDZaT2VaVTlSU1liZUlvYVcya0R4N3NPRjM1ZV95TFI2NnlhbWRfNXkw?oc=5",
+      "source": "한스경제"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "행정",
+      "senti": "긍정",
+      "title": "화성특례시 `예산 6조 원 시대`열려",
+      "summary": "화성특례시가 예산 6조원 시대를 개막했다.",
+      "kw": [
+        "예산",
+        "6조원",
+        "특례시"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBVemhRZWpkSDVGSEo0ZzhkZlpmU2pVLXN4YlNJSjdKYjR6Q2dkYU9DZGozNXltcnRvbU9VdFBvUnBmaHY3?oc=5",
+      "source": "광역행정신문"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "행정",
+      "senti": "긍정",
+      "title": "화성시 본예산 6조 시대‥ 전국 기초단체 중 재정 규모 1위",
+      "summary": "화성시 본예산이 6조원을 달성하며 전국 기초단체 중 재정규모 1위를 기록했다.",
+      "kw": [
+        "본예산",
+        "6조원",
+        "재정규모"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lb0ZwNGt0MTBQOEZlMTRma0ROQWhUMVByZ3ZXWG1JZjE1RE9RdHVNS2xvTEtERjlmZlpPdU1reWZ6NGxMQjAzOHpUdnVTMXpWNTlTMWlRalFaYy0tblFEeV9RQlVoZVpU?oc=5",
+      "source": "일간경기"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "교통",
+      "senti": "중립",
+      "title": "화성 어천역 KTX, 상반기 개통 목표…서부권 환승대책은 어디까지",
+      "summary": "화성 어천역 KTX가 상반기 개통을 목표로 하며 서부권 환승대책이 논의 중이다.",
+      "kw": [
+        "어천역",
+        "KTX",
+        "환승대책"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9WNHVRZVdhTXdpZGdVX3NjdHlDc2EtcVBiTjE4U0hyZDJfNzgtQVVMX3ZaT1l2OWJPWGZuUFRfNFVuZFZoRFFYeWEyXzNNQ1dvVXhGVVg1dUpCUHdFZ1pYdmxiWDNtS0tsNGc?oc=5",
+      "source": "OBC 뉴스"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "행정",
+      "senti": "중립",
+      "title": "[신년사] 이계철 화성시의회 의장, “2027년 가능성을 현실로 만드는 의정활동 펼칠 것”",
+      "summary": "이계철 화성시의회 의장이 신년사에서 2027년의 가능성을 현실화하는 의정활동을 약속했다.",
+      "kw": [
+        "신년사",
+        "의정활동",
+        "2027년"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1pZTZLYnZPdWRKek1KaVJKZXdVZFdwVTJyaDNodVpVekVqM0JwVThTaVpRNFIxdlRuSXhCNFJ3UzI0eVhwY2pBSlhYZ2V0ZDg5eTh4cEdSd2E1OVhnd0pyZg?oc=5",
+      "source": "NSP통신"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "복지",
+      "senti": "중립",
+      "title": "화성시청년지원센터, ‘2027 청년아카데미’ 참여자 35명 모집",
+      "summary": "화성시청년지원센터가 2027 청년아카데미 참여자 35명을 모집한다.",
+      "kw": [
+        "청년지원",
+        "아카데미",
+        "모집"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBFN3ZsU2FZNm5wcFI3eFlBelVFN29HODktdWhkQVdLNVFLMF9wUDh5QWhRWGx2X1VJdG5WVEtEbm42VEJuUXc?oc=5",
+      "source": "경인미래신문"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "산업경제",
+      "senti": "긍정",
+      "title": "화성특례시, 민선 9기 공약 이행... 가설건축물 강판 규제 완화로 기업 숙원 해결 > 뉴스",
+      "summary": "화성특례시가 가설건축물 강판 규제를 완화하여 기업의 숙원을 해결했다.",
+      "kw": [
+        "규제완화",
+        "가설건축물",
+        "민선공약"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBqbDVzMUNpTzcxSlFzSzFhZWxVZnRqNmh6M3BBLWw2bVo5amhWUVUxcWdTUDdlR0V4QWpLUGVrdGpGNkg4dEpsbjBlZw?oc=5",
+      "source": "더코리아"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "행정",
+      "senti": "긍정",
+      "title": "울산·세종 넘어선 화성시…'6조원 곳간'에 담은 교통·산업 미래지도",
+      "summary": "화성시의 6조원 예산이 교통과 산업 발전을 위해 편성됐다.",
+      "kw": [
+        "예산",
+        "교통",
+        "산업"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBIN013dTlSWGhHdERSZTBMTHNTb2lpMjFKaExPUWxGUGxaSjgzWFQ4c0R0UnlkTmRSdDdZNUhCOVFkUVlKc19DSEdTeWlKdw?oc=5",
+      "source": "전자신문"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "산업경제",
+      "senti": "긍정",
+      "title": "동탄 아파트값 누적 9.57% 상승…전국 시군구 1위",
+      "summary": "동탄 아파트값이 누적 9.57% 상승하여 전국 시군구 중 1위를 기록했다.",
+      "kw": [
+        "동탄",
+        "아파트값",
+        "상승률"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBiOVNpZGZRRk1vWWZFZmhwUkpzWUhSbnVOMm9NOV9MN09ld1ctLTQ4bHE4c09vT2NxOTdQaVI5eFo3SXFlLWRkSXB5OA?oc=5",
+      "source": "재경일보"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "행정",
+      "senti": "중립",
+      "title": "[신년사] 이계철 화성시의장 “시민 삶 바꾸는 의정활동 쌓겠다”",
+      "summary": "이계철 화성시의장이 시민 삶 변화를 위한 의정활동을 강조하는 신년사를 발표했다.",
+      "kw": [
+        "의장",
+        "신년사",
+        "의정활동"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16Z2dySDdSXzVtUEVPWk9DdkliSnJaSGczRFNlNGk3ZlV5dzdsTDBOUHJzU09naGpSRVVXVXhWMTlXQkF2cGFYb2pOMGVMVy1LLXh2dW5wY0Z0ZTVwZG5TTlRLOXlsZ1Ju?oc=5",
+      "source": "일간경기"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "행정",
+      "senti": "긍정",
+      "title": "화성시, 본예산 6조1625억 원…전국 기초지자체 1위",
+      "summary": "화성시 본예산이 6조 1625억 원으로 전국 기초지자체 중 최대 규모이다.",
+      "kw": [
+        "본예산",
+        "6조원",
+        "기초지자체"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9LNEF1VzhPX29xNUNkblY4SGU2OVVQaGlXanlGazduX01NcUVNNi15TjhMVmhPejR5YXo0LThPRU0tODl6YXc?oc=5",
+      "source": "경인미래신문"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "문화관광",
+      "senti": "긍정",
+      "title": "화성시 새솔동, 영하 10도 강추위 녹인 떡국 300그릇.. 새해 첫날 빛난 이웃사랑",
+      "summary": "화성시 새솔동에서 강추위 속 떡국 300그릇을 나누는 이웃사랑 활동이 펼쳐졌다.",
+      "kw": [
+        "새솔동",
+        "떡국",
+        "이웃사랑"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1YTFg3eTFVLWFJSXdwT0wwbUQtS2FGQUtQcWkwZVNwZ2VWNVh0c1hOWE1SY05sV1RXZ3RmdjVsQVBqSXNu?oc=5",
+      "source": "화성 투데이"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "행정",
+      "senti": "중립",
+      "title": "【신년사】 심모원려(深謀遠慮), 화성의 100년을 내다보는 미래 설계의 원년이 되기를",
+      "summary": "화성시장이 깊은 계획으로 화성의 100년 미래를 내다보는 설계의 원년이 되길 바란다는 신년사를 발표했다.",
+      "kw": [
+        "신년사",
+        "미래설계",
+        "화성의미래"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBiTzkzVzE3ZUdFaC03VXlBRWlpeWItcjk0ZC1JZmR5SHBCTTB5aE1ha3VTSmdlcFduZGUwZ0lwT0J4UHhW?oc=5",
+      "source": "화성 투데이"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "교통",
+      "senti": "부정",
+      "title": "탐사②｜동탄트램 사업비 1조1667억 확정…LH 부담은 그대로, 지방비 3배",
+      "summary": "동탄트램 사업비 1조 1667억 원 확정에서 지방비가 3배 증가하게 되었다.",
+      "kw": [
+        "동탄트램",
+        "사업비",
+        "지방비"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2ampJeVZUZUNoQlRBOGNjbHlTOTFiVHZ0QVlEeGRCZXFLMHFuSmQ0OUFmMVozUTQ4dGU2bTQzQTB5ZDBsNlhBejR1cWs2SFdMZ1YwUmZtcTNHYUN5aG12WHpQdGNLakw2QWc?oc=5",
+      "source": "OBC 뉴스"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "행정",
+      "senti": "긍정",
+      "title": "화성시 첫 6조 예산…지방세만 지난해 본예산보다 1614억원 많다",
+      "summary": "화성시가 첫 6조 예산을 편성하며 지방세 수입이 전년 대비 1614억 원 증가했다.",
+      "kw": [
+        "6조예산",
+        "본예산",
+        "지방세"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rNVJMeWFPb0JBOWZMb3NZZmk0N1RqbFZHMVMzb215dzdTZWlXZ0dKTmRKdFFUSjFmNWFuR1l2UlY0NEdHOVFMUWlKbHUtSXd6RGUyZWx2cnp3bWZUcW9JZm90bUZzYUFybWVPR0FISE7SAXRBVV95cUxQMEI2MThmYk91eTdUMHRDeWtsMkttY1NfQkxSVHFPZkxEUThyV1hRZE41UTNTdXRzWVkzUDJCWF91UDlXZnZWc0NielRNa0hjZzRoNmYzUE9Rbl84RTJEaFpURmwzVXdRMnpqenVJeHMxZUlidw?oc=5",
+      "source": "주간한국"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "행정",
+      "senti": "긍정",
+      "title": "화성, 기초지자체 첫 ‘6조 원 시대’… 광역시 예산도 넘어섰다",
+      "summary": "화성이 기초지자체 최초로 6조 원 예산 시대에 진입하여 광역시 예산도 초과했다.",
+      "kw": [
+        "6조원",
+        "예산",
+        "기초지자체"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1IeUZhdndMVkZYY3hnMXg5dS05NFphbmRXTk05eWxvVV9lQ3F5b1VYNDdOWXc1bm1tVll5Ri1xR21fZFdEcUJyWGNvc3o1eXVyaVHSAVNBVV95cUxPR0t3TTNsUjVFQVUtenNtQ0oyVkY5enBMbWZZd0RPdFZRdmtUNjN1aXRVZGo3bDY4bXBIZHBUd3E2M2JFXzB3R1ZCUkVTem5OUUdKOA?oc=5",
+      "source": "서울경제"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "복지",
+      "senti": "긍정",
+      "title": "화성특례시, 2027년 1월부터 보훈명예수당 월 13만 원→18만 원 인상 > 뉴스",
+      "summary": "화성특례시가 2027년 1월부터 보훈명예수당을 월 13만 원에서 18만 원으로 인상한다.",
+      "kw": [
+        "보훈명예수당",
+        "인상",
+        "복지"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9QbThTa0Nka085LXFfV0tiMkdvSWZpdTBhMFZQWWllNjVfOTJBRTQtOWZUR1hXZG52d1NHNGlmQzhmOUpPM0s5bWUzdw?oc=5",
+      "source": "더코리아"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "행정",
+      "senti": "중립",
+      "title": "ISSUE｜화성, 혼인지원에 61억·전국체전에 372억…6조 예산의 우선순위",
+      "summary": "화성시가 6조 원 예산에서 혼인지원 61억 원, 전국체전 372억 원 등 우선순위를 선정했다.",
+      "kw": [
+        "예산배분",
+        "혼인지원",
+        "체전"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00SWp2SDl2RmlIUnhiR1pXVmg1OUc4Z0YwdzRnVU1jYUliWlpxb2wxemlHNnM0dDdfRHljbGZXaUxiMTV4QV95VWJoa1J5dVJOVm9Eem1SaEpnTDNIemxjOHh1eGxmLXNMRFE?oc=5",
+      "source": "OBC 뉴스"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "교통",
+      "senti": "중립",
+      "title": "GTX-A 운정중앙~동탄 구간 노선도.",
+      "summary": "GTX-A 운정중앙~동탄 구간 노선도가 제시되었다.",
+      "kw": [
+        "GTX-A",
+        "운정중앙",
+        "동탄"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMi8gRBVV95cUxPdWhTVW1RYmNYTjhpcXQ0TUJJblc5cjZ6MF9wUXVUWWZHSVFyLUlHdkhzNmFMUjg0R2FUNnZlOUx2VW9QbVNQZzY3Z0RxRlJvd25PZzhLWHVuSlN6Vk9uRzlJak11U1k3eFhNNVZrc3hVT29yTnVjdFFtTDZtck81Z2dVVV80VDY2YThwb2RfcWZjTVk3LTczVEI3QkN6enJnekNhOXk4R3A1bVNfeG5qeHhyQUt5WnFTUnhEd3dwZS04MXY5MktxVjdCNmhXVjV5a244dTdZc0lsN1h5YXZuVHpmMW1PSWdvOC1NckVyekFDUG42OGZwQXNFenNaRTd3eWx4YjJUSnpTWkEtVUxjVnBUbWtBZ3FWZjk3Uzk2VkVmcnpIYVlvWlFLM1pTUDBBWWJEc2VUek5SV1ExSnJROU04eEJIUm1nNDBkaFc4TmJSZ2gxT0hlNmRyeVZ5YS1WSmxUOFUwWHdFX3N6NVZSQnJoV3lQTEJ0al9tTFlIMmJzSUp6eGpqNVlPT2pQejNZM2hnZkdBdW9zWldxQy1GZGUtZkNRR3hhSGNidHdoNUo2ZjhPdUZYTE1HY3MwOEljZHJtekp6MjJLaGVWVUlnbXhiWTl6UjJmdlVudEVwNUdJMWE0ZWtnOW90Yk5aeVc4UzdwU0hZMEpWWmNhNG5sUkVoTm1NY3dmQ2N2dG5iQjY1UXRsSDNLVG10akxSbXh5SzdMYUViZXZkNXB0djBVM3lVT0tlS3FVMDYwLThVeWRRN2V5YnFWdy1uQlNyUzBXeVpidE5mMWttWjVfSGJIY2dzek9NUldoTUdUTWtGTlByUQ?oc=5",
+      "source": "전자신문"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "행정",
+      "senti": "긍정",
+      "title": "[신년사]이계철 화성시의회 의장 “도시 성장의 결실, 시민 일상에서 체감하도록 의정 역량 집중”",
+      "summary": "이계철 의장, 도시 성장의 결실을 시민 일상에서 체감하도록 의정 역량 집중",
+      "kw": [
+        "의장신년사",
+        "도시성장",
+        "의정역량"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwLV9CRWh0LWFIZ3p1TjJUTlRTTHlHQnNRWTZtbmNZWGlYUVVNb005d3JaOVQ5UDhCV1NOalJsY2FWSVFlemFZejU5SmxHU0Ywcm0yU180VzBrcXNhSC11R0ZiRk13ZFg5YVQ4ZTBn?oc=5",
+      "source": "투어코리아"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "행정",
+      "senti": "긍정",
+      "title": "정명근 화성시장, 새해 첫날 현충탑 참배…“성장 결실 시민 삶에 고루 닿게”",
+      "summary": "정명근 시장, 새해 첫날 현충탑 참배하며 성장 결실이 시민 삶에 고루 닿기를 기원",
+      "kw": [
+        "시장신년행사",
+        "현충탑참배",
+        "시민삶"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5LYkh4OFNfSmtWa0Jma2VId2ZoNTBZYUh4RkZ1dzVKU1dOb1RRTFhPRkFXWEZJVUlGQTZMcFVtMHpXVENkQzJtcGZqZ0d5WjNYNEg0bDBfd2RkczNLbGFYR3BKN0dtdGpIdU8yTVBEWUpVZlVVZEJwRWJsNVU?oc=5",
+      "source": "비욘드포스트"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "복지",
+      "senti": "긍정",
+      "title": "“추운 겨울, 건강도 일상도 세심히”... 화성특례시 만세구보건소, 한파 취약계층 보호 총력 > 뉴스",
+      "summary": "화성특례시 만세구보건소, 한파 취약계층 보호를 위한 총력 대응",
+      "kw": [
+        "한파대책",
+        "취약계층보호",
+        "보건소"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBFTlBTQmQ2NVBuMk03OGx0YlNuS2UwajdvSjFaak9iMjJZYVhTMEwyYlZWcTZmZ0VkWWNoT1M4TTFPckRpUEpXazVzUQ?oc=5",
+      "source": "더코리아"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "행정",
+      "senti": "긍정",
+      "title": "“명출지상의 빛, 시민 모두에게”… 정명근 화성특례시장, 정미년 새해 첫날 현충탑 참배",
+      "summary": "정명근 시장, 새해 첫날 현충탑 참배하며 시민 모두에게 밝은 미래 기원",
+      "kw": [
+        "시장신년행사",
+        "현충탑참배",
+        "시민행복"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53NUlKVEZlMmw1SjFfZER0YTZlSnk3ZHNPaUs3QVBrSjc3Wm1WM2lMLUU3OUE5THU3ZENSQklhMUdydHVadXM0dUk0UG5HcXFlZ2ZYQTVZQWNCV0liTktSNWlWTjIxNGdoS3c?oc=5",
+      "source": "경기시사투데이"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "산업경제",
+      "senti": "중립",
+      "title": "‘화성 남양뉴타운 우미린 에듀하이’ 오는 28일 견본주택 오픈",
+      "summary": "화성 남양뉴타운 우미린 에듀하이 견본주택 28일 개관",
+      "kw": [
+        "남양뉴타운",
+        "주택개발",
+        "견본주택"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBOcklrdHBYZXl0NWpoVGhFYXcxRl9iVUE5QzR2aWFBdnZXbzhnM0hOR2ppQWJyX1RmYzlFdlI4R3JpeG5TanNvMlNxaVpFam5tdzFzM0FvWlY4TklEbkdRek1SUTVteFIxbDQ2NU12anljUQ?oc=5",
+      "source": "일요시사"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "문화관광",
+      "senti": "긍정",
+      "title": "[르포] 화성 전곡항 하늘 수놓은 정미년 2027년 첫날의 빛…틴들 현상 장관",
+      "summary": "화성 전곡항에서 새해 첫날 틴들 현상이 만들어낸 장관 목격",
+      "kw": [
+        "전곡항",
+        "자연현상",
+        "관광자원"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBfeTN3b0UzQlg5elZ6Y0xxaEp3Zi1jUVVnWW9IVy10bjFBekVzTFFWc1lfRmg5T0V4WXUwMHoyalFzdEVSamhiMzhrWEVmQlNQVThYOGZGWXlMY29nRlBTSVpDRjgwVEF1ZF9BaGtDaw?oc=5",
+      "source": "대한일보"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "행정",
+      "senti": "긍정",
+      "title": "정명근 화성시장, 각계각층 시민과 제야의 종 울리며 108만 시민 행복 기원",
+      "summary": "정명근 시장, 제야의 종 울리며 108만 시민 행복과 번영 기원",
+      "kw": [
+        "시장신년행사",
+        "제야의종",
+        "시민행복"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrSTFZTGotMWxSam9QTTNXc05fNllGdFB4dDVQNldKRWFCVzNzSEg3UExCWWtKQnZRWTVzMkk5dmFDQllfbjZOYVREeXBLcV9aVkI0ZlZXYmp2WUdzY1RIbkhOSmMwN1hz0gFsQVVfeXFMTUh6a0dlcDU0SV82OTkzeC1rbzZVQjJYVDVCa1VqZHpmbmF4Wk1heVkzX1ZKYVd1ODUyZnRIUjhKX09JUmZuZlkxZ1MxdHRQWGZZeWZIVWJmd2Z4bm5uNjVPMG1nZUtMMElUSXUy?oc=5",
+      "source": "필드뉴스"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "행정",
+      "senti": "긍정",
+      "title": "정명근 화성특례시장, 새해 첫 일정 현충탑 참배…“성장의 빛, 108만 시민 모두에게”",
+      "summary": "정명근 시장, 새해 첫 일정으로 현충탑 참배하며 시민 행복 기원",
+      "kw": [
+        "시장신년행사",
+        "현충탑참배",
+        "시민행복"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53MFVqQVdLaWw5MEtTRGU4TUlESzZhTmNkWVE4NTFHSDEtQ2xyemR1bUhqdTFYaGFORnR4eEE5VkNpeEJjQ0djT1NMa1Y3S2hDX21ORUdkNjd0bHhFYTlmMEtfa1JaVWZkc2FXNTF3?oc=5",
+      "source": "투어코리아"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "문화관광",
+      "senti": "중립",
+      "title": "화성특례시, '2026 화성특례시 송년제야행사'서 시민과 새해맞이",
+      "summary": "화성특례시, 2026 송년제야행사에서 시민과 함께 새해맞이",
+      "kw": [
+        "송년행사",
+        "새해맞이",
+        "시민참여"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0UGk0cFUtN05ySnJTeTdHei1qMnJPZU1SY1pKRy1NYlZiWWRIdnZRMnRlUTNPLVc4Tk9sM0sxVFA1QjNwOG9LM1lNRS1US3RMRlVEOGxSbVJKZW5jNHRvWXhlTnU?oc=5",
+      "source": "매일일보"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "행정",
+      "senti": "긍정",
+      "title": "화성특례시 우정읍, ‘2026년 종무식’ 성황리에 개최… 한 해 결산 및 새해 도약 다짐",
+      "summary": "화성특례시 우정읍이 2026년 종무식을 성황리에 개최하며 한 해를 결산했다.",
+      "kw": [
+        "종무식",
+        "우정읍",
+        "신년"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE94RG9VaFJsRlFJRWpQcVUxeW85LW9BUmktTXNCZmdOLV9yb3FGLXB2aE4yWnJoRi04Y3RrQjZKSktoNnhKUjIxUkdoQ2tfOG9jQ2pubUtTZTNqMTZoZVE?oc=5",
+      "source": "이런뉴스"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "행정",
+      "senti": "긍정",
+      "title": "정명근 화성시장, 새해 화두 ‘명출지상’…성장의 결실을 108만 시민에게",
+      "summary": "정명근 시장이 새해 화두를 '명출지상'으로 설정하고 시민 행복 실현을 다짐했다.",
+      "kw": [
+        "정명근",
+        "명출지상",
+        "성장"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5fUy11RzdnX3ROZk5Ra01ZcWFhajhRelJ6TXdCZEtLSVo2N3pfWE5oMTBlemZKSG5wVjNhWkllTFFTeWhVTklOUDdLank5d3ZQSE1ab0FJT2JDN1lURkZFeDJlV1FPNEJ5WVHSAWxBVV95cUxQUzg5Tk9kc0ZPWHVZLUtmaXhzRHpOSzQtemV0c3BxWndnalVGTmk4anhpUTV5bGRwRkl5NURnZXdTbXdBZUx2VXNjclNtMk9WeDJpMC1RSW8zTWJtdVg4UzJydG9OVnBYV29SRVo?oc=5",
+      "source": "필드뉴스"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "복지",
+      "senti": "긍정",
+      "title": "화성특례시, 향기로 영어 배우고 AI로 블로그 수익 낸다…청년 35명 무료 모집",
+      "summary": "화성특례시가 향기와 AI를 활용한 교육프로그램에 참여할 청년 35명을 무료 모집한다.",
+      "kw": [
+        "청년아카데미",
+        "AI",
+        "무료모집"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fNWdkS3FFakFDdUloN3B3eHJoMjI3ajdlVVVkZ0JNSFN1Tk1QdEZEcnlHUmU0dlY5RTQtTnlRU0lhMnhJOHJoS0VoMWFRa1FXYUhOekpvTmVPWVlmTnNtaG0tUTc0TV9BRU9Uaw?oc=5",
+      "source": "경기타임스 e"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "행정",
+      "senti": "긍정",
+      "title": "[신년사] 정명근 화성시장, “2027년 시민 행복 실현 하겠다”",
+      "summary": "정명근 시장이 신년사에서 2027년 시민 행복 실현을 목표로 제시했다.",
+      "kw": [
+        "신년사",
+        "시민행복",
+        "2027년"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBVS0zQk51cy0tdlhiTlplbk9SdHpFSHdwSXZPU1ctRjc0UkxZbDBjZC1HYlFvazN5OExzdHdWY2c1UG1zRThYalVFMWNZRHNMbzBBR081dk5Yc3JFNWd6aQ?oc=5",
+      "source": "NSP통신"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "문화관광",
+      "senti": "중립",
+      "title": "화성특례시의회, 2026 궁평 해넘이 행사 참석",
+      "summary": "화성특례시의회가 2026년 궁평 해넘이 행사에 참석했다.",
+      "kw": [
+        "의회",
+        "해넘이",
+        "궁평"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9nQ0FFZnlGZmh3UEdhNFBPR05zb1Y0NlBFdVE4N3pYTGpPQUs4VjV6R09PaXFqczRQMEFfeHd1Y0dqRjNFVGZPSnotaWh1aUl6OUgzWTlXdGQwcVpkVmhiNEs4bG9Qdw?oc=5",
+      "source": "경기탑뉴스"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "행정",
+      "senti": "긍정",
+      "title": "화성특례시, 새해 화두 '명출지상'…\"성장의 빛, 108만 시민 삶에 고루 닿게\"",
+      "summary": "화성특례시가 새해 화두 '명출지상'으로 성장의 빛을 시민들에게 널리 펼칠 방침을 밝혔다.",
+      "kw": [
+        "명출지상",
+        "성장",
+        "시민행복"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LcmpuRUt6Zll0ckJ0eFB6SXZ0eWhMVUNtSHdhcnhIQnFsaDlzZ05Fa0NzeHNiMk1zMFdtZXV2Zk1LWnJyU0JmcTVDVkE3MGVucXpXV2dzc3BoUWhaRlJOUF8zUFF1eW9PNVEycw?oc=5",
+      "source": "경기타임스 e"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "문화관광",
+      "senti": "긍정",
+      "title": "화성특례시, 용주사 제야의 종으로 2027년 열다…시민 대표들이 함께 울린 새해",
+      "summary": "화성특례시가 용주사 제야의 종 행사로 2027년 새해를 맞이했다.",
+      "kw": [
+        "용주사",
+        "제야의종",
+        "신년행사"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TUmlDXzFYMmZnS2Nha1F0UW1paWtkTURDWHYxUWdJX1JHMjJHMmx4VVpWclphUWY4aFk3MEswTUVOT1Z4X3ZSUTExT3NxSDFoTjExNnBfZFNRYjFUX3k2NG5FLWY2aWxibXdLMw?oc=5",
+      "source": "경기타임스 e"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "행정",
+      "senti": "긍정",
+      "title": "정명근 화성시장 “성장 결실 시민 행복으로”…200만 도시 기반 다진다",
+      "summary": "정명근 시장이 성장 결실을 시민 행복으로 돌리며 200만 도시 기반을 다질 계획을 밝혔다.",
+      "kw": [
+        "정명근",
+        "성장",
+        "200만도시"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5oVHZzdmRld2swOTFjRG02OEZJTkhZbXRKVThfQ3FPWUE3WVd5cDhxQUVxcTJTMmhnQzNhQm9jTGhfMUN1OXR5Slk4R1pOSDFXaDFyMFozOWVPcVFYVkxHaXF0dXpMU2NzMmNGV0JqZWI0aDduWjVqMXJkMno?oc=5",
+      "source": "비욘드포스트"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "행정",
+      "senti": "중립",
+      "title": "정명근 화성특례시장, 정미년 새해 첫날 현충탑 참배",
+      "summary": "정명근 특례시장이 정미년 새해 첫날 현충탑에 참배했다.",
+      "kw": [
+        "시장",
+        "현충탑",
+        "참배"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51Z1F1cDhDNFZZRW1oYWVmWGtCQmlJQklfcG5Vb1pyMEE1R3ExTWxLZUZqS3FhTXRlMHd3Z1lwbmRpU21ZU285X0M0b2pMa283dFhNcE5QMnpMSV9QcDU4X1JFbEZWTThs0gFrQVVfeXFMUHh6b1gzRkhUQThuQ2V4Z0tBdGxoOEEtQjFySlRUakdsU0RWaWZqNnAxTFlnZGtBVFB1TVd2YkxCUkJqeGZWRjdiYlU0VlBwS2dIWV9xS3VYT3hHWUVQbXlackFqRWM2UUpOdHc?oc=5",
+      "source": "뉴스잡"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "행정",
+      "senti": "긍정",
+      "title": "화성특례시의회 이계철 의장 \"가능성 말하던 화성, 이제 현실로 만들 때\"",
+      "summary": "이계철 의장이 화성의 가능성을 현실로 만들 시점이라고 강조했다.",
+      "kw": [
+        "의장",
+        "현실화",
+        "가능성"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jSllUa3dfT205dllyQ0dQNTFYTlNLZHV4TnptTnF0djhfWnhDbnl3M0ZCLTlpZDQyMFNQbzBGOGxJdnJyX0t1TVFCWUxwdGRKeUtVRGRaeDdVQVZWeFJ2X3p4anZnNE1OU3hkWQ?oc=5",
+      "source": "경기타임스 e"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "문화관광",
+      "senti": "긍정",
+      "title": "화성특례시 만세구, 눈비 속 궁평 밤바다에 불꽃…\"수고했-선\" 한 해를 위로하다",
+      "summary": "화성특례시 만세구가 눈비 속 궁평 밤바다에서 불꽃축제로 한 해를 마무리했다.",
+      "kw": [
+        "불꽃축제",
+        "궁평",
+        "송년"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90X1FtLUhYLXhSc0NvRWgxVEtZZUdOZ2JBNG1obE0wSEg1bnVyRVpRWjZVTUNwUURBTVVHRk9XendyelJUam42NjRIX2dkanc5Z256dkxiVFpjZXAzVmFYVUk0dUhWSXlzanAwZA?oc=5",
+      "source": "경기타임스 e"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "복지",
+      "senti": "중립",
+      "title": "화성특례시, 청년아카데미 1월 수강생 35명 모집",
+      "summary": "화성특례시 청년아카데미가 1월 수강생 35명을 모집한다.",
+      "kw": [
+        "청년아카데미",
+        "수강생모집",
+        "1월"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ncDBPMzNUZExIdGU1dDFMVFNfX1QtcWlFV2NYeU1JTE9lM0g2V0cybERTLTh0NERuQkdRdV9RRVF1YnpNLTFMdmVBZEFVTnFsRzhiaVJuUHZpVm84WmZ5Wi1mUzVMOWppR0ZKMEVVU3V3QdIBbEFVX3lxTE1hZlZDVGc2R1I0RjlNZkNQaTgydUpPbGhVUzVEaWtkbEdaaVh1N0RqNkNTYkVYakFXQ3M5Sll5YzhsVWpjbzlOQ21KQ2g2Q1QtYXJHSTRZMTZQX3pER1Buc2FtQnJmUDF0d0IzQg?oc=5",
+      "source": "시민일보"
+    },
+    {
+      "date": "2027-01-02",
+      "cat": "행정",
+      "senti": "긍정",
+      "title": "‘성장의 결실을 시민 행복으로’... 화성특례시, 지방자치 종합경쟁력 10년 연속 전국 1위 > 뉴스",
+      "summary": "화성시, 지방자치 종합경쟁력 10년 연속 전국 1위 달성",
+      "kw": [
+        "경쟁력",
+        "지방자치",
+        "1위"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9VZW1DZGNlMWVsR1pVNS0zcWJHZVNldkxlRTJqU0xmdTYyWUxPdHl4cmFUNnBQUjJKVXJRMXBXZXdPQkhPSWl6aG1mYw?oc=5",
+      "source": "더코리아"
+    },
+    {
+      "date": "2027-01-02",
+      "cat": "안전",
+      "senti": "부정",
+      "title": "【특집⑤】 정명근 시장 배우자, 3,000평 임야 중 500평 개발계획..땅 주인은 따로 있었다",
+      "summary": "정명근 시장 배우자가 소유한 임야 개발 계획에서 토지 소유권 문제가 드러났다.",
+      "kw": [
+        "토지개발",
+        "소유권",
+        "논란"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9CNUl3T0hLWnBVSnJ5Um5oZHdSWEcwVmtsaTI1SUwtMWVUdlZuaHJ6SXlDaUNwZFRCQmtEM0FsUnJkY1Rn?oc=5",
+      "source": "화성 투데이"
+    },
+    {
+      "date": "2027-01-02",
+      "cat": "행정",
+      "senti": "중립",
+      "title": "화성특례시의회, 신년 현충탑 참배로 2027년 의정활동 시작",
+      "summary": "화성특례시의회가 현충탑 참배로 2027년 의정활동을 시작했다.",
+      "kw": [
+        "의회",
+        "현충탑",
+        "참배"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE45ZVdmM3dhS3lyRGFGTl9HNjg5MVYycHdSY25RMWhPM0R3bEYtWjFZdDR6aGZFWjV1Y0M5UFlTSVkzZW9UcnAtZ0MxTURlcndsOGNTVlBlQlZhQUZMZmwzSHlqcGhJdnBs?oc=5",
+      "source": "경기시사투데이"
+    },
+    {
+      "date": "2027-01-02",
+      "cat": "행정",
+      "senti": "긍정",
+      "title": "화성특례시, ‘예산 6조 원 시대’ 개막",
+      "summary": "화성특례시가 기초지자체 최초로 6조 원 예산 시대를 개막했다.",
+      "kw": [
+        "6조원",
+        "예산",
+        "시대개막"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4yTXdEX1VtQi15SWR5VzBFZFpURmtQcHZ0UFdSYkNoMUluUGRYbDhtdm44ZTZ4R0lsRWY4N2RoN1ZHMlJfcTVGMHg2VkZKalVzdVZ6ODNneW5zMl8tMXprR3BObE1uQ0xB?oc=5",
+      "source": "수도권지역뉴스"
+    },
+    {
+      "date": "2027-01-02",
+      "cat": "행정",
+      "senti": "중립",
+      "title": "화성특례시의회, 2026 송년제야행사 참석",
+      "summary": "화성특례시의회, 2026 송년제야행사에 참석",
+      "kw": [
+        "의회행사",
+        "송년행사",
+        "새해맞이"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxVHF1Z01SOEZQYk82RUJDeTdXSDFaZ1dBUGRac0VUakhfUjEwcWk4dy1CSG5mSHkwRjV0emhKNVQ0c3JCS3VYTURheEhpd0llTlBTSDM4VEJYOVpnQ0E3UHJqcEpYTU3SAWtBVV95cUxNUkZid1J2UVMwMGdJV2lyMWRkZXI0ZFMtOVVtZnJnSFR5LS1FMFVIak1CMTMxNnd6RVZwUm1sTjJLY1o4a25qWGprN0UybFhpSVFmVG9JcC15VFdKanVMQ3VlQjExZ1N0QW5zcw?oc=5",
+      "source": "뉴스잡"
     }
   ],
   "dropped": {
-    "count": 77,
+    "count": 61,
     "reason": "제목에 화성시 단서가 없거나 동음이의어로 판단",
     "samples": [
-      "포토뉴스",
-      "남양주시, 시민 제안으로 만든 양 캐릭터 '남양이' 공개",
-      "[신년사] 한국의약품유통협회 박호영 회장",
-      "남양주시, 시민 직통문자 제안 반영한 양의 해 캐릭터 '남양이' 공개",
-      "남양주시, 시민 제안으로 탄생한 양의 해 캐릭터 ‘남양이’ 공개",
       "서울 아파트값 5주째 하락…전세, 99주만에 상승행진 종료(종합)",
-      "남양주시, 내년 시즌형 캐릭터 '남양이' 제작",
-      "성남시, 경기남부광역철도 등 4개 철도사업 국가계획 반영…철도기금 4000억 추진",
-      "남양주시, 시민 제안으로 양 캐릭터 ‘남양이’ 제작",
-      "\"16억 갭이 2억 됐다\" 난리 난 집주인...1년 만에 뒤집힌 집값",
+      "InvestingPro, 남양유업 주가 94% 폭락 23개월 전 경고 By Investing.com",
       "KB부동산 \"서울 아파트값 3주째 하락…경기도 상승폭 둔화\"",
-      "[신년사] 한국글로벌의약산업협회 이영신 부회장",
-      "[경기소식] 남양주시, 시민 제안으로 양의 해 캐릭터 '남양이' 등",
+      "[남양유업] 2027년 식음료 키워드 ‘즐기는 영양’ 제시…한부모가족 등에 분유 1천 캔 기부",
+      "【신년특집】 황금해안길, 450억 원의 결정과 책임을 묻는다",
+      "남양주시, 시민 제안으로 만든 양 캐릭터 '남양이' 공개",
       "민간 통계도 서울 아파트값 3주째 하락…전셋값은 상승 추세",
-      "[신년사] 대한약학회 이화정 회장",
-      "시민의 문자 한 통이 만든 ‘남양이’... 남양주시 소통 행정 눈길",
       "남양주시, 시민 문자로 탄생한 캐릭터 남양이 공개 > 뉴스",
-      "[신년사] 한국신약개발연구조합 김정진 이사장",
-      "남양주시, 양의 해 시즌형 캐릭터 ‘남양이’ 제작·공개 … 시민의 문자 한 통에서 탄생",
-      "CDMO 규제지원법 오늘 시행…수출제조업·원료인증 도입"
+      "포토뉴스",
+      "문자 한 통이 ‘양’ 캐릭터로…남양주시, ‘남양이’ 탄생",
+      "성남시, 경기남부광역철도 등 4개 철도사업 국가계획 반영…철도기금 4000억 추진",
+      "남양주시, 시민 제안으로 탄생한 양의 해 캐릭터 ‘남양이’ 공개",
+      "신상진 성남시장 “경기남부광역철도 판교로 확정...시민 역량 결실”",
+      "남양주시, 시민 직통문자 제안 반영한 양의 해 캐릭터 '남양이' 공개",
+      "반도체 호황에 날개 달았다…올해 집값·전셋값 모두 1위 오른 이곳",
+      "일화·서울우유·빙그레·남양유업...겨울방학 키즈 음료 차별화 나서",
+      "서울 아파트값 5주째 하락…강남3구 낙폭 줄고 외곽 상승세 둔화",
+      "[신년사] 한국의약품유통협회 박호영 회장",
+      "남양주 직통문자가 낳은 캐릭터…'남양이' 내년 시정 홍보 출격",
+      "시립라피네어린이집, 꼬마 산타들과 함께 지역 이웃에 따뜻한 나눔 실천"
     ]
   },
   "briefs": {
-    "all": "전체 기간 [[w]]부정기사 1,014건(6%)[[/w]] 중 행정이 436건으로 압도적이며, 안전 322건과의 격차가 크게 벌어져 있습니다. [[b]]2026-11-04일에 41건이 집중[[/b]]되었으므로 해당 날짜의 행정 관련 보도(39건)를 우선 검토하시기 바랍니다.",
-    "7": "최근 7일간 [[w]]부정기사 23건(4%)[[/w]]으로 전체 기간 대비 비율이 낮지만, 안전 분야(14건)가 행정(5건)을 크게 앞서고 있어 [[b]]평소와 부정 보도의 구성이 달라졌습니다.[[/b]] 2026-12-27일 안전 관련 보도 7건을 먼저 확인하시기 바랍니다.",
-    "30": "최근 30일 [[w]]부정기사 164건(5%)[[/w]] 중 행정과 안전이 각각 57건, 56건으로 거의 동등하게 나타났으며, 환경까지 18건 포함되어 [[b]]부정 보도가 여러 분야에 분산[[/b]]된 상황입니다. 2026-12-08일의 안전 관련 보도 10건부터 점검하시기 바랍니다."
+    "all": "전체 기간 [[w]]부정기사 1,019건(6%)[[/w]] 중 행정이 436건으로 압도적이며, 안전 323건과 산업경제 97건이 뒤를 따릅니다. [[b]]2026-11-04일에 41건이 집중[[/b]]되었으므로 해당 날짜의 행정 관련 보도(39건)를 우선 검토하기를 권장합니다.",
+    "7": "최근 7일간 [[w]]부정기사 26건(4%)[[/w]]으로 안전과 행정·교통 분야가 비슷한 수준으로 분산되어 있습니다. [[b]]12월 27일 9건 중 안전 관련이 7건[[/b]]을 차지했으므로 해당 일자의 안전 이슈를 먼저 확인하시기 바랍니다.",
+    "30": "최근 30일 [[w]]부정기사 162건(5%)[[/w]]에서 안전(55건)과 행정(54건)이 거의 동등하게 나타났으며, 환경이 18건으로 뒤따릅니다. [[b]]12월 8일에 21건이 몰렸는데 안전 분야가 10건[[/b]]으로 가장 많으니 먼저 살펴보시기 바랍니다."
   },
-  "briefs_updated": "2027-01-01 12:42",
+  "briefs_updated": "2027-01-02 10:56",
   "issues": {
-    "updated": "2027-01-01 12:42",
+    "updated": "2027-01-02 10:56",
     "items": [
       {
         "label": "화성서 눈길 미끄러진 차량 가압장 충돌…107가구 단수",
@@ -206922,8 +207860,21 @@
     ]
   },
   "today": {
-    "updated": "2027-01-01 12:42",
+    "updated": "2027-01-02 10:56",
     "items": [
+      {
+        "label": "【특집⑤】 정명근 시장 배우자, 3,000평 임야 중 500평 개발계획..땅 주인은 따로 있었다",
+        "count": 1,
+        "sources": 1,
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "cat": "안전",
+        "titles": [
+          "【특집⑤】 정명근 시장 배우자, 3,000평 임야 중 500평 개발계획..땅 주인은 따로 있었다"
+        ],
+        "score": 60,
+        "state": "신규"
+      },
       {
         "label": "화성서 눈길 미끄러진 차량 가압장 충돌…107가구 단수",
         "count": 6,
@@ -206939,7 +207890,7 @@
           "화성 삼존리서 눈길에 미끄러진 SUV 가압장 ‘쾅’…100여 가구 단수",
           "화성서 눈길 미끄러진 차량 가압장 충돌…107가구 단수"
         ],
-        "score": 62,
+        "score": 55,
         "state": "종결"
       },
       {
@@ -206952,30 +207903,36 @@
         "titles": [
           "보수비 5억 쏟고도 안전 D등급, 화성 궁평항 낚시터 무기한 폐쇄"
         ],
-        "score": 60,
-        "state": "신규"
-      },
-      {
-        "label": "화성시의회 국외출장 항공료 사건 9명 입건·6명 송치…공소청 검토 중",
-        "count": 1,
-        "sources": 1,
-        "first": "2026-12-31",
-        "last": "2026-12-31",
-        "cat": "행정",
-        "titles": [
-          "화성시의회 국외출장 항공료 사건 9명 입건·6명 송치…공소청 검토 중"
-        ],
         "score": 53,
         "state": "신규"
       }
     ],
-    "surge": []
+    "surge": [
+      {
+        "cat": "산업경제",
+        "recent": 3,
+        "days": 3,
+        "base": 3,
+        "base_days": 12,
+        "base_daily": 0.25,
+        "ratio": 4.0
+      },
+      {
+        "cat": "교통",
+        "recent": 4,
+        "days": 3,
+        "base": 6,
+        "base_days": 12,
+        "base_daily": 0.5,
+        "ratio": 2.7
+      }
+    ]
   },
   "ops": {
     "runs": 100,
     "days": 32,
-    "since": "2026-11-29",
-    "last": "2027-01-01",
+    "since": "2026-11-30",
+    "last": "2027-01-02",
     "failures": 4,
     "span": 34,
     "skipped": 2
@@ -206993,19 +207950,19 @@
     "note": "팀원 다섯 명이 기사 100건을 나눠 검수한 결과. 겹친 구간에서 한 사람이라도 「틀림」이라 했으면 틀린 것으로 셌다. 너그럽게 세면 분야 95%·긍부정 87%가 된다."
   },
   "keyword_notes": {
-    "updated": "2027-01-01 12:42",
+    "updated": "2027-01-02 10:56",
     "window": "최근 30일",
     "items": {
-      "동탄": "219건의 높은 기사량 중 긍정 기사가 109건으로 절반을 차지하나, [[w]]부정 기사 19건[[/w]]에서 미등기 거래와 관련된 부동산 투명성 문제가 반복 지적되고 있어 주의가 필요합니다.",
-      "복지": "74건 모두 긍정적 맥락에서 보도되며 [[b]]부정 기사가 0건[[/b]]으로, 화성시의 복지 정책이 언론에서 긍정적으로 평가받고 있습니다.",
-      "화성시": "일반 행정 관련 기사 40건 중 [[w]]부정 기사 3건[[/w]]이 청렴도 추락, 계약 관행, 총기 행정 등을 비판하고 있어 투명성과 청렴 행정 강화가 시급해 보입니다.",
-      "의회": "60건의 기사 중 긍정 기사는 16건에 불과하며, [[w]]부정 기사 4건[[/w]]에서 인사청문 형식화, 예결위 심사 미흡 등 의회 기능 문제가 집중 비판되고 있습니다.",
-      "나눔": "57건이 모두 긍정 기사로 집계되어 [[b]]부정 기사 0건[[/b]]을 기록하며, 나눔 관련 시정 활동이 일관되게 호평받고 있습니다.",
-      "동탄트램": "55건 중 26건이 긍정이나 [[w]]부정 기사 5건[[/w]]에서 도비 지원 부재, 채산성 우려 등 재정 투명성과 사업 타당성에 대한 의문이 제기되고 있습니다.",
-      "예산": "53건 중 33건이 긍정이지만, [[w]]부정 기사 5건[[/w]]에서 노면청소차 운영 효율성, 수의계약 투명성, 도로사업 지연 등 예산 집행의 효율성 문제가 지적되고 있습니다.",
-      "AI": "51건 거의 대부분(44건)이 긍정적으로 보도되며 [[b]]부정 기사가 없어[[/b]], 화성시의 AI 산업 추진이 언론의 주목을 받고 있습니다.",
-      "교통": "43건 중 22건이 긍정이나, [[w]]부정 기사 2건[[/w]]에서 도로 차단 장기화와 GTX-A 차량 불균형 등 교통 인프라 편차 문제가 언급되고 있습니다.",
-      "화성특례시": "43건 중 28건이 긍정적 맥락이지만, [[w]]부정 기사 1건[[/w]]에서 특례시 승격 이후 지역격차 심화 우려가 제기되어 균형 발전 정책이 필요해 보입니다."
+      "동탄": "216건의 압도적 보도량 중 긍정 기사가 106건으로 절반을 차지하나, [[w]]부정 기사 19건[[/w]]에서 미등기 거래와 부동산 투명성 문제가 반복 지적되고 있어 주의 깊은 모니터링이 필요합니다.",
+      "복지": "73건 모두 긍정적 맥락에서 다뤄지며 [[b]]부정 기사가 전무[[/b]]해 시민 만족도가 높은 분야로, 복지 정책의 지속적 강화 기회를 보여줍니다.",
+      "화성시": "일반행정 관련 63건 보도 중 [[w]]부정 기사 3건[[/w]]이 청렴도 추락, 주먹구구 행정, 총기 관리 등 행정 신뢰도에 직결된 민감한 사안들을 다루고 있습니다.",
+      "의회": "63건 보도 중 [[w]]부정 기사 4건[[/w]]이 인사청문 검증 부족, 예산 심사 기준 미흡 등 의정 역량 질의로 집중되어 있으니 의회 개선 노력의 가시화가 중요합니다.",
+      "예산": "60건 기사 중 [[w]]부정 5건[[/w]]이 불용액, 수의계약 투명성, 도로사업 지연 등 예산 집행의 효율성 문제를 지적하고 있어 집행 투명성 강화가 요청됩니다.",
+      "나눔": "57건이 모두 긍정 맥락으로 다뤄지며 [[b]]부정 기사 없음[[/b]]으로, 복지 정책과 함께 화성시의 강점으로 작용하는 분야입니다.",
+      "동탄트램": "56건 보도 중 [[w]]부정 기사 5건[[/w]]이 일일 7만 명 운영 기준 미달 우려와 적자 시 시민 부담 가능성을 제기하고 있어 운영 효율성 계획 공개가 필요합니다.",
+      "AI": "52건이 모두 긍정적으로 보도되며 [[b]]부정 기사 없음[[/b]]으로, 첨단산업 도시 이미지 구축에서 화성시의 대표적 성공 사례입니다.",
+      "화성특례시": "44건 보도 중 [[w]]부정 기사 1건[[/w]]에 불과하나 특례시 승격 이후 지역격차 문제가 제기되는 만큼, 균형발전 정책의 구체적 성과 홍보가 필요합니다.",
+      "교통": "43건 보도 중 [[w]]부정 기사 2건[[/w]]이 도로 연결 지연과 GTX-A 편차 문제를 다루고 있어, 광역 교통 인프라 완성도 개선을 위한 체계적 커뮤니케이션이 요구됩니다."
     }
   }
 }
